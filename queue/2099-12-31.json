@@ -1,0 +1,52 @@
+{
+  "date": "2099-12-31",
+  "posts": [
+    {
+      "code": "R1",
+      "type": "reel",
+      "slot": "03:00",
+      "title": "TEST - Zebra defence",
+      "beats": [
+        {
+          "query": "zebra",
+          "text": "Why lions think twice",
+          "say": "Why do lions often think twice before chasing zebras?"
+        },
+        {
+          "query": "zebra herd",
+          "text": "Safety in numbers",
+          "say": "Zebras live in herds, and many eyes spot danger early."
+        },
+        {
+          "query": "zebra running",
+          "text": "Stripes in motion",
+          "say": "When they run together, the stripes may make it harder to pick out one animal."
+        },
+        {
+          "query": "zebra",
+          "text": "The kick",
+          "say": "And a zebra's kick is powerful enough to injure a lion."
+        },
+        {
+          "query": "zebra",
+          "text": "Prey fights back",
+          "say": "That is why a healthy zebra herd is a hard target.",
+          "loop": true
+        }
+      ],
+      "caption": "TEST",
+      "first_comment": "TEST"
+    },
+    {
+      "code": "I1",
+      "type": "image",
+      "slot": "09:00",
+      "title": "TEST - Giraffe",
+      "query": "giraffe",
+      "overlay": "A giraffe's heart pushes blood about two metres up its neck",
+      "subtext": "How its brain stays safe when it drinks",
+      "caption": "TEST",
+      "first_comment": "TEST"
+    }
+  ]
+}

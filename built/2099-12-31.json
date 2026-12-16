@@ -1,0 +1,59 @@
+{
+  "date": "2099-12-31",
+  "posts": [
+    {
+      "code": "R1",
+      "type": "reel",
+      "slot": "03:00",
+      "title": "TEST - Zebra defence",
+      "caption": "TEST",
+      "first_comment": "TEST",
+      "file": "R1.mp4",
+      "credits": [
+        {
+          "id": "x44236",
+          "by": "NickyPe",
+          "url": "https://pixabay.com/videos/id-44236/",
+          "site": "Pixabay"
+        },
+        {
+          "id": "x213835",
+          "by": "NTbk",
+          "url": "https://pixabay.com/videos/id-213835/",
+          "site": "Pixabay"
+        },
+        {
+          "id": "x228140",
+          "by": "Afzaal0001",
+          "url": "https://pixabay.com/videos/id-228140/",
+          "site": "Pixabay"
+        },
+        {
+          "id": "x190063",
+          "by": "NickyPe",
+          "url": "https://pixabay.com/videos/id-190063/",
+          "site": "Pixabay"
+        }
+      ],
+      "ok": true
+    },
+    {
+      "code": "I1",
+      "type": "image",
+      "slot": "09:00",
+      "title": "TEST - Giraffe",
+      "caption": "TEST",
+      "first_comment": "TEST",
+      "file": "I1.jpg",
+      "credits": [
+        {
+          "id": "y171318",
+          "by": "zgmorris13",
+          "url": "https://pixabay.com/photos/animal-giraffe-mammal-africa-171318/",
+          "site": "Pixabay"
+        }
+      ],
+      "ok": true
+    }
+  ]
+}
