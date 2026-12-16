@@ -2,8 +2,11 @@ name: Build daily posts
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["plans/**"]           # build as soon as a new or changed plan is saved
   schedule:
-        - cron: "37 */2 * * *"   # every 2 hours: pick up new days from the plan and build them
+    - cron: "37 */2 * * *"        # backup: every 2 hours
 
 permissions:
   contents: write
@@ -37,7 +40,7 @@ jobs:
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-        run: python builder.1.py
+        run: python builder.py
 
       - name: Publish built media as releases
         env:
@@ -59,4 +62,4 @@ jobs:
           git config user.name "nf-autopilot"
           git config user.email "nf-autopilot@users.noreply.github.com"
           git add built data queue || true
-          git diff --cached --quiet || (git commit -m "Mark built days" && git push)
+          git diff --cached --quiet || (git commit -m "Mark built days" && git pull --rebase -q origin main && git push)

@@ -8,7 +8,7 @@ out/<date>/ with a manifest.json. The GitHub workflow uploads out/<date>/ as a
 release named posts-<date>.
 
 Plan: the daily Claude task drops plan-<date>.json files into a public Google
-Drive folder (PLAN_FOLDER_ID); each new day is copied to queue/<date>.json.
+plans/ folder in this repo (or the Drive folder PLAN_FOLDER_ID); each new day is copied to queue/<date>.json.
 
 Day format:
 {
@@ -22,7 +22,7 @@ Day format:
       that have to appear in the clip's tags when no id is pinned)
      "caption": "...", "first_comment": "..."},
     {"code": "I1", "type": "image", "slot": "09:00", "title": "...",
-     "query": "giraffe", "overlay": "8-15 word headline", "subtext": "optional line",
+     "query": "giraffe", "pixabay_id": 123456 (optional exact photo), "overlay": "8-15 word headline", "subtext": "optional line",
      "caption": "...", "first_comment": "..."}
   ]
 }
@@ -144,7 +144,17 @@ def find_video_pixabay(query, min_len, used, tmp, pin=None, must=None):
     raise RuntimeError(f"no usable footage for '{query}'" + (f" with tags {must}" if must else ""))
 
 
-def find_photo_pixabay(query, used, tmp):
+def find_photo_pixabay(query, used, tmp, pin=None):
+    if pin:
+        hits = pixabay("", {"id": str(pin).lstrip("y")}).get("hits", [])
+        if not hits:
+            raise RuntimeError(f"pinned Pixabay photo {pin} not available")
+        ph = hits[0]
+        pid = f"y{ph['id']}"
+        p = tmp / f"{pid}.jpg"
+        download(ph.get("largeImageURL") or ph["webformatURL"], p)
+        used.add(pid)
+        return p, {"id": pid, "by": ph.get("user", "Pixabay"), "url": ph.get("pageURL", ""), "site": "Pixabay"}
     for orient in ("vertical", "all"):
         hits = pixabay("", {"q": query, "image_type": "photo", "orientation": orient,
                             "per_page": 50, "min_width": 1080}).get("hits", [])
@@ -198,13 +208,13 @@ def find_video(query, min_len, used, tmp, pin=None, must=None):
     raise RuntimeError(f"no usable footage for '{query}'")
 
 
-def find_photo(query, used, tmp):
+def find_photo(query, used, tmp, pin=None):
     if OFFLINE:
         p = tmp / "test.jpg"
         Image.new("RGB", (1200, 1800), (70, 90, 60)).save(p)
         return p, {"id": "offline", "by": "test", "url": ""}
     if PIXABAY_KEY:
-        return find_photo_pixabay(query, used, tmp)
+        return find_photo_pixabay(query, used, tmp, pin=pin)
     for orient in ("portrait", None):
         params = {"query": query, "per_page": 30}
         if orient:
@@ -311,7 +321,7 @@ def build_reel(post, outdir, used, tmp):
 
 
 def build_image(post, outdir, used, tmp):
-    src, cr = find_photo(post["query"], used, tmp)
+    src, cr = find_photo(post["query"], used, tmp, pin=post.get("pixabay_id"))
     img = Image.open(src).convert("RGB")
     s = max(IW / img.width, IH / img.height)
     img = img.resize((round(img.width * s), round(img.height * s)), Image.LANCZOS)
@@ -347,37 +357,58 @@ def build_image(post, outdir, used, tmp):
 PLAN_FOLDER_ID = os.environ.get("PLAN_FOLDER_ID", "1HWuC45JLhAlplAGbtiSS7edBlnMOGGkW")
 
 
-def sync_plan():
-    """Copy new day plans from the shared Google Drive folder into queue/.
+def _plan_days(obj):
+    days = obj.get("days", [obj]) if isinstance(obj, dict) else []
+    return [d for d in days if isinstance(d, dict) and "date" in d and "posts" in d]
 
-    The daily Claude task drops files named plan-YYYY-MM-DD.json into a public
-    Drive folder. Each file holds one day ({"date": ..., "posts": [...]})."""
-    if OFFLINE or not PLAN_FOLDER_ID:
-        return
-    import re
-    import requests
-    html = requests.get(f"https://drive.google.com/embeddedfolderview?id={PLAN_FOLDER_ID}",
-                        timeout=60).text
-    ids = list(dict.fromkeys(re.findall(r"/file/d/([A-Za-z0-9_-]{20,})", html)))
-    QUEUE.mkdir(exist_ok=True)
-    for fid in ids:
+
+def sync_plan():
+    """Copy day plans into queue/ and rebuild coming days whose plan changed.
+
+    Plans come from the repo folder plans/ (YYYY-MM-DD.json, written by the daily
+    Claude task) and, as a fallback, from the shared Google Drive folder
+    (plan-YYYY-MM-DD.json). When both hold the same date, the repo copy wins."""
+    import datetime
+    today = (datetime.datetime.utcnow() + datetime.timedelta(hours=2)).strftime("%Y-%m-%d")
+    found = {}
+    if not OFFLINE and PLAN_FOLDER_ID:
         try:
-            r = requests.get("https://drive.google.com/uc", params={"export": "download", "id": fid},
-                             timeout=60, stream=True)
-            if int(r.headers.get("Content-Length") or 0) > 2_000_000:
-                continue
-            data = r.raw.read(2_000_000, decode_content=True)
-            day = json.loads(data)
-        except Exception:
-            continue
-        days = day.get("days", [day]) if isinstance(day, dict) else []
-        for d in days:
-            if not isinstance(d, dict) or "date" not in d or "posts" not in d:
-                continue
-            q = QUEUE / f"{d['date']}.json"
-            if not q.exists() and not (BUILT / f"{d['date']}.json").exists():
-                q.write_text(json.dumps(d, indent=2))
-                print(f"queued {d['date']} from plan folder")
+            import re
+            import requests
+            html = requests.get(f"https://drive.google.com/embeddedfolderview?id={PLAN_FOLDER_ID}",
+                                timeout=60).text
+            for fid in dict.fromkeys(re.findall(r"/file/d/([A-Za-z0-9_-]{20,})", html)):
+                try:
+                    r = requests.get("https://drive.google.com/uc", params={"export": "download", "id": fid},
+                                     timeout=60, stream=True)
+                    if int(r.headers.get("Content-Length") or 0) > 2_000_000:
+                        continue
+                    for d in _plan_days(json.loads(r.raw.read(2_000_000, decode_content=True))):
+                        found[d["date"]] = d
+                except Exception:
+                    continue
+        except Exception as e:
+            print(f"Drive plan folder not read: {e}")
+    plans_dir = ROOT / "plans"
+    if plans_dir.exists():
+        for f in sorted(plans_dir.glob("*.json")):
+            try:
+                for d in _plan_days(json.loads(f.read_text())):
+                    found[d["date"]] = d
+            except Exception as e:
+                print(f"skipped {f.name}: {e}")
+    QUEUE.mkdir(exist_ok=True)
+    for date, d in sorted(found.items()):
+        q = QUEUE / f"{date}.json"
+        b = BUILT / f"{date}.json"
+        if not q.exists() and not b.exists():
+            q.write_text(json.dumps(d, indent=2))
+            print(f"queued {date}")
+        elif q.exists() and date >= today and json.loads(q.read_text()) != d:
+            q.write_text(json.dumps(d, indent=2))
+            if b.exists():
+                b.unlink()
+            print(f"plan for {date} changed: queued for rebuild")
 
 
 # ---------------------------------------------------------------- main
