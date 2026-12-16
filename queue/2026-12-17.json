@@ -2,134 +2,46 @@
   "date": "2026-12-17",
   "posts": [
     {
-      "code": "R1",
-      "type": "reel",
-      "slot": "03:00",
-      "title": "Built to Survive: How Bison Beat Winter",
-      "beats": [
-        {
-          "query": "bison snow",
-          "text": "Snow that won't melt",
-          "say": "Why does snow sit on a bison's back without melting?"
-        },
-        {
-          "query": "bison",
-          "text": "A built-in blanket",
-          "say": "Its thick winter coat traps so much heat that little escapes."
-        },
-        {
-          "query": "bison winter",
-          "text": "Head first",
-          "say": "Bison swing their huge heads side to side to clear snow and reach grass."
-        },
-        {
-          "query": "bison herd",
-          "text": "Faster than you think",
-          "say": "And despite their size, bison can run at around fifty five kilometres an hour."
-        },
-        {
-          "query": "bison",
-          "text": "Built for winter",
-          "say": "That is how North America's largest land animal survives the coldest months.",
-          "loop": true
-        }
-      ],
-      "caption": "How bison survive winter in Yellowstone: snow can rest on their backs without melting.\n\nA bison's thick winter coat insulates it so well that very little body heat escapes. To feed, bison swing their massive heads to clear snow away from the grass below.\n\nHave you ever seen bison in the snow?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Bison #Yellowstone #WinterWildlife #BuiltToSurvive",
-      "first_comment": "More survival adaptations like this, explained simply in quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
-    },
-    {
-      "code": "I1",
-      "type": "image",
-      "slot": "09:00",
-      "title": "Hunter's Playbook: The Fox Under the Snow",
-      "query": "red fox snow",
-      "overlay": "A red fox can hear a mouse moving under the snow",
-      "subtext": "Then it dives in head first",
-      "caption": "Red fox hunting in winter: how a fox catches mice it cannot even see.\n\nIn snowy places across Europe and North America, small rodents spend the winter moving through tunnels beneath the snow. That keeps them hidden from most predators, but not from the red fox. A fox's hearing is sensitive enough to pick up the faint sounds of a mouse moving underneath.\n\nThe fox stands still, tilts its head to pinpoint the sound, then leaps high into the air and dives nose-first into the snow. This hunting move is often called mousing. Some researchers have suggested foxes may even use the Earth's magnetic field to help aim their pounces, though that idea is still being studied.\n\nNot every dive works, so a fox may jump again and again before it catches a meal.\n\nHave you ever watched a fox hunting in the snow?\n\n#RedFox #WinterWildlife #UKWildlife #HuntersPlaybook",
-      "first_comment": "Africa has its own skilled night hunters, and the Sabi Sands is one of the best places to watch leopards in action. Affiliate link: safari.com/sabi-sand?a=GM26"
-    },
-    {
-      "code": "R2",
-      "type": "reel",
-      "slot": "10:30",
-      "title": "Built to Survive: Why Kangaroos Hop",
-      "beats": [
-        {
-          "query": "kangaroo",
-          "text": "Why not run?",
-          "say": "Why do kangaroos hop instead of running?"
-        },
-        {
-          "query": "kangaroo jumping",
-          "text": "Springs in the legs",
-          "say": "Their long leg tendons store energy like springs with every landing."
-        },
-        {
-          "query": "red kangaroo",
-          "text": "Over 50 km/h",
-          "say": "Red kangaroos can reach speeds of over fifty kilometres an hour."
-        },
-        {
-          "query": "kangaroo tail",
-          "text": "A fifth leg",
-          "say": "When moving slowly, the strong tail works almost like a fifth leg."
-        },
-        {
-          "query": "kangaroo",
-          "text": "Built for the outback",
-          "say": "Hopping helps them cover huge distances across the dry outback.",
-          "loop": true
-        }
-      ],
-      "caption": "Why do kangaroos hop? The answer is built into their legs.\n\nA kangaroo's long tendons stretch and spring back with each bound, so hopping saves energy at speed. Red kangaroos can reach over 50 km/h, and when they move slowly, their tail helps support them like a fifth leg.\n\nHave you ever seen kangaroos in the wild?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Kangaroo #AustralianWildlife #AnimalFacts #BuiltToSurvive",
-      "first_comment": "Africa's champion runner is the cheetah, and the open Serengeti plains are one of the best places to see it. Affiliate link: safari.com/destinations/serengeti?a=GM26"
-    },
-    {
-      "code": "I2",
-      "type": "image",
-      "slot": "15:30",
-      "title": "Wild World Seasons: Grey Seal Pups",
-      "query": "grey seal",
-      "overlay": "Grey seal pups can triple their birth weight in about three weeks",
-      "subtext": "Winter pupping season on Britain's coasts",
-      "caption": "Grey seal pups in winter: Britain's beaches are full of new life right now.\n\nFrom late autumn into winter, grey seals gather on beaches and islands around the UK to give birth. Places like Donna Nook, Blakeney Point and the Farne Islands become some of the busiest wildlife spots in the country.\n\nThe pups are born with fluffy white coats and grow remarkably fast. Their mothers' milk is extremely rich in fat, which helps a pup gain weight quickly, often tripling its birth weight in about three weeks. After that, the mother leaves, and the pup must learn to survive at sea on its own.\n\nIf you visit a colony, stay well back and follow the rangers' guidance, because disturbing mothers can put pups at risk.\n\nHave you ever visited a seal colony in winter?\n\n#GreySeals #UKWildlife #WinterWildlife #WildWorldSeasons",
-      "first_comment": "Africa has its own river giants, and South Africa's Sand River is home to hippos you can watch from Singita Boulders Lodge. Affiliate link: safari.com/singita-boulders?a=GM26"
-    },
-    {
       "code": "R3",
       "type": "reel",
-      "slot": "19:30",
       "title": "Hunter's Playbook: The Cheetah's Short Window",
       "beats": [
         {
           "query": "cheetah",
           "text": "The fastest, but",
-          "say": "The cheetah is the fastest land animal, so why does it often miss?"
+          "say": "The cheetah is the fastest land animal, so why does it often miss?",
+          "pixabay_id": 192688
         },
         {
           "query": "cheetah running",
           "text": "Around 100 km/h",
-          "say": "It can sprint at around one hundred kilometres an hour."
+          "say": "It can sprint at around one hundred kilometres an hour.",
+          "pixabay_id": 307555
         },
         {
           "query": "cheetah",
           "text": "Only seconds",
-          "say": "But it can only keep that speed for a short burst."
+          "say": "But it can only keep that speed for a short burst.",
+          "pixabay_id": 287504
         },
         {
           "query": "gazelle",
           "text": "Prey dodges",
-          "say": "Quick prey zigzag, and many chases end without a catch."
+          "say": "Quick prey zigzag, and many chases end without a catch.",
+          "pixabay_id": 180680
         },
         {
           "query": "cheetah",
           "text": "Try again",
           "say": "So the cheetah rests, watches, and waits for its next chance.",
-          "loop": true
+          "loop": true,
+          "pixabay_id": 192688
         }
       ],
       "caption": "Cheetah hunting explained: the fastest land animal still misses many of its chases.\n\nCheetahs can sprint at around 100 km/h, but only for a short burst. Agile prey can zigzag away, so a cheetah stalks as close as possible before it runs, and many hunts still end in a miss.\n\nWhat surprises you more: how fast cheetahs are, or how often they miss?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Cheetah #AfricanWildlife #PredatorStrategy #HuntersPlaybook",
-      "first_comment": "Kruger is one of the places in South Africa where you might see a cheetah on the hunt. Affiliate link: safari.com/kruger-national-park?a=GM26"
+      "first_comment": "Kruger is one of the places in South Africa where you might see a cheetah on the hunt. Affiliate link: safari.com/kruger-national-park?a=GM26",
+      "slot": "21:50"
     }
-  ]
+  ],
+  "voice": "ljspeech"
 }
