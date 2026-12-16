@@ -21,11 +21,7 @@
      "start": 11.0,
      "text": "Read the antlers",
      "say": "Rivals judge those antlers from a distance before they get any closer.",
-     "move": "none",
-     "point": [
-      0.5,
-      0.38
-     ]
+     "move": "right"
     },
     {
      "query": "red deer rut",
