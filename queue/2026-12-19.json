@@ -5,53 +5,46 @@
       "code": "R1",
       "type": "reel",
       "slot": "02:30",
-      "title": "Wild Rivals #1: When Stags Lock Antlers",
+      "title": "Standoff #1: The Stag's Warning",
       "beats": [
         {
-          "query": "stags fighting",
-          "pixabay_id": 98392,
+          "query": "red deer rut",
+          "pixabay_id": 133684,
           "start": 0,
-          "text": "Antlers locked",
-          "say": "Two red deer stags, antlers locked. So who usually wins this?"
+          "text": "Rut season",
+          "say": "A red deer stag in the rut, carrying a full set of antlers."
         },
         {
-          "query": "stags fighting",
-          "pixabay_id": 98392,
+          "query": "red deer rut",
+          "pixabay_id": 133684,
           "start": 3.5,
-          "text": "A pushing match",
-          "say": "It is mostly a pushing match, each stag testing the other's strength."
+          "text": "Read the antlers",
+          "say": "Rivals judge those antlers from a distance before they get any closer."
         },
         {
-          "query": "stags fighting",
-          "pixabay_id": 98392,
+          "query": "red deer rut",
+          "pixabay_id": 133684,
           "start": 7,
-          "text": "Cousins of elk",
-          "say": "Red deer are close cousins of North America's elk, and rut the same way."
+          "text": "Then the roar",
+          "say": "Then comes the roar, a contest of who can call the longest."
         },
         {
-          "query": "stags fighting",
-          "pixabay_id": 98392,
+          "query": "red deer rut",
+          "pixabay_id": 133684,
           "start": 10.5,
-          "text": "Rare by design",
-          "say": "Fights like this are the last resort, after roaring and sizing up fail."
+          "text": "No clash needed",
+          "say": "Most rivals back off here, without a single clash of antlers."
         },
         {
-          "query": "stags fighting",
-          "pixabay_id": 98392,
-          "start": 14,
-          "text": "One gives way",
-          "say": "Usually one stag gives way and walks off, and the contest is over."
-        },
-        {
-          "query": "stags fighting",
-          "pixabay_id": 98392,
+          "query": "red deer rut",
+          "pixabay_id": 133684,
           "start": 0,
-          "text": "Wild Rivals",
-          "say": "Strength decides it, and the loser lives to rut another year.",
+          "text": "Standoff",
+          "say": "Antlers and a roar: the standoff that prevents most fights.",
           "loop": true
         }
       ],
-      "caption": "Why do stags lock antlers? It is the final test of the rut.\n\nRed deer stags, close cousins of North American elk, only push antlers together when roaring and sizing each other up have not settled things. Most contests end with one stag simply giving way.\n\nHave you ever watched deer in the rut?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#RedDeer #DeerRut #WildlifeBehavior #WildRivals",
+      "caption": "How do red deer stags avoid fights? They warn first.\n\nIn the autumn rut, a stag's antlers and his roar tell rivals how strong he is. Most challengers back off before any clash, which saves both animals energy and injury.\n\nHave you ever watched deer during the rut?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#RedDeer #DeerRut #WildlifeBehavior #Standoff",
       "first_comment": "Prefer watching animal behaviour unfold slowly over several days? A multi-day tracking safari at Londolozi is built for that. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
     },
     {
@@ -70,39 +63,39 @@
       "code": "R2",
       "type": "reel",
       "slot": "12:10",
-      "title": "Wild Rivals #2: Why Kangaroos Box",
+      "title": "Wild Rivals #1: Why Kangaroos Box",
       "beats": [
         {
           "query": "kangaroos fighting",
-          "pixabay_id": 240271,
+          "pixabay_id": 277212,
           "start": 0,
           "text": "Kangaroo boxing",
           "say": "Why do kangaroos stand up and box each other like this?"
         },
         {
           "query": "kangaroos fighting",
-          "pixabay_id": 240271,
+          "pixabay_id": 277212,
           "start": 2,
           "text": "Practice rounds",
           "say": "Young males spar to test their strength and practise for later."
         },
         {
           "query": "kangaroos fighting",
-          "pixabay_id": 240271,
+          "pixabay_id": 277212,
           "start": 4,
           "text": "Arms and balance",
           "say": "They grapple with their forearms while balancing on strong hind legs."
         },
         {
           "query": "kangaroos fighting",
-          "pixabay_id": 240271,
+          "pixabay_id": 277212,
           "start": 6,
           "text": "Rank, not rage",
           "say": "Contests like this sort out rank, and one usually backs off."
         },
         {
           "query": "kangaroos fighting",
-          "pixabay_id": 240271,
+          "pixabay_id": 277212,
           "start": 0,
           "text": "Wild Rivals",
           "say": "So that boxing match is really a ranking test.",
@@ -128,21 +121,21 @@
       "code": "R3",
       "type": "reel",
       "slot": "21:50",
-      "title": "Standoff #1: The Hippo Yawn",
+      "title": "Standoff #2: The Hippo Yawn",
       "beats": [
         {
           "query": "hippo yawning",
           "pixabay_id": 388016,
           "start": 0,
-          "text": "Not tired at all",
-          "say": "When a hippo opens its mouth this wide, it is not tired."
+          "text": "Not a yawn",
+          "say": "Watch this hippo rise from the river. This is not a yawn."
         },
         {
           "query": "hippo yawning",
           "pixabay_id": 388016,
-          "start": 2,
+          "start": 3.0,
           "text": "A threat display",
-          "say": "This gape is a warning, showing off long lower canine teeth."
+          "say": "That huge gape is a warning, showing off long lower canine teeth."
         },
         {
           "query": "hippo grazing",
@@ -162,8 +155,8 @@
           "query": "hippo yawning",
           "pixabay_id": 388016,
           "start": 0,
-          "text": "Read the yawn",
-          "say": "So when you see that yawn on safari, give it plenty of space.",
+          "text": "Give it space",
+          "say": "Next time a hippo rises like this, watch for the gape and give it space.",
           "loop": true
         }
       ],
