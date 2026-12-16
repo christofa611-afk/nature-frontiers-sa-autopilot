@@ -12,28 +12,36 @@
           "pixabay_id": 133684,
           "start": 4.0,
           "text": "Rut season",
-          "say": "A red deer stag in the rut, carrying a full set of antlers."
+          "say": "A red deer stag in the rut, carrying a full set of antlers.",
+          "move": "in"
         },
         {
           "query": "red deer rut",
           "pixabay_id": 133684,
           "start": 11.0,
           "text": "Read the antlers",
-          "say": "Rivals judge those antlers from a distance before they get any closer."
+          "say": "Rivals judge those antlers from a distance before they get any closer.",
+          "move": "none",
+          "point": [
+            0.5,
+            0.38
+          ]
         },
         {
           "query": "red deer rut",
           "pixabay_id": 133684,
           "start": 7.0,
           "text": "Then the roar",
-          "say": "Then comes the roar, a contest of who can call the longest."
+          "say": "Then comes the roar, a contest of who can call the longest.",
+          "move": "out"
         },
         {
           "query": "red deer rut",
           "pixabay_id": 133684,
           "start": 13.0,
           "text": "No clash needed",
-          "say": "Most rivals back off here, without a single clash of antlers."
+          "say": "Most rivals back off here, without a single clash of antlers.",
+          "move": "left"
         },
         {
           "query": "red deer rut",
@@ -41,7 +49,8 @@
           "start": 7.5,
           "text": "Standoff",
           "say": "Antlers and a roar: the standoff that prevents most fights.",
-          "loop": true
+          "loop": true,
+          "move": "in"
         }
       ],
       "caption": "How do red deer stags avoid fights? They warn first.\n\nIn the autumn rut, a stag's antlers and his roar tell rivals how strong he is. Most challengers back off before any clash, which saves both animals energy and injury.\n\nHave you ever watched deer during the rut?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#RedDeer #DeerRut #WildlifeBehavior #Standoff",
@@ -70,28 +79,39 @@
           "pixabay_id": 277212,
           "start": 0,
           "text": "Kangaroo boxing",
-          "say": "Why do kangaroos stand up and box each other like this?"
+          "say": "Why do kangaroos stand up and box each other like this?",
+          "move": "out"
         },
         {
           "query": "kangaroos fighting",
           "pixabay_id": 277212,
           "start": 2,
           "text": "Practice rounds",
-          "say": "Young males spar to test their strength and practise for later."
+          "say": "Young males spar to test their strength and practise for later.",
+          "move": "right"
         },
         {
           "query": "kangaroos fighting",
           "pixabay_id": 277212,
           "start": 4,
           "text": "Arms and balance",
-          "say": "They grapple with their forearms while balancing on strong hind legs."
+          "say": "They grapple with their forearms while balancing on strong hind legs.",
+          "move": "none",
+          "point": [
+            0.5,
+            0.5
+          ]
         },
         {
           "query": "kangaroos fighting",
           "pixabay_id": 277212,
           "start": 6,
           "text": "Rank, not rage",
-          "say": "Contests like this sort out rank, and one usually backs off."
+          "say": "Contests like this sort out rank, and one usually backs off.",
+          "card": {
+            "big": "Rank",
+            "small": "sparring sorts out who outranks whom"
+          }
         },
         {
           "query": "kangaroos fighting",
@@ -99,7 +119,8 @@
           "start": 0,
           "text": "Wild Rivals",
           "say": "So that boxing match is really a ranking test.",
-          "loop": true
+          "loop": true,
+          "move": "in"
         }
       ],
       "caption": "Why do kangaroos box? Mostly to sort out who ranks where.\n\nYoung male kangaroos spar like this to test each other and practise. Adult males contest rank in the same way, and the loser usually just hops away.\n\nHave you ever seen kangaroos sparring in the wild?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Kangaroo #KangarooBoxing #AustralianWildlife #WildRivals",
