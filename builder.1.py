@@ -1,0 +1,440 @@
+#!/usr/bin/env python3
+"""Nature Frontiers SA autopilot builder.
+
+Reads queue/<date>.json files that have no matching built/<date>.done marker,
+builds each post (Reels from free Pixabay (or Pexels) footage + offline Piper narration,
+image posts from free Pexels photos + text overlay) and writes them to
+out/<date>/ with a manifest.json. The GitHub workflow uploads out/<date>/ as a
+release named posts-<date>.
+
+Plan: the daily Claude task drops plan-<date>.json files into a public Google
+Drive folder (PLAN_FOLDER_ID); each new day is copied to queue/<date>.json.
+
+Day format:
+{
+  "date": "2026-12-18",
+  "posts": [
+    {"code": "R1", "type": "reel", "slot": "03:00", "title": "...",
+     "beats": [{"query": "bison snow", "text": "On-screen words", "say": "Narration line",
+                "pixabay_id": 240271, "start": 4.5, "must": ["kangaroo", "fight"]}, ...],
+     (pixabay_id, start and must are optional: pixabay_id pins an exact clip, which
+      can be reused by several beats at different start seconds; must lists words
+      that have to appear in the clip's tags when no id is pinned)
+     "caption": "...", "first_comment": "..."},
+    {"code": "I1", "type": "image", "slot": "09:00", "title": "...",
+     "query": "giraffe", "pixabay_id": 123456 (optional exact photo), "overlay": "8-15 word headline", "subtext": "optional line",
+     "caption": "...", "first_comment": "..."}
+  ]
+}
+
+Local test mode: set NF_OFFLINE=1 to use generated test footage and silent
+narration (no network needed).
+"""
+import json
+import os
+import random
+import shutil
+import subprocess
+import sys
+import tempfile
+import textwrap
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+ROOT = Path(__file__).resolve().parent
+QUEUE = ROOT / "queue"
+BUILT = ROOT / "built"
+OUT = ROOT / "out"
+USED = ROOT / "data" / "used_media.json"
+OFFLINE = os.environ.get("NF_OFFLINE") == "1"
+PEXELS_KEY = os.environ.get("PEXELS_API_KEY", "")
+PIXABAY_KEY = os.environ.get("PIXABAY_API_KEY", "")
+PIPER_BIN = os.environ.get("PIPER_BIN", "piper/piper")
+PIPER_MODEL = os.environ.get("PIPER_MODEL", "voices/en_US-ryan-high.onnx")
+W, H = 1080, 1920          # Reel frame
+IW, IH = 1080, 1350        # 4:5 image post
+FONT_BOLD = next((p for p in [
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+    "/usr/share/fonts/dejavu/DejaVuSans-Bold.ttf"] if Path(p).exists()), None)
+
+
+def font(size):
+    return ImageFont.truetype(FONT_BOLD, size) if FONT_BOLD else ImageFont.load_default()
+
+
+def run(cmd):
+    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+
+
+def probe_duration(path):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                          "-of", "default=nw=1:nk=1", str(path)],
+                         capture_output=True, text=True, check=True).stdout.strip()
+    return float(out or 0)
+
+
+# ---------------------------------------------------------------- media sources
+def load_used():
+    if USED.exists():
+        return set(json.loads(USED.read_text()))
+    return set()
+
+
+def save_used(used):
+    USED.parent.mkdir(parents=True, exist_ok=True)
+    USED.write_text(json.dumps(sorted(used)))
+
+
+def pexels(path, params):
+    import requests
+    r = requests.get(f"https://api.pexels.com/{path}", params=params,
+                     headers={"Authorization": PEXELS_KEY}, timeout=30)
+    r.raise_for_status()
+    return r.json()
+
+
+def pixabay(path, params):
+    import requests
+    params = dict(params, key=PIXABAY_KEY, safesearch="true")
+    r = requests.get(f"https://pixabay.com/api/{path}", params=params, timeout=30)
+    r.raise_for_status()
+    return r.json()
+
+
+def _pixabay_pick(v, tmp, used):
+    vid = f"x{v['id']}"
+    vids = v.get("videos", {})
+    pick = next((vids[k] for k in ("large", "medium", "small")
+                 if vids.get(k, {}).get("url") and (vids[k].get("height") or 0) >= 540), None)
+    if not pick:
+        return None
+    p = tmp / f"{vid}.mp4"
+    if not p.exists():
+        download(pick["url"], p)
+    used.add(vid)
+    return p, {"id": vid, "by": v.get("user", "Pixabay"), "url": v.get("pageURL", ""), "site": "Pixabay"}
+
+
+def find_video_pixabay(query, min_len, used, tmp, pin=None, must=None):
+    """pin: exact Pixabay video id chosen by the planner (may be reused across beats).
+    must: words that must all appear in the clip's tags (e.g. ["kangaroo", "fight"])."""
+    if pin:
+        hits = pixabay("videos/", {"id": str(pin).lstrip("x")}).get("hits", [])
+        if hits:
+            got = _pixabay_pick(hits[0], tmp, used)
+            if got:
+                return got
+        raise RuntimeError(f"pinned Pixabay video {pin} not available")
+    must = [m.lower() for m in (must or [])]
+    for page in (1, 2, 3):
+        hits = pixabay("videos/", {"q": query, "per_page": 50, "page": page}).get("hits", [])
+        for v in hits:
+            vid = f"x{v['id']}"
+            if vid in used or v.get("duration", 0) < min_len:
+                continue
+            tags = (v.get("tags") or "").lower()
+            if must and not all(m in tags for m in must):
+                continue
+            got = _pixabay_pick(v, tmp, used)
+            if got:
+                return got
+        if len(hits) < 50:
+            break
+    raise RuntimeError(f"no usable footage for '{query}'" + (f" with tags {must}" if must else ""))
+
+
+def find_photo_pixabay(query, used, tmp, pin=None):
+    if pin:
+        hits = pixabay("", {"id": str(pin).lstrip("y")}).get("hits", [])
+        if not hits:
+            raise RuntimeError(f"pinned Pixabay photo {pin} not available")
+        ph = hits[0]
+        pid = f"y{ph['id']}"
+        p = tmp / f"{pid}.jpg"
+        download(ph.get("largeImageURL") or ph["webformatURL"], p)
+        used.add(pid)
+        return p, {"id": pid, "by": ph.get("user", "Pixabay"), "url": ph.get("pageURL", ""), "site": "Pixabay"}
+    for orient in ("vertical", "all"):
+        hits = pixabay("", {"q": query, "image_type": "photo", "orientation": orient,
+                            "per_page": 50, "min_width": 1080}).get("hits", [])
+        for ph in hits:
+            pid = f"y{ph['id']}"
+            if pid in used:
+                continue
+            p = tmp / f"{pid}.jpg"
+            download(ph["largeImageURL"], p)
+            used.add(pid)
+            return p, {"id": pid, "by": ph.get("user", "Pixabay"), "url": ph.get("pageURL", ""), "site": "Pixabay"}
+    raise RuntimeError(f"no usable photo for '{query}'")
+
+
+def download(url, dest):
+    import requests
+    with requests.get(url, stream=True, timeout=120) as r:
+        r.raise_for_status()
+        with open(dest, "wb") as f:
+            for chunk in r.iter_content(1 << 20):
+                f.write(chunk)
+
+
+def find_video(query, min_len, used, tmp, pin=None, must=None):
+    """Return (path, credit) for a free clip matching query (Pixabay first, Pexels fallback)."""
+    if OFFLINE:
+        p = tmp / f"test_{random.randint(0, 1 << 30)}.mp4"
+        run(["ffmpeg", "-y", "-f", "lavfi", "-i",
+             f"testsrc2=size=720x1280:rate=24:duration={min_len + 1}", "-pix_fmt", "yuv420p", str(p)])
+        return p, {"id": "offline", "by": "test", "url": ""}
+    if PIXABAY_KEY:
+        return find_video_pixabay(query, min_len, used, tmp, pin=pin, must=must)
+    for orient in ("portrait", None):
+        params = {"query": query, "per_page": 30, "size": "medium"}
+        if orient:
+            params["orientation"] = orient
+        res = pexels("videos/search", params).get("videos", [])
+        for v in res:
+            vid = f"v{v['id']}"
+            if vid in used or v.get("duration", 0) < min_len:
+                continue
+            files = [f for f in v.get("video_files", [])
+                     if f.get("file_type") == "video/mp4" and (f.get("width") or 0) >= 640]
+            if not files:
+                continue
+            files.sort(key=lambda f: abs((f.get("height") or 0) - 1920))
+            p = tmp / f"{vid}.mp4"
+            download(files[0]["link"], p)
+            used.add(vid)
+            return p, {"id": vid, "by": v.get("user", {}).get("name", "Pexels"), "url": v.get("url", ""), "site": "Pexels"}
+    raise RuntimeError(f"no usable footage for '{query}'")
+
+
+def find_photo(query, used, tmp, pin=None):
+    if OFFLINE:
+        p = tmp / "test.jpg"
+        Image.new("RGB", (1200, 1800), (70, 90, 60)).save(p)
+        return p, {"id": "offline", "by": "test", "url": ""}
+    if PIXABAY_KEY:
+        return find_photo_pixabay(query, used, tmp, pin=pin)
+    for orient in ("portrait", None):
+        params = {"query": query, "per_page": 30}
+        if orient:
+            params["orientation"] = orient
+        for ph in pexels("v1/search", params).get("photos", []):
+            pid = f"p{ph['id']}"
+            if pid in used:
+                continue
+            p = tmp / f"{pid}.jpg"
+            download(ph["src"]["large2x"], p)
+            used.add(pid)
+            return p, {"id": pid, "by": ph.get("photographer", "Pexels"), "url": ph.get("url", ""), "site": "Pexels"}
+    raise RuntimeError(f"no usable photo for '{query}'")
+
+
+# ---------------------------------------------------------------- narration
+def tts(text, dest):
+    if OFFLINE or not Path(PIPER_BIN).exists():
+        if not OFFLINE:
+            raise RuntimeError("Piper TTS not installed")
+        secs = max(1.5, len(text.split()) / 2.6)
+        run(["ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=22050:cl=mono", "-t", f"{secs:.2f}", str(dest)])
+        return
+    subprocess.run([PIPER_BIN, "--model", PIPER_MODEL, "--output_file", str(dest),
+                    "--length_scale", "1.0", "--sentence_silence", "0.15"],
+                   input=text.encode(), check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+
+
+# ---------------------------------------------------------------- overlays
+def caption_png(text, dest, width=W, height=H):
+    """Bold on-screen words with a soft dark band, placed in the upper-middle (safe zone)."""
+    img = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    if text:
+        f = font(68)
+        lines = textwrap.wrap(text.upper(), width=20)[:3]
+        d = ImageDraw.Draw(img)
+        lh = 84
+        block = lh * len(lines)
+        y0 = int(height * 0.18)
+        band = Image.new("RGBA", (width, block + 60), (0, 0, 0, 120))
+        img.alpha_composite(band, (0, y0 - 30))
+        for i, ln in enumerate(lines):
+            tw = d.textlength(ln, font=f)
+            x = (width - tw) / 2
+            y = y0 + i * lh
+            d.text((x + 3, y + 3), ln, font=f, fill=(0, 0, 0, 200))
+            d.text((x, y), ln, font=f, fill=(255, 255, 255, 255))
+    img.save(dest)
+
+
+def build_reel(post, outdir, used, tmp):
+    beats = post["beats"]
+    segs, credits, audio_parts = [], [], []
+    first_clip = None
+    pinned = {}
+    for i, b in enumerate(beats):
+        wav = tmp / f"{post['code']}_{i}.wav"
+        tts(b.get("say", ""), wav)
+        dur = max(2.6, min(5.0, probe_duration(wav) + 0.35))
+        if b.get("loop") and first_clip is not None and not b.get("pixabay_id"):
+            clip, cr = first_clip, None
+        else:
+            pin = b.get("pixabay_id")
+            if pin and str(pin) in pinned:
+                clip, cr = pinned[str(pin)], None
+            else:
+                clip, cr = find_video(b["query"], dur + 1, used, tmp, pin=pin, must=b.get("must"))
+                if pin:
+                    pinned[str(pin)] = clip
+            if first_clip is None:
+                first_clip = clip
+        if cr and cr["id"] not in {c["id"] for c in credits}:
+            credits.append(cr)
+        cap = tmp / f"{post['code']}_{i}.png"
+        caption_png(b.get("text", ""), cap)
+        seg = tmp / f"{post['code']}_{i}.mp4"
+        clip_len = probe_duration(clip)
+        if b.get("start") is not None:
+            start = max(0.0, min(float(b["start"]), clip_len - dur - 0.05))
+        else:
+            start = 0.0 if b.get("loop") else min(1.0, max(0.0, clip_len - dur - 0.1))
+        run(["ffmpeg", "-y", "-ss", f"{start:.2f}", "-t", f"{dur:.2f}", "-i", str(clip), "-i", str(cap),
+             "-filter_complex",
+             f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,fps=30,"
+             f"eq=contrast=1.04:saturation=1.06[v];[v][1:v]overlay=0:0[o]",
+             "-map", "[o]", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+             "-pix_fmt", "yuv420p", str(seg)])
+        padded = tmp / f"{post['code']}_{i}_pad.wav"
+        run(["ffmpeg", "-y", "-i", str(wav), "-af", f"apad,atrim=0:{dur:.2f}", "-ar", "44100", "-ac", "2", str(padded)])
+        segs.append(seg)
+        audio_parts.append(padded)
+    lst = tmp / f"{post['code']}_list.txt"
+    lst.write_text("".join(f"file '{s}'\n" for s in segs))
+    vid = tmp / f"{post['code']}_v.mp4"
+    run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(vid)])
+    alst = tmp / f"{post['code']}_alist.txt"
+    alst.write_text("".join(f"file '{a}'\n" for a in audio_parts))
+    aud = tmp / f"{post['code']}_a.wav"
+    run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(alst), "-c", "copy", str(aud)])
+    final = outdir / f"{post['code']}.mp4"
+    run(["ffmpeg", "-y", "-i", str(vid), "-i", str(aud), "-map", "0:v", "-map", "1:a",
+         "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(final)])
+    return final, credits
+
+
+def build_image(post, outdir, used, tmp):
+    src, cr = find_photo(post["query"], used, tmp, pin=post.get("pixabay_id"))
+    img = Image.open(src).convert("RGB")
+    s = max(IW / img.width, IH / img.height)
+    img = img.resize((round(img.width * s), round(img.height * s)), Image.LANCZOS)
+    left, top = (img.width - IW) // 2, (img.height - IH) // 2
+    img = img.crop((left, top, left + IW, top + IH)).convert("RGBA")
+    # gradient band in the top third for legibility
+    grad = Image.new("RGBA", (IW, int(IH * 0.42)), (0, 0, 0, 0))
+    gd = ImageDraw.Draw(grad)
+    for y in range(grad.height):
+        a = int(175 * (1 - y / grad.height))
+        gd.line([(0, y), (IW, y)], fill=(0, 0, 0, a))
+    img.alpha_composite(grad, (0, 0))
+    d = ImageDraw.Draw(img)
+    f1, f2 = font(64), font(36)
+    y = 70
+    for ln in textwrap.wrap(post["overlay"], width=24)[:4]:
+        tw = d.textlength(ln, font=f1)
+        d.text(((IW - tw) / 2 + 3, y + 3), ln, font=f1, fill=(0, 0, 0, 220))
+        d.text(((IW - tw) / 2, y), ln, font=f1, fill=(255, 255, 255, 255))
+        y += 78
+    if post.get("subtext"):
+        y += 10
+        for ln in textwrap.wrap(post["subtext"], width=44)[:2]:
+            tw = d.textlength(ln, font=f2)
+            d.text(((IW - tw) / 2, y), ln, font=f2, fill=(235, 225, 190, 255))
+            y += 46
+    final = outdir / f"{post['code']}.jpg"
+    img.convert("RGB").save(final, quality=92)
+    return final, [cr]
+
+
+# ---------------------------------------------------------------- plan sync
+PLAN_FOLDER_ID = os.environ.get("PLAN_FOLDER_ID", "1HWuC45JLhAlplAGbtiSS7edBlnMOGGkW")
+
+
+def sync_plan():
+    """Copy new day plans from the shared Google Drive folder into queue/.
+
+    The daily Claude task drops files named plan-YYYY-MM-DD.json into a public
+    Drive folder. Each file holds one day ({"date": ..., "posts": [...]})."""
+    if OFFLINE or not PLAN_FOLDER_ID:
+        return
+    import re
+    import requests
+    html = requests.get(f"https://drive.google.com/embeddedfolderview?id={PLAN_FOLDER_ID}",
+                        timeout=60).text
+    ids = list(dict.fromkeys(re.findall(r"/file/d/([A-Za-z0-9_-]{20,})", html)))
+    import datetime
+    today = (datetime.datetime.utcnow() + datetime.timedelta(hours=2)).strftime("%Y-%m-%d")
+    QUEUE.mkdir(exist_ok=True)
+    for fid in ids:
+        try:
+            r = requests.get("https://drive.google.com/uc", params={"export": "download", "id": fid},
+                             timeout=60, stream=True)
+            if int(r.headers.get("Content-Length") or 0) > 2_000_000:
+                continue
+            data = r.raw.read(2_000_000, decode_content=True)
+            day = json.loads(data)
+        except Exception:
+            continue
+        days = day.get("days", [day]) if isinstance(day, dict) else []
+        for d in days:
+            if not isinstance(d, dict) or "date" not in d or "posts" not in d:
+                continue
+            q = QUEUE / f"{d['date']}.json"
+            b = BUILT / f"{d['date']}.json"
+            if not q.exists() and not b.exists():
+                q.write_text(json.dumps(d, indent=2))
+                print(f"queued {d['date']} from plan folder")
+            elif q.exists() and d["date"] >= today and json.loads(q.read_text()) != d:
+                # the plan for a coming day was replaced in Drive: rebuild that day
+                q.write_text(json.dumps(d, indent=2))
+                if b.exists():
+                    b.unlink()
+                print(f"plan for {d['date']} changed: queued for rebuild")
+
+
+# ---------------------------------------------------------------- main
+def main():
+    if not OFFLINE and not (PIXABAY_KEY or PEXELS_KEY):
+        sys.exit("PIXABAY_API_KEY secret is missing")
+    BUILT.mkdir(exist_ok=True)
+    sync_plan()
+    used = load_used()
+    built_any = False
+    for qf in sorted(QUEUE.glob("*.json")):
+        date = qf.stem
+        if (BUILT / f"{date}.json").exists():
+            continue
+        spec = json.loads(qf.read_text())
+        outdir = OUT / date
+        outdir.mkdir(parents=True, exist_ok=True)
+        manifest = {"date": date, "posts": []}
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            for post in spec["posts"]:
+                entry = {k: post.get(k) for k in ("code", "type", "slot", "title", "caption", "first_comment")}
+                try:
+                    if post["type"] == "reel":
+                        path, credits = build_reel(post, outdir, used, tmp)
+                    else:
+                        path, credits = build_image(post, outdir, used, tmp)
+                    entry.update(file=path.name, credits=credits, ok=True)
+                except Exception as e:  # keep going; report the failure
+                    entry.update(ok=False, error=str(e)[:300])
+                manifest["posts"].append(entry)
+                print(f"{date} {post['code']}: {'ok' if entry['ok'] else 'FAILED ' + entry['error']}")
+        (outdir / "manifest.json").write_text(json.dumps(manifest, indent=2))
+        (BUILT / f"{date}.json").write_text(json.dumps(manifest, indent=2))
+        built_any = True
+    save_used(used)
+    print("built" if built_any else "nothing to build")
+
+
+if __name__ == "__main__":
+    main()
