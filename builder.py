@@ -51,7 +51,7 @@ OFFLINE = os.environ.get("NF_OFFLINE") == "1"
 PEXELS_KEY = os.environ.get("PEXELS_API_KEY", "")
 PIXABAY_KEY = os.environ.get("PIXABAY_API_KEY", "")
 PIPER_BIN = os.environ.get("PIPER_BIN", "piper/piper")
-PIPER_MODEL = os.environ.get("PIPER_MODEL", "voices/en_US-ryan-high.onnx")
+PIPER_MODEL = os.environ.get("PIPER_MODEL", "voices/en_US-ljspeech-high.onnx")
 W, H = 1080, 1920          # Reel frame
 IW, IH = 1080, 1350        # 4:5 image post
 FONT_BOLD = next((p for p in [

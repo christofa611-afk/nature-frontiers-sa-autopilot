@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-18",
+  "posts": [
+    {
+      "code": "R2",
+      "type": "reel",
+      "title": "Built to Survive: Why Koalas Sleep So Much",
+      "beats": [
+        {
+          "query": "koala",
+          "text": "20 hours of sleep?",
+          "say": "Why does a koala sleep up to twenty hours a day?",
+          "pixabay_id": 177369
+        },
+        {
+          "query": "koala eucalyptus",
+          "text": "A leaf-only diet",
+          "say": "Its diet is almost nothing but eucalyptus leaves.",
+          "pixabay_id": 304418
+        },
+        {
+          "query": "koala tree",
+          "text": "Toxic to most",
+          "say": "Those leaves are tough, low in energy and toxic to most animals.",
+          "pixabay_id": 341430
+        },
+        {
+          "query": "koala",
+          "text": "Not a bear!",
+          "say": "And no, koalas are not bears. They are marsupials.",
+          "pixabay_id": 219571
+        },
+        {
+          "query": "koala sleeping",
+          "text": "Survival, not laziness",
+          "say": "So all that sleep saves energy. It is survival, not laziness.",
+          "loop": true,
+          "pixabay_id": 177369
+        }
+      ],
+      "caption": "Why do koalas sleep so much? The answer is their diet.\n\nKoalas feed almost entirely on eucalyptus leaves, which are tough, low in energy and toxic to most animals. Sleeping up to around 20 hours a day helps them save energy while their gut slowly digests those leaves.\n\nDid you know koalas are marsupials, not bears?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Koala #AustralianWildlife #AnimalFacts #BuiltToSurvive",
+      "first_comment": "Want more surprising animal facts like this, explained in simple visual guides? Affiliate link: selar.com/m/kehinde-ajiboye3108854",
+      "slot": "12:10"
+    }
+  ],
+  "voice": "ljspeech"
+}

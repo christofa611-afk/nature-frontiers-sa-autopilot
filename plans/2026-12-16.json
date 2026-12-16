@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-16",
+  "posts": [
+    {
+      "code": "R3",
+      "type": "reel",
+      "slot": "21:50",
+      "title": "Standoff #2: The Hippo Yawn",
+      "beats": [
+        {
+          "query": "hippo yawning",
+          "pixabay_id": 388016,
+          "start": 0,
+          "text": "Not a yawn",
+          "say": "Watch this hippo rise from the river. This is not a yawn."
+        },
+        {
+          "query": "hippo yawning",
+          "pixabay_id": 388016,
+          "start": 3.0,
+          "text": "A threat display",
+          "say": "That huge gape is a warning, showing off long lower canine teeth."
+        },
+        {
+          "query": "hippo grazing",
+          "pixabay_id": 82210,
+          "start": 0,
+          "text": "River and bank",
+          "say": "Bulls guard a stretch of river and the grassy banks beside it."
+        },
+        {
+          "query": "hippo yawning",
+          "pixabay_id": 388016,
+          "start": 3.5,
+          "text": "Display before contact",
+          "say": "Most disputes end with this display, when the weaker hippo backs away."
+        },
+        {
+          "query": "hippo yawning",
+          "pixabay_id": 388016,
+          "start": 0,
+          "text": "Give it space",
+          "say": "Next time a hippo rises like this, watch for the gape and give it space.",
+          "loop": true
+        }
+      ],
+      "caption": "Why do hippos yawn? Often it is a warning, not tiredness.\n\nA wide gape shows rivals the long lower canines a bull carries. Many disputes over a stretch of river end with this display, before any contact.\n\nHave you ever seen a hippo yawn on safari?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Hippo #AfricanWildlife #Standoff #KrugerNationalPark",
+      "first_comment": "The Sand River at Singita Boulders is a calm place to watch hippos behave naturally. Affiliate link: safari.com/singita-boulders?a=GM26"
+    }
+  ],
+  "voice": "ljspeech"
+}

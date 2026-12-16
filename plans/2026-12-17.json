@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-17",
+  "posts": [
+    {
+      "code": "R3",
+      "type": "reel",
+      "title": "Hunter's Playbook: The Cheetah's Short Window",
+      "beats": [
+        {
+          "query": "cheetah",
+          "text": "The fastest, but",
+          "say": "The cheetah is the fastest land animal, so why does it often miss?",
+          "pixabay_id": 192688
+        },
+        {
+          "query": "cheetah running",
+          "text": "Around 100 km/h",
+          "say": "It can sprint at around one hundred kilometres an hour.",
+          "pixabay_id": 307555
+        },
+        {
+          "query": "cheetah",
+          "text": "Only seconds",
+          "say": "But it can only keep that speed for a short burst.",
+          "pixabay_id": 287504
+        },
+        {
+          "query": "gazelle",
+          "text": "Prey dodges",
+          "say": "Quick prey zigzag, and many chases end without a catch.",
+          "pixabay_id": 180680
+        },
+        {
+          "query": "cheetah",
+          "text": "Try again",
+          "say": "So the cheetah rests, watches, and waits for its next chance.",
+          "loop": true,
+          "pixabay_id": 192688
+        }
+      ],
+      "caption": "Cheetah hunting explained: the fastest land animal still misses many of its chases.\n\nCheetahs can sprint at around 100 km/h, but only for a short burst. Agile prey can zigzag away, so a cheetah stalks as close as possible before it runs, and many hunts still end in a miss.\n\nWhat surprises you more: how fast cheetahs are, or how often they miss?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Cheetah #AfricanWildlife #PredatorStrategy #HuntersPlaybook",
+      "first_comment": "Kruger is one of the places in South Africa where you might see a cheetah on the hunt. Affiliate link: safari.com/kruger-national-park?a=GM26",
+      "slot": "21:50"
+    }
+  ],
+  "voice": "ljspeech"
+}
