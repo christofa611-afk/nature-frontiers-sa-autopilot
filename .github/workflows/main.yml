@@ -37,13 +37,12 @@ jobs:
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-          PLAN_URL: https://drive.google.com/uc?export=download&id=1rOFP5UGp5_aMyprSuCf3TlTQGH7--dK3
-        run: python build.py
+        run: python builder.1.py
 
       - name: Publish built media as releases
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python builder.py
+        run: |
           shopt -s nullglob
           for d in out/*/; do
             date=$(basename "$d")
