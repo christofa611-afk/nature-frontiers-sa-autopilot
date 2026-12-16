@@ -10,35 +10,35 @@
         {
           "query": "red deer rut",
           "pixabay_id": 133684,
-          "start": 0,
+          "start": 4.0,
           "text": "Rut season",
           "say": "A red deer stag in the rut, carrying a full set of antlers."
         },
         {
           "query": "red deer rut",
           "pixabay_id": 133684,
-          "start": 3.5,
+          "start": 11.0,
           "text": "Read the antlers",
           "say": "Rivals judge those antlers from a distance before they get any closer."
         },
         {
           "query": "red deer rut",
           "pixabay_id": 133684,
-          "start": 7,
+          "start": 7.0,
           "text": "Then the roar",
           "say": "Then comes the roar, a contest of who can call the longest."
         },
         {
           "query": "red deer rut",
           "pixabay_id": 133684,
-          "start": 10.5,
+          "start": 13.0,
           "text": "No clash needed",
           "say": "Most rivals back off here, without a single clash of antlers."
         },
         {
           "query": "red deer rut",
           "pixabay_id": 133684,
-          "start": 0,
+          "start": 7.5,
           "text": "Standoff",
           "say": "Antlers and a roar: the standoff that prevents most fights.",
           "loop": true
@@ -116,52 +116,6 @@
       "caption": "Impala rut explained: the season when quiet antelope get loud.\n\nFor most of the year, impala rams are easy to overlook in the bushveld of South Africa and its neighbours. Then, during the autumn rut, territorial rams start roaring and snorting, chasing rival males and herding females into their patch. A ram holding a territory spends so much energy defending it that he can lose condition quickly, and he is often pushed out by a fresher challenger after a few weeks.\n\nWhen two rams are well matched, they may lock their lyre-shaped horns and push, but most chases end with the intruder running off.\n\nIt is one of the easiest wildlife contests to watch on a game drive, because impala are everywhere in parks like Kruger.\n\nHave you ever heard an impala ram roaring?\n\n#Impala #KrugerNationalPark #AfricanWildlife #WildRivals",
       "first_comment": "Impala rams are one of the most common sights in Kruger, especially around the rut. Affiliate link: safari.com/kruger-national-park?a=GM26",
       "pixabay_id": 4479486
-    },
-    {
-      "code": "R3",
-      "type": "reel",
-      "slot": "21:50",
-      "title": "Standoff #2: The Hippo Yawn",
-      "beats": [
-        {
-          "query": "hippo yawning",
-          "pixabay_id": 388016,
-          "start": 0,
-          "text": "Not a yawn",
-          "say": "Watch this hippo rise from the river. This is not a yawn."
-        },
-        {
-          "query": "hippo yawning",
-          "pixabay_id": 388016,
-          "start": 3.0,
-          "text": "A threat display",
-          "say": "That huge gape is a warning, showing off long lower canine teeth."
-        },
-        {
-          "query": "hippo grazing",
-          "pixabay_id": 82210,
-          "start": 0,
-          "text": "River and bank",
-          "say": "Bulls guard a stretch of river and the grassy banks beside it."
-        },
-        {
-          "query": "hippo yawning",
-          "pixabay_id": 388016,
-          "start": 3.5,
-          "text": "Display before contact",
-          "say": "Most disputes end with this display, when the weaker hippo backs away."
-        },
-        {
-          "query": "hippo yawning",
-          "pixabay_id": 388016,
-          "start": 0,
-          "text": "Give it space",
-          "say": "Next time a hippo rises like this, watch for the gape and give it space.",
-          "loop": true
-        }
-      ],
-      "caption": "Why do hippos yawn? Often it is a warning, not tiredness.\n\nA wide gape shows rivals the long lower canines a bull carries. Many disputes over a stretch of river end with this display, before any contact.\n\nHave you ever seen a hippo yawn on safari?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Hippo #AfricanWildlife #Standoff #KrugerNationalPark",
-      "first_comment": "The Sand River at Singita Boulders is a calm place to watch hippos behave naturally. Affiliate link: safari.com/singita-boulders?a=GM26"
     }
   ]
 }
