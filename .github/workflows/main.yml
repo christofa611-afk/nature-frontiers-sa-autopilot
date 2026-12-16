@@ -28,7 +28,7 @@ jobs:
 
       - name: Install tools (ffmpeg, Pillow, Piper voice)
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core libimage-exiftool-perl
           pip install -q pillow requests
           curl -sSL -o piper.tgz https://github.com/rhasspy/piper/releases/download/2023.11.14-2/piper_linux_x86_64.tar.gz
           tar -xzf piper.tgz

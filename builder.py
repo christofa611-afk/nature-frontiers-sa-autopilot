@@ -265,6 +265,63 @@ def caption_png(text, dest, width=W, height=H):
     img.save(dest)
 
 
+def card_png(card, dest, width=W, height=H):
+    """Original fact card: a big figure and a short line, drawn by this builder."""
+    img = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    big = str(card.get("big", ""))[:14]
+    small = textwrap.wrap(str(card.get("small", "")), width=26)[:3]
+    fb, fs = font(150), font(58)
+    panel_h = 230 + 70 * len(small)
+    y0 = int(height * 0.40)
+    d.rounded_rectangle((70, y0 - 40, width - 70, y0 + panel_h), radius=36, fill=(10, 18, 12, 175),
+                        outline=(214, 170, 74, 255), width=5)
+    tw = d.textlength(big, font=fb)
+    d.text(((width - tw) / 2, y0), big, font=fb, fill=(240, 196, 92, 255))
+    for i, ln in enumerate(small):
+        tw = d.textlength(ln, font=fs)
+        d.text(((width - tw) / 2, y0 + 190 + i * 70), ln, font=fs, fill=(255, 255, 255, 255))
+    img.save(dest)
+
+
+def point_png(point, dest, width=W, height=H):
+    """Highlight ring drawn around the detail a beat talks about (x, y as 0-1 of the frame)."""
+    img = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    x, y = float(point[0]) * width, float(point[1]) * height
+    r = 120
+    d.ellipse((x - r, y - r, x + r, y + r), outline=(240, 196, 92, 255), width=9)
+    img.save(dest)
+
+
+MOVES = ["in", "left", "out", "right", "in", "none"]
+
+
+def motion_filter(move, dur):
+    """Slow camera move on a 9:16 frame: push in, pull out, pan left/right, or none."""
+    cover = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}"
+    n = max(1, int(dur * 30))
+    if move in ("in", "out"):
+        z = f"1+0.12*on/{n}" if move == "in" else f"1.12-0.12*on/{n}"
+        return (f"{cover},zoompan=z='{z}':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+                f":s={W}x{H}:fps=30")
+    if move in ("left", "right"):
+        big = f"scale={int(W*1.12)}:{int(H*1.12)}:force_original_aspect_ratio=increase,crop={int(W*1.12)}:{int(H*1.12)}"
+        x = f"(iw-{W})*(1-t/{dur:.2f})" if move == "left" else f"(iw-{W})*t/{dur:.2f}"
+        return f"{big},crop={W}:{H}:x='{x}':y='(ih-{H})/2'"
+    return cover
+
+
+def tag_ai_audio(path):
+    """Write IPTC provenance into the file: real footage combined with an AI (synthetic) voice."""
+    import shutil
+    if shutil.which("exiftool"):
+        subprocess.run(["exiftool", "-overwrite_original", "-q",
+                        "-XMP-iptcExt:DigitalSourceType=http://cv.iptc.org/newscodes/digitalsourcetype/compositeWithTrainedAlgorithmicMedia",
+                        "-XMP-dc:Description=Real wildlife footage with AI-generated narration (synthetic voice).",
+                        str(path)], check=False)
+
+
 def build_reel(post, outdir, used, tmp):
     beats = post["beats"]
     segs, credits, audio_parts = [], [], []
@@ -296,11 +353,30 @@ def build_reel(post, outdir, used, tmp):
             start = max(0.0, min(float(b["start"]), clip_len - dur - 0.05))
         else:
             start = 0.0 if b.get("loop") else min(1.0, max(0.0, clip_len - dur - 0.1))
-        run(["ffmpeg", "-y", "-ss", f"{start:.2f}", "-t", f"{dur:.2f}", "-i", str(clip), "-i", str(cap),
-             "-filter_complex",
-             f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,fps=30,"
-             f"eq=contrast=1.04:saturation=1.06[v];[v][1:v]overlay=0:0[o]",
-             "-map", "[o]", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+        move = b.get("move") or MOVES[(i + len(post.get("title", ""))) % len(MOVES)]
+        img_in = lambda p: ["-loop", "1", "-framerate", "30", "-t", f"{dur:.2f}", "-i", str(p)]
+        inputs = img_in(cap)
+        chain = f"[0:v]fps=30,{motion_filter(move, dur)},setsar=1,eq=contrast=1.04:saturation=1.06"
+        if b.get("card"):
+            chain += ",boxblur=12:2,eq=brightness=-0.18"
+        chain += "[v];[v][1:v]overlay=0:0:shortest=1[o0]"
+        last = "o0"
+        extra = []
+        if b.get("card"):
+            cp = tmp / f"{post['code']}_{i}_card.png"
+            card_png(b["card"], cp)
+            extra.append(cp)
+        if b.get("point"):
+            pp = tmp / f"{post['code']}_{i}_pt.png"
+            point_png(b["point"], pp)
+            extra.append(pp)
+        for k, e in enumerate(extra):
+            inputs += img_in(e)
+            chain += f";[{last}][{k + 2}:v]overlay=0:0:shortest=1[o{k + 1}]"
+            last = f"o{k + 1}"
+        run(["ffmpeg", "-y", "-ss", f"{start:.2f}", "-t", f"{dur:.2f}", "-i", str(clip), *inputs,
+             "-filter_complex", chain,
+             "-map", f"[{last}]", "-t", f"{dur:.2f}", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
              "-pix_fmt", "yuv420p", str(seg)])
         padded = tmp / f"{post['code']}_{i}_pad.wav"
         run(["ffmpeg", "-y", "-i", str(wav), "-af", f"apad,atrim=0:{dur:.2f}", "-ar", "44100", "-ac", "2", str(padded)])
@@ -317,6 +393,7 @@ def build_reel(post, outdir, used, tmp):
     final = outdir / f"{post['code']}.mp4"
     run(["ffmpeg", "-y", "-i", str(vid), "-i", str(aud), "-map", "0:v", "-map", "1:a",
          "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(final)])
+    tag_ai_audio(final)
     return final, credits
 
 
