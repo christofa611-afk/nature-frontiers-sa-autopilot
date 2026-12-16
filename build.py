@@ -7,8 +7,8 @@ image posts from free Pexels photos + text overlay) and writes them to
 out/<date>/ with a manifest.json. The GitHub workflow uploads out/<date>/ as a
 release named posts-<date>.
 
-Plan: the daily Claude task writes upcoming days to a shared Google Drive file
-(PLAN_URL, {"days": [<day>, ...]}); each day is copied to queue/<date>.json.
+Plan: the daily Claude task drops plan-<date>.json files into a public Google
+Drive folder (PLAN_FOLDER_ID); each new day is copied to queue/<date>.json.
 
 Day format:
 {
@@ -309,21 +309,40 @@ def build_image(post, outdir, used, tmp):
 
 
 # ---------------------------------------------------------------- plan sync
+PLAN_FOLDER_ID = os.environ.get("PLAN_FOLDER_ID", "1HWuC45JLhAlplAGbtiSS7edBlnMOGGkW")
+
+
 def sync_plan():
-    """Copy upcoming days from the shared plan file (Google Drive) into queue/."""
-    url = os.environ.get("PLAN_URL", "")
-    if not url or OFFLINE:
+    """Copy new day plans from the shared Google Drive folder into queue/.
+
+    The daily Claude task drops files named plan-YYYY-MM-DD.json into a public
+    Drive folder. Each file holds one day ({"date": ..., "posts": [...]})."""
+    if OFFLINE or not PLAN_FOLDER_ID:
         return
+    import re
     import requests
-    r = requests.get(url, timeout=60)
-    r.raise_for_status()
-    plan = r.json()
+    html = requests.get(f"https://drive.google.com/embeddedfolderview?id={PLAN_FOLDER_ID}",
+                        timeout=60).text
+    ids = list(dict.fromkeys(re.findall(r"/file/d/([A-Za-z0-9_-]{20,})", html)))
     QUEUE.mkdir(exist_ok=True)
-    for day in plan.get("days", []):
-        q = QUEUE / f"{day['date']}.json"
-        if not q.exists() and not (BUILT / f"{day['date']}.json").exists():
-            q.write_text(json.dumps(day, indent=2))
-            print(f"queued {day['date']} from plan")
+    for fid in ids:
+        try:
+            r = requests.get("https://drive.google.com/uc", params={"export": "download", "id": fid},
+                             timeout=60, stream=True)
+            if int(r.headers.get("Content-Length") or 0) > 2_000_000:
+                continue
+            data = r.raw.read(2_000_000, decode_content=True)
+            day = json.loads(data)
+        except Exception:
+            continue
+        days = day.get("days", [day]) if isinstance(day, dict) else []
+        for d in days:
+            if not isinstance(d, dict) or "date" not in d or "posts" not in d:
+                continue
+            q = QUEUE / f"{d['date']}.json"
+            if not q.exists() and not (BUILT / f"{d['date']}.json").exists():
+                q.write_text(json.dumps(d, indent=2))
+                print(f"queued {d['date']} from plan folder")
 
 
 # ---------------------------------------------------------------- main
