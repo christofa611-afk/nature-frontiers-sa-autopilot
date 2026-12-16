@@ -43,7 +43,7 @@ jobs:
       - name: Publish built media as releases
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
+        run: python builder.py
           shopt -s nullglob
           for d in out/*/; do
             date=$(basename "$d")
