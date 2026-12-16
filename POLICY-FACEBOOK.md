@@ -28,9 +28,12 @@ Owner's rules adopted 2026-12-16.
 AI-generated; the narration is an AI voice. Every Reel caption ends with "AI
 disclosure: the narration is an AI voice. Footage: real wildlife video by ... via
 Pixabay." Instagram Reels are sent with isAiGenerated = true. Metricool cannot switch
-on Facebook's "Add AI label" setting, so the Facebook label depends on the caption
-line until Metricool adds it (see Open gaps). Any AI-generated image or video must be
-labelled "AI-generated" in its footer and on Instagram.
+on Facebook's "Add AI label" setting, and neither can Buffer (checked 2026-12-16), so
+every Reel file also carries the IPTC provenance marker DigitalSourceType =
+compositeWithTrainedAlgorithmicMedia (real footage combined with AI-made audio), which
+Meta's systems read to apply "AI info" labels. The caption line stays as well. Any
+AI-generated image or video must be labelled "AI-generated" in its footer and on
+Instagram, and must keep any C2PA or IPTC metadata its tool wrote.
 
 ## 2. Original content and Limited Originality of Content (LOC)
 
@@ -54,7 +57,10 @@ labelled "AI-generated" in its footer and on Instagram.
 
 **How this system applies it:** every Reel has an original script written for its
 exact clip, explains behaviour and biology, and carries a "Field note" written from
-the frames. Captions, openers, closers and structures are never reused within 7
+the frames. The builder adds original editing on top of the footage: a slow camera
+move that changes from beat to beat (push in, pull out, pan), at least one original
+fact-card graphic per Reel where a number or fact deserves it, and a highlight ring
+pointing at the detail the narration describes. Captions, openers, closers and structures are never reused within 7
 days. The visual check rejects any frame showing a third-party watermark or logo.
 Risk to watch: Pixabay clips are free for anyone, so other pages may use the same
 footage. Original narration and analysis are what keep each Reel original.
@@ -151,9 +157,12 @@ place (see Open gaps).
 
 ## Open gaps (owner decisions)
 
-1. Facebook "Add AI label": Metricool's scheduling API has no Facebook AI-label
-   setting. Until it does, Facebook Reels rely on the caption disclosure. The owner
-   can add the label by hand in Meta Business Suite if Meta allows it after posting.
+1. Facebook "Add AI label": neither Metricool nor Buffer can switch on Facebook's
+   AI label through their APIs (checked 2026-12-16). Reels carry the caption
+   disclosure and the IPTC provenance marker. Meta reads such markers reliably for
+   images; for video it is not guaranteed. If a Reel shows no "AI info" label on
+   Facebook, the owner can add it by hand where Meta's post editor offers it. The
+   weekly review checks again whether Metricool or Buffer has added the setting.
 2. Human review before publishing (rule 8): the owner has not yet chosen between
    approving each post in Metricool's review queue and fully automatic posting. The
    system stays fully automatic, after Claude's frame-by-frame check, until the
@@ -163,3 +172,6 @@ place (see Open gaps).
 
 - 2026-12-16: rules adopted by the owner. Narrator switched to en_US-ljspeech-high
   (rule 3). Scheduled Reels re-voiced with the same clips.
+- 2026-12-16: IPTC AI-provenance marker added to every Reel (rule 1). Originality
+  editing added: camera moves, fact cards and highlight rings (rule 2). Buffer
+  checked as an alternative for the Facebook AI label: not supported.
