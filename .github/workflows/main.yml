@@ -3,7 +3,7 @@ name: Build daily posts
 on:
   workflow_dispatch:
   schedule:
-    - cron: "20 */3 * * *"   # every 3 hours: pick up new days from the plan and build them
+        - cron: "37 */2 * * *"   # every 2 hours: pick up new days from the plan and build them
 
 permissions:
   contents: write
