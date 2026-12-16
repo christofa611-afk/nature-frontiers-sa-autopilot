@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-19",
+  "posts": [
+    {
+      "code": "R1",
+      "type": "reel",
+      "slot": "02:30",
+      "title": "Standoff #1: Why Bull Elk Bugle",
+      "beats": [
+        {
+          "query": "elk bugling",
+          "must": [
+            "elk"
+          ],
+          "text": "A warning, not a song",
+          "say": "That eerie call is a bull elk telling rivals exactly where he stands."
+        },
+        {
+          "query": "bull elk antlers",
+          "must": [
+            "elk"
+          ],
+          "text": "Antlers on show",
+          "say": "Big antlers and a loud bugle both advertise a strong, healthy bull."
+        },
+        {
+          "query": "elk bugling",
+          "must": [
+            "elk"
+          ],
+          "text": "Most fights never happen",
+          "say": "Most rival bulls size each other up and leave before any contact."
+        },
+        {
+          "query": "elk herd",
+          "must": [
+            "elk"
+          ],
+          "text": "Guarding his group",
+          "say": "In the autumn rut, a bull guards a group of cows from challengers."
+        },
+        {
+          "query": "elk bugling",
+          "must": [
+            "elk"
+          ],
+          "text": "The call is the contest",
+          "say": "So next time you hear that call, you are hearing a standoff.",
+          "loop": true
+        }
+      ],
+      "caption": "Why do bull elk bugle? It is a standoff you can hear.\n\nIn the autumn rut, a bull elk's bugle tells rival bulls how big and fit he is. Most challengers listen, look at his antlers and back away, so many contests are settled without any contact at all.\n\nHave you ever heard elk bugling in the wild?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Elk #ElkRut #NorthAmericanWildlife #Standoff",
+      "first_comment": "Prefer watching animal behaviour unfold slowly over several days? A multi-day tracking safari at Londolozi is built for that. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+    },
+    {
+      "code": "I1",
+      "type": "image",
+      "slot": "07:20",
+      "title": "Wild Rivals: The Stag's Roar",
+      "query": "red deer stag",
+      "overlay": "Red deer stags roar at each other to judge a rival before they clash",
+      "subtext": "The rut in Britain and Europe",
+      "caption": "Why do red deer stags roar? It is how they size up a rival without a fight.\n\nEvery autumn across Britain and Europe, red deer stags gather hinds and defend them from other males. Before two stags ever lock antlers, they usually roar back and forth. Scientists studying red deer on the Isle of Rum found that the roaring contest helps each stag judge the other's strength, and many contests end right there, with the weaker stag walking away.\n\nIf roaring does not settle it, the stags may walk side by side in a \"parallel walk\", sizing each other up again. Only when they are evenly matched do they turn and push antlers together.\n\nIt is a system that saves energy and avoids injury for both animals, and it is one of the great wildlife spectacles of the European autumn.\n\nHave you ever heard stags roaring during the rut?\n\n#RedDeer #DeerRut #UKWildlife #WildRivals",
+      "first_comment": "More surprising animal behaviour like this, explained simply in quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+    },
+    {
+      "code": "R2",
+      "type": "reel",
+      "slot": "12:10",
+      "title": "Wild Rivals #1: Why Kangaroos Box",
+      "beats": [
+        {
+          "query": "kangaroos fighting",
+          "pixabay_id": 240271,
+          "start": 0,
+          "text": "Kangaroo boxing",
+          "say": "Why do kangaroos stand up and box each other like this?"
+        },
+        {
+          "query": "kangaroos fighting",
+          "pixabay_id": 240271,
+          "start": 2.5,
+          "text": "Practice rounds",
+          "say": "Young males spar to test their strength and practise for later."
+        },
+        {
+          "query": "kangaroos fighting",
+          "pixabay_id": 240271,
+          "start": 5,
+          "text": "Arms and balance",
+          "say": "They grapple with their forearms while balancing on strong hind legs."
+        },
+        {
+          "query": "kangaroos fighting",
+          "pixabay_id": 240271,
+          "start": 7.5,
+          "text": "Rank, not rage",
+          "say": "Contests like this sort out rank, and one usually backs off."
+        },
+        {
+          "query": "kangaroos fighting",
+          "pixabay_id": 240271,
+          "start": 0,
+          "text": "Wild Rivals",
+          "say": "So that boxing match is really a ranking test.",
+          "loop": true
+        }
+      ],
+      "caption": "Why do kangaroos box? Mostly to sort out who ranks where.\n\nYoung male kangaroos spar like this to test each other and practise. Adult males contest rank in the same way, and the loser usually just hops away.\n\nHave you ever seen kangaroos sparring in the wild?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Kangaroo #KangarooBoxing #AustralianWildlife #WildRivals",
+      "first_comment": "Africa has its own sparring partners: zebra stallions rear and kick to settle rank on the open plains of the Serengeti. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+    },
+    {
+      "code": "I2",
+      "type": "image",
+      "slot": "17:00",
+      "title": "Wild Rivals: The Impala Rut",
+      "query": "impala ram",
+      "overlay": "During the rut, impala rams roar, snort and chase rivals off their territory",
+      "subtext": "Autumn in southern Africa",
+      "caption": "Impala rut explained: the season when quiet antelope get loud.\n\nFor most of the year, impala rams are easy to overlook in the bushveld of South Africa and its neighbours. Then, during the autumn rut, territorial rams start roaring and snorting, chasing rival males and herding females into their patch. A ram holding a territory spends so much energy defending it that he can lose condition quickly, and he is often pushed out by a fresher challenger after a few weeks.\n\nWhen two rams are well matched, they may lock their lyre-shaped horns and push, but most chases end with the intruder running off.\n\nIt is one of the easiest wildlife contests to watch on a game drive, because impala are everywhere in parks like Kruger.\n\nHave you ever heard an impala ram roaring?\n\n#Impala #KrugerNationalPark #AfricanWildlife #WildRivals",
+      "first_comment": "Impala rams are one of the most common sights in Kruger, especially around the rut. Affiliate link: safari.com/kruger-national-park?a=GM26"
+    },
+    {
+      "code": "R3",
+      "type": "reel",
+      "slot": "21:50",
+      "title": "Standoff #2: The Hippo Yawn",
+      "beats": [
+        {
+          "query": "hippo yawning",
+          "must": [
+            "hippo"
+          ],
+          "text": "Not tired at all",
+          "say": "When a hippo opens its mouth this wide, it is not tired."
+        },
+        {
+          "query": "hippo mouth",
+          "must": [
+            "hippo"
+          ],
+          "text": "A threat display",
+          "say": "This gape is a warning, showing off long lower canine teeth."
+        },
+        {
+          "query": "hippos water",
+          "must": [
+            "hippo"
+          ],
+          "text": "River rivals",
+          "say": "Bulls guard stretches of river, and rivals get this display first."
+        },
+        {
+          "query": "hippo yawning",
+          "must": [
+            "hippo"
+          ],
+          "text": "Display before contact",
+          "say": "Most disputes end here, when the weaker animal backs away."
+        },
+        {
+          "query": "hippo yawning",
+          "must": [
+            "hippo"
+          ],
+          "text": "Read the yawn",
+          "say": "So when you see that yawn on safari, give it plenty of space.",
+          "loop": true
+        }
+      ],
+      "caption": "Why do hippos yawn? Often it is a warning, not tiredness.\n\nA wide gape shows rivals the long lower canines a bull carries. Many disputes over a stretch of river end with this display, before any contact.\n\nHave you ever seen a hippo yawn on safari?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Hippo #AfricanWildlife #Standoff #KrugerNationalPark",
+      "first_comment": "The Sand River at Singita Boulders is a calm place to watch hippos behave naturally. Affiliate link: safari.com/singita-boulders?a=GM26"
+    }
+  ]
+}
