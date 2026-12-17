@@ -75,9 +75,13 @@ footage. Original narration and analysis are what keep each Reel original.
 
 **How this system applies it:** no music or sound effects are added. Footage and
 photos come from Pixabay, whose content licence allows commercial use. The narrator
-is the Piper voice en_US-ljspeech-high, trained on the public-domain LJ Speech
-dataset (switched on 2026-12-16 from en_US-ryan-high, whose RyanSpeech training data
-is CC BY-NC-SA 4.0 and does not allow commercial use). Any new tool must have its
+is the Kokoro-82M voice bm_lewis (chosen by the owner on 2026-12-17). Kokoro's model
+weights are Apache-2.0, which allows commercial use, and its makers state it was
+trained only on permissive or non-copyrighted audio
+(https://huggingface.co/hexgrad/Kokoro-82M). If Kokoro cannot run, the builder falls
+back to the Piper voice en_US-ljspeech-high, trained on the public-domain LJ Speech
+dataset (used since 2026-12-16 in place of en_US-ryan-high, whose RyanSpeech training
+data is CC BY-NC-SA 4.0 and does not allow commercial use). Any new tool must have its
 licence checked and recorded here before it is used.
 
 ## 4. Inauthentic engagement and engagement bait
@@ -175,3 +179,6 @@ place (see Open gaps).
 - 2026-12-16: IPTC AI-provenance marker added to every Reel (rule 1). Originality
   editing added: camera moves, fact cards and highlight rings (rule 2). Buffer
   checked as an alternative for the Facebook AI label: not supported.
+- 2026-12-17: narrator switched to Kokoro-82M voice bm_lewis (Apache-2.0), Piper
+  en_US-ljspeech-high kept as fallback (rule 3). Posts already scheduled for
+  2026-12-17 to 2026-12-19 keep the previous voice.
