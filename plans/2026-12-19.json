@@ -133,6 +133,68 @@
    "caption": "Impala rut explained: the season when quiet antelope get loud.\n\nFor most of the year, impala rams are easy to overlook in the bushveld of South Africa and its neighbours. Then, during the autumn rut, territorial rams start roaring and snorting, chasing rival males and herding females into their patch. A ram holding a territory spends so much energy defending it that he can lose condition quickly, and he is often pushed out by a fresher challenger after a few weeks.\n\nWhen two rams are well matched, they may lock their lyre-shaped horns and push, but most chases end with the intruder running off.\n\nIt is one of the easiest wildlife contests to watch on a game drive, because impala are everywhere in parks like Kruger.\n\nHave you ever heard an impala ram roaring?\n\n#Impala #KrugerNationalPark #AfricanWildlife #WildRivals",
    "first_comment": "Impala rams are one of the most common sights in Kruger, especially around the rut. Affiliate link: safari.com/kruger-national-park?a=GM26",
    "pixabay_id": 4479486
+  },
+  {
+   "code": "R3",
+   "type": "reel",
+   "slot": "21:50",
+   "title": "Built to Survive: A Zebra Foal's First Lessons",
+   "beats": [
+    {
+     "query": "zebra foal",
+     "pixabay_id": 210876,
+     "start": 0,
+     "move": "in",
+     "text": "Brand new legs",
+     "say": "A zebra foal, all legs, finding its feet on rocky ground."
+    },
+    {
+     "query": "zebra foal",
+     "pixabay_id": 210876,
+     "start": 2.5,
+     "move": "none",
+     "text": "Play is practice",
+     "say": "Bucking and kicking like this helps a foal build strength."
+    },
+    {
+     "query": "zebra foal",
+     "pixabay_id": 210876,
+     "start": 5,
+     "card": {
+      "big": "Unique",
+      "small": "every zebra's stripe pattern is one of a kind"
+     },
+     "text": "One of a kind",
+     "say": "Every zebra's stripe pattern is unique, a bit like a fingerprint."
+    },
+    {
+     "query": "zebra foal",
+     "pixabay_id": 210876,
+     "start": 12,
+     "move": "right",
+     "text": "Safety in the herd",
+     "say": "Adults stay close, and the young ones keep tucked in beside them."
+    },
+    {
+     "query": "zebra foal",
+     "pixabay_id": 210876,
+     "start": 22,
+     "move": "left",
+     "text": "Know your mum",
+     "say": "Foals learn their own mother's stripes, voice and smell early on."
+    },
+    {
+     "query": "zebra foal",
+     "pixabay_id": 210876,
+     "start": 0,
+     "move": "out",
+     "loop": true,
+     "text": "Built to Survive",
+     "say": "A foal's first lessons: stay close, and grow strong."
+    }
+   ],
+   "caption": "Zebra foal behaviour: why young zebras buck, kick and stick close to the herd.\n\nZebra foals can stand and walk soon after birth, and their playful bucking and kicking helps build the strength and speed they will need. Each zebra's stripe pattern is unique, and foals learn to recognise their own mother early on.\n\nHave you ever seen a zebra foal on safari?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Zebra #ZebraFoal #AfricanWildlife #BuiltToSurvive",
+   "first_comment": "Zebra herds with young foals are a regular sight in the Sabi Sands too. Affiliate link: safari.com/sabi-sand?a=GM26"
   }
  ],
  "voice": "ljspeech"
