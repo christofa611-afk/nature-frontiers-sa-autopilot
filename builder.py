@@ -231,16 +231,47 @@ def find_photo(query, used, tmp, pin=None):
 
 
 # ---------------------------------------------------------------- narration
-def tts(text, dest):
-    if OFFLINE or not Path(PIPER_BIN).exists():
-        if not OFFLINE:
-            raise RuntimeError("Piper TTS not installed")
-        secs = max(1.5, len(text.split()) / 2.6)
-        run(["ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=22050:cl=mono", "-t", f"{secs:.2f}", str(dest)])
-        return
+TTS_ENGINE = os.environ.get("TTS_ENGINE", "kokoro")      # "kokoro" (main) or "piper" (fallback)
+KOKORO_VOICE = os.environ.get("KOKORO_VOICE", "bm_lewis")   # owner's choice, 2026-12-17
+_kokoro = None
+
+
+def _kokoro_pipe():
+    global _kokoro
+    if _kokoro is None:
+        from kokoro import KPipeline
+        _kokoro = KPipeline(lang_code="b" if KOKORO_VOICE.startswith("b") else "a")
+    return _kokoro
+
+
+def _piper(text, dest):
     subprocess.run([PIPER_BIN, "--model", PIPER_MODEL, "--output_file", str(dest),
                     "--length_scale", "1.0", "--sentence_silence", "0.15"],
                    input=text.encode(), check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+
+
+def tts(text, dest):
+    """Narration. Kokoro (Apache-2.0) voice first; Piper LJ Speech if Kokoro is unavailable, so posts never stop."""
+    if OFFLINE:
+        secs = max(1.5, len(text.split()) / 2.6)
+        run(["ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=22050:cl=mono", "-t", f"{secs:.2f}", str(dest)])
+        return
+    raw = Path(str(dest) + ".raw.wav")
+    try:
+        if TTS_ENGINE != "kokoro":
+            raise RuntimeError("kokoro switched off")
+        import numpy as np
+        import soundfile as sf
+        parts = [a for _, _, a in _kokoro_pipe()(text, voice=KOKORO_VOICE, speed=1.0)]
+        sf.write(str(raw), np.concatenate([np.asarray(p) for p in parts]), 24000)
+    except Exception as e:
+        print(f"Kokoro voice unavailable ({e}); using Piper")
+        if not Path(PIPER_BIN).exists():
+            raise RuntimeError("no narrator voice installed")
+        _piper(text, raw)
+    # even loudness for every narration line
+    run(["ffmpeg", "-y", "-i", str(raw), "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "24000", str(dest)])
+    raw.unlink(missing_ok=True)
 
 
 # ---------------------------------------------------------------- overlays

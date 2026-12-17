@@ -1,0 +1,200 @@
+{
+ "date": "2026-12-20",
+ "voice": "ljspeech",
+ "posts": [
+  {
+   "code": "R1",
+   "type": "reel",
+   "slot": "02:30",
+   "title": "Standoff #4: The Bison Stare",
+   "beats": [
+    {
+     "query": "bison",
+     "pixabay_id": 264387,
+     "start": 0,
+     "move": "in",
+     "text": "Who blinks first?",
+     "say": "A bison planted in your path. Who blinks first?"
+    },
+    {
+     "query": "american bison",
+     "pixabay_id": 275847,
+     "start": 0,
+     "move": "left",
+     "text": "Holding ground",
+     "say": "Bison rarely rush in. They hold their ground and watch."
+    },
+    {
+     "query": "american bison",
+     "pixabay_id": 3355,
+     "start": 5,
+     "text": "Around 900 kg",
+     "say": "A big bull can weigh around nine hundred kilograms.",
+     "card": {
+      "big": "900 kg",
+      "small": "a big bison bull can weigh around nine hundred kilograms"
+     }
+    },
+    {
+     "query": "bison",
+     "pixabay_id": 264387,
+     "start": 3,
+     "move": "out",
+     "text": "A clear warning",
+     "say": "That steady stare is a warning: give me space."
+    },
+    {
+     "query": "american bison",
+     "pixabay_id": 275847,
+     "start": 5,
+     "move": "right",
+     "loop": true,
+     "text": "Step back",
+     "say": "So who blinks first? Smart visitors do, and step back."
+    }
+   ],
+   "caption": "Bison standoff: why a bison stares you down instead of charging.\n\nA bison facing you head-on is often sizing you up. A big bull can weigh around 900 kg and run far faster than a person, yet many encounters end with nothing more than a stare, as long as people back away. Yellowstone asks visitors to stay at least 25 yards (about 23 m) from bison.\n\nWhat would you do if a bison blocked the trail?\n\n#Bison #Yellowstone #WildlifeBehavior #Standoff",
+   "first_comment": "Curious how other big grazers protect themselves? It is all in these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+  },
+  {
+   "code": "I1",
+   "type": "image",
+   "slot": "07:20",
+   "title": "Winter Standoffs: Why Robins Sing",
+   "query": "robin winter",
+   "pixabay_id": 634413,
+   "overlay": "Robins sing through winter to defend their territory from other robins",
+   "subtext": "Both males and females hold territories",
+   "caption": "Why robins sing in winter: they are defending territory, not celebrating.\n\nMost garden birds go quiet in winter, but the European robin keeps singing. Unusually, both males and females hold their own feeding territories through the colder months, and song is how they claim them. A robin's red breast works as a warning flag too. When another robin crosses the line, the owner puffs out its chest, sings and may chase the intruder off, and many disputes end there.\n\nThat is why the robin on your fence seems so bold: it is guarding a food supply it needs to get through the cold. You may even hear robins singing at night under street lights.\n\nFor the robin, winter is a season of standoffs, settled mostly by song.\n\nHave you got a robin that claims your garden?\n\n#Robin #UKWildlife #WinterWildlife #BirdBehaviour",
+   "first_comment": "Love watching territorial birds up close? Africa's bush is full of them on a slow, multi-day tracking safari at Londolozi. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+  },
+  {
+   "code": "R2",
+   "type": "reel",
+   "slot": "12:10",
+   "title": "Built to Survive: Why Mute Swans Stay Paired",
+   "beats": [
+    {
+     "query": "mute swan pair",
+     "pixabay_id": 204747,
+     "start": 0,
+     "move": "in",
+     "text": "Always two?",
+     "say": "Why do mute swans so often swim in pairs?"
+    },
+    {
+     "query": "mute swan pair",
+     "pixabay_id": 204747,
+     "start": 6,
+     "move": "right",
+     "text": "Long partnerships",
+     "say": "Many pairs stay together for years, sometimes for life."
+    },
+    {
+     "query": "mute swan",
+     "pixabay_id": 218340,
+     "start": 0,
+     "text": "About 12 kg",
+     "say": "A big male can weigh about twelve kilograms.",
+     "card": {
+      "big": "About 12 kg",
+      "small": "a big male mute swan, one of the heaviest flying birds"
+     }
+    },
+    {
+     "query": "mute swan cygnet",
+     "pixabay_id": 218340,
+     "start": 8,
+     "move": "out",
+     "text": "Two guards",
+     "say": "Both parents guard the cygnets through their first months."
+    },
+    {
+     "query": "mute swan pair",
+     "pixabay_id": 204747,
+     "start": 14,
+     "move": "left",
+     "loop": true,
+     "text": "A team of two",
+     "say": "So a pair is a team, built to raise the next brood."
+    }
+   ],
+   "caption": "Do swans mate for life? Mute swans often come close.\n\nMany mute swan pairs stay together for years, and some for life, although 'divorces' do happen. A settled pair can claim a nesting spot early each spring, and both parents defend the cygnets. A big male can weigh about 12 kg, which puts mute swans among the heaviest flying birds.\n\nIs there a swan pair on a lake or river near you?\n\n#MuteSwan #UKWildlife #BirdBehaviour #WinterWildlife",
+   "first_comment": "Prefer quiet riverside wildlife watching? The Sand River at Singita Boulders is a calm place for it. Affiliate link: safari.com/singita-boulders?a=GM26"
+  },
+  {
+   "code": "I2",
+   "type": "image",
+   "slot": "17:00",
+   "title": "Built to Survive: Elephant Ears",
+   "query": "african elephant",
+   "pixabay_id": 2640034,
+   "overlay": "An African elephant's ears are packed with blood vessels that help shed heat",
+   "subtext": "Flapping them cools the blood",
+   "caption": "How elephants keep cool: their huge ears work like radiators.\n\nAn African elephant's ears are thin and packed with blood vessels. As warm blood flows through them, heat escapes into the air, and flapping the ears moves more air across that skin, so the blood heading back into the body is a little cooler. On hot days you will often see elephants flapping steadily, especially in the shade.\n\nAfrican elephants have much larger ears than Asian elephants, which fits the hotter, more open places many of them live. The ears have a second job too: an elephant that spreads its ears wide and faces you is often making itself look bigger as a warning.\n\nIt is summer in southern Africa right now, so this is a common sight on game drives.\n\nWhat do you notice first when you see an elephant?\n\n#Elephant #AfricanElephant #AnimalFacts #KrugerNationalPark",
+   "first_comment": "Elephants cooling off on open plains are a classic Serengeti sight. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+  },
+  {
+   "code": "R3",
+   "type": "reel",
+   "slot": "21:50",
+   "title": "Standoff #5: The Lion's Roar",
+   "beats": [
+    {
+     "query": "roaring lion",
+     "pixabay_id": 384520,
+     "start": 0,
+     "move": "none",
+     "text": "Keep out",
+     "say": "This roar is not anger. It is a boundary."
+    },
+    {
+     "query": "lion mane",
+     "pixabay_id": 260755,
+     "start": 0,
+     "move": "in",
+     "text": "His ground",
+     "say": "A male lion shares and defends a territory with his pride."
+    },
+    {
+     "query": "roaring lion",
+     "pixabay_id": 384520,
+     "start": 3,
+     "move": "out",
+     "text": "Where and how strong",
+     "say": "Roaring tells rival males where he is, and how strong."
+    },
+    {
+     "query": "lion mane",
+     "pixabay_id": 300312,
+     "start": 2,
+     "text": "About 8 km",
+     "say": "On a still night, that roar can carry about eight kilometres.",
+     "card": {
+      "big": "8 km",
+      "small": "a lion's roar can carry about eight kilometres"
+     }
+    },
+    {
+     "query": "lion mane",
+     "pixabay_id": 300312,
+     "start": 8,
+     "move": "left",
+     "text": "No fight needed",
+     "say": "Rivals who hear it can steer clear, without a fight."
+    },
+    {
+     "query": "lion mane",
+     "pixabay_id": 260755,
+     "start": 5,
+     "move": "right",
+     "loop": true,
+     "text": "A line in sound",
+     "say": "So that roar draws a line no rival needs to cross."
+    }
+   ],
+   "caption": "Why do lions roar? It is a territorial warning that can stop a fight before it starts.\n\nLions and lionesses roar to announce who holds a territory. On a still night the sound can carry around 8 km, so rival males hear it long before they see the pride and can choose to stay away. Prides often roar together, which may also help members find each other in the dark.\n\nHave you ever heard lions roar at night on safari?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Lion #LionRoar #AfricanWildlife #Standoff",
+   "first_comment": "Kruger nights are often filled with lion roars carrying across the bush. Affiliate link: safari.com/kruger-national-park?a=GM26"
+  }
+ ]
+}
