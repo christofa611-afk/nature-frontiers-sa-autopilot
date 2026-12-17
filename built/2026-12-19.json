@@ -72,6 +72,24 @@
         }
       ],
       "ok": true
+    },
+    {
+      "code": "R3",
+      "type": "reel",
+      "slot": "21:50",
+      "title": "Built to Survive: A Zebra Foal's First Lessons",
+      "caption": "Zebra foal behaviour: why young zebras buck, kick and stick close to the herd.\n\nZebra foals can stand and walk soon after birth, and their playful bucking and kicking helps build the strength and speed they will need. Each zebra's stripe pattern is unique, and foals learn to recognise their own mother early on.\n\nHave you ever seen a zebra foal on safari?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Zebra #ZebraFoal #AfricanWildlife #BuiltToSurvive",
+      "first_comment": "Zebra herds with young foals are a regular sight in the Sabi Sands too. Affiliate link: safari.com/sabi-sand?a=GM26",
+      "file": "R3.mp4",
+      "credits": [
+        {
+          "id": "x210876",
+          "by": "BlenderTimer",
+          "url": "https://pixabay.com/videos/id-210876/",
+          "site": "Pixabay"
+        }
+      ],
+      "ok": true
     }
   ]
 }

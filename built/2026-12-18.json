@@ -2,6 +2,30 @@
   "date": "2026-12-18",
   "posts": [
     {
+      "code": "R1",
+      "type": "reel",
+      "slot": "02:30",
+      "title": "Built to Survive: The Snake in the Leaves",
+      "caption": "Rattlesnake camouflage: why these snakes are so hard to spot on a forest floor.\n\nA rattlesnake's banded pattern breaks up its outline against dead leaves, which helps it wait unseen for prey and stay hidden from predators like hawks. Many rattlesnakes hunt by ambush rather than chasing.\n\nIf you meet one on a trail, stay calm and give it plenty of room.\n\nHave you ever walked past a snake without seeing it?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Rattlesnake #Camouflage #NorthAmericanWildlife #BuiltToSurvive",
+      "first_comment": "Africa's leopards are camouflage experts too, and the Sabi Sands is one of the best places to try spotting one. Affiliate link: safari.com/sabi-sand?a=GM26",
+      "file": "R1.mp4",
+      "credits": [
+        {
+          "id": "x379274",
+          "by": "WVHalfpint",
+          "url": "https://pixabay.com/videos/id-379274/",
+          "site": "Pixabay"
+        },
+        {
+          "id": "x379273",
+          "by": "WVHalfpint",
+          "url": "https://pixabay.com/videos/id-379273/",
+          "site": "Pixabay"
+        }
+      ],
+      "ok": true
+    },
+    {
       "code": "R2",
       "type": "reel",
       "slot": "12:10",
@@ -32,6 +56,24 @@
           "id": "x219571",
           "by": "DavidClode",
           "url": "https://pixabay.com/videos/id-219571/",
+          "site": "Pixabay"
+        }
+      ],
+      "ok": true
+    },
+    {
+      "code": "R3",
+      "type": "reel",
+      "slot": "21:50",
+      "title": "Wild Rivals #1: The Springbok Clash",
+      "caption": "Springbok fight explained: why rams lock horns on the open plains.\n\nDuring the breeding season, springbok rams hold small territories and push rivals away horn to horn. It is a shoving contest of strength, and the zebras grazing nearby hardly notice.\n\nHave you ever seen antelope rams clash on safari?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Springbok #AfricanWildlife #WildRivals #SafariMoments",
+      "first_comment": "Want to watch antelope and zebra share wide open plains? The Serengeti is one of the best places for it. Affiliate link: safari.com/destinations/serengeti?a=GM26",
+      "file": "R3.mp4",
+      "credits": [
+        {
+          "id": "x81467",
+          "by": "mda621326",
+          "url": "https://pixabay.com/videos/id-81467/",
           "site": "Pixabay"
         }
       ],
