@@ -49,6 +49,68 @@
       "caption": "Cheetah hunting explained: the fastest land animal still misses many of its chases.\n\nCheetahs can sprint at around 100 km/h, but only for a short burst. Agile prey can zigzag away, so a cheetah stalks as close as possible before it runs, and many hunts still end in a miss.\n\nWhat surprises you more: how fast cheetahs are, or how often they miss?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Cheetah #AfricanWildlife #PredatorStrategy #HuntersPlaybook",
       "first_comment": "Kruger is one of the places in South Africa where you might see a cheetah on the hunt. Affiliate link: safari.com/kruger-national-park?a=GM26",
       "slot": "21:50"
+    },
+    {
+      "code": "R2",
+      "type": "reel",
+      "slot": "12:10",
+      "title": "Standoff #3: The Coot That Wouldn't Move",
+      "beats": [
+        {
+          "query": "heron coot",
+          "pixabay_id": 142043,
+          "start": 0,
+          "move": "in",
+          "text": "Heron vs coot",
+          "say": "A grey heron is far bigger. So why won't this coot back down?"
+        },
+        {
+          "query": "heron coot",
+          "pixabay_id": 142043,
+          "start": 2.5,
+          "move": "none",
+          "text": "Wings up",
+          "say": "The heron flares its wings wide to look even bigger."
+        },
+        {
+          "query": "heron coot",
+          "pixabay_id": 142043,
+          "start": 5,
+          "card": {
+            "big": "Coots",
+            "small": "defend their patch of water hard, even against bigger birds"
+          },
+          "text": "Small but fierce",
+          "say": "Coots defend their patch of water hard, even against bigger birds."
+        },
+        {
+          "query": "heron coot",
+          "pixabay_id": 142043,
+          "start": 7.5,
+          "move": "right",
+          "text": "Standing its ground",
+          "say": "The coot rears up, flapping and splashing right back."
+        },
+        {
+          "query": "heron coot",
+          "pixabay_id": 142043,
+          "start": 10,
+          "move": "left",
+          "text": "Patch defended",
+          "say": "The heron moves off, and the coot keeps its spot."
+        },
+        {
+          "query": "heron coot",
+          "pixabay_id": 142043,
+          "start": 0,
+          "move": "out",
+          "loop": true,
+          "text": "Standoff",
+          "say": "Size alone doesn't decide a standoff. Nerve counts too."
+        }
+      ],
+      "caption": "Heron vs coot: why a small coot stands up to a much bigger bird.\n\nEurasian coots are known across the UK and Europe for defending their patch of water hard, chasing off rivals and even bigger birds that come too close. A grey heron spreading its wings is a big show of size, but the coot answers with a display of its own.\n\nHave you ever watched coots squabbling on a pond?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Coot #GreyHeron #UKWildlife #Standoff",
+      "first_comment": "More surprising animal behaviour like this, explained simply in quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
     }
   ],
   "voice": "ljspeech"
