@@ -167,11 +167,11 @@
           "query": "lion",
           "drive_id": "1iLkClLpguoALsyfH26T3sF43ZuUaHfvz",
           "start": 6,
-          "text": "Up to 20 hours",
+          "text": "20 hours of rest",
           "say": "Lions can rest up to twenty hours a day, so every walk counts.",
           "card": {
-            "big": "Up to 20 hours",
-            "small": "a day that lions can spend resting, saving energy"
+            "big": "20 hours",
+            "small": "up to this long a day lions can spend resting"
           }
         },
         {
