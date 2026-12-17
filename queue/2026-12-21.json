@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-21",
+  "posts": [
+    {
+      "code": "R1",
+      "type": "reel",
+      "slot": "02:30",
+      "title": "Built to Survive: The Painted Wolf's Big Ears",
+      "beats": [
+        {
+          "query": "wild dog",
+          "drive_id": "1Y4XJiDUwVUEscEqRDkjeXFI3DbHoVmqU",
+          "start": 2,
+          "move": "in",
+          "text": "Satellite dishes?",
+          "say": "Why does this dog have ears like a pair of satellite dishes?"
+        },
+        {
+          "query": "wild dog",
+          "drive_id": "19UpoChx5a6P4xd1mdGzoV5ixRCvty7fu",
+          "start": 2,
+          "move": "none",
+          "text": "Built to listen",
+          "say": "Big, rounded ears help it catch faint calls from distant packmates."
+        },
+        {
+          "query": "wild dog",
+          "drive_id": "1Y4XJiDUwVUEscEqRDkjeXFI3DbHoVmqU",
+          "start": 5,
+          "text": "No two alike",
+          "say": "And no two wild dogs share the same patchy coat pattern.",
+          "card": {
+            "big": "No two alike",
+            "small": "every African wild dog's coat pattern is unique"
+          }
+        },
+        {
+          "query": "wild dog",
+          "drive_id": "19UpoChx5a6P4xd1mdGzoV5ixRCvty7fu",
+          "start": 5,
+          "move": "out",
+          "text": "Follow the flag",
+          "say": "That white tail tip may help the pack keep track of each other."
+        },
+        {
+          "query": "wild dog",
+          "drive_id": "1Y4XJiDUwVUEscEqRDkjeXFI3DbHoVmqU",
+          "start": 0,
+          "move": "none",
+          "loop": true,
+          "text": "Hear the pack",
+          "say": "So those dishes are for one job: staying in touch with the pack."
+        }
+      ],
+      "caption": "Why do African wild dogs have such big ears? They are built for keeping in touch.\n\nAfrican wild dogs, also called painted wolves, live and hunt in packs. Their large, rounded ears help them pick up the calls of packmates over long distances, and probably help them shed heat too. Every dog's patchy coat is unique, so researchers can tell individuals apart by their markings.\n\nHave you ever seen painted wolves on safari?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#AfricanWildDog #PaintedWolf #AfricanWildlife #BuiltToSurvive",
+      "first_comment": "African wild dogs are sometimes seen in the Sabi Sands, though no sighting is ever guaranteed. Affiliate link: safari.com/sabi-sand?a=GM26"
+    },
+    {
+      "code": "I1",
+      "type": "image",
+      "slot": "07:20",
+      "title": "Wild Rivals: How Giraffes Fight",
+      "query": "giraffe",
+      "pixabay_id": 9558885,
+      "overlay": "Male giraffes settle rivalries by swinging their long necks at each other",
+      "subtext": "The contest is called necking",
+      "caption": "Why giraffes fight with their necks: a contest called necking.\n\nWhen two male giraffes compete for rank and the chance to mate, they often stand side by side and swing their long necks at each other, aiming at the other's body with their heads. Many bouts are slow and almost gentle, more a test of strength than a real fight, and the weaker male usually walks away. Serious bouts are rarer and far more forceful.\n\nThe skin-covered horns on top of a giraffe's head are called ossicones. In older males they are often bald on top, worn smooth by years of sparring, while females usually keep their tufts of hair.\n\nSo the next time you see two giraffes leaning into each other, look closely: you may be watching a contest.\n\nHave you ever watched giraffes necking on safari?\n\n#Giraffe #AfricanWildlife #WildRivals #AnimalBehaviour",
+      "first_comment": "Giraffes are a common sight across the open Serengeti plains. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+    },
+    {
+      "code": "R2",
+      "type": "reel",
+      "slot": "12:10",
+      "title": "Built to Survive: Cheetah or Leopard?",
+      "beats": [
+        {
+          "query": "cheetah",
+          "drive_id": "1pQdnHP2PKFFhxgXLaLHua2zXvp-F_cwk",
+          "start": 2,
+          "move": "in",
+          "text": "Cheetah or leopard?",
+          "say": "Cheetah or leopard? Here is the quickest way to tell."
+        },
+        {
+          "query": "cheetah",
+          "drive_id": "1pQdnHP2PKFFhxgXLaLHua2zXvp-F_cwk",
+          "start": 4,
+          "move": "none",
+          "text": "Tear lines",
+          "say": "Cheetahs have black tear lines running from the eye to the mouth."
+        },
+        {
+          "query": "leopard",
+          "pixabay_id": 213101,
+          "start": 1,
+          "move": "none",
+          "text": "Rosettes, no lines",
+          "say": "A leopard has no tear lines, and its spots form rosettes."
+        },
+        {
+          "query": "cheetah",
+          "drive_id": "1pQdnHP2PKFFhxgXLaLHua2zXvp-F_cwk",
+          "start": 0,
+          "text": "Day vs night",
+          "say": "Cheetahs mostly hunt by day. Leopards mostly hunt at night.",
+          "card": {
+            "big": "Day vs night",
+            "small": "cheetahs mostly hunt by day, leopards mostly after dark"
+          }
+        },
+        {
+          "query": "leopard",
+          "pixabay_id": 264361,
+          "start": 0,
+          "move": "out",
+          "text": "Built to climb",
+          "say": "A leopard's heavier build suits stalking and climbing trees."
+        },
+        {
+          "query": "cheetah",
+          "drive_id": "1pQdnHP2PKFFhxgXLaLHua2zXvp-F_cwk",
+          "start": 1,
+          "move": "none",
+          "loop": true,
+          "text": "Tear lines = cheetah",
+          "say": "So check the face first. These tear lines say cheetah."
+        }
+      ],
+      "caption": "Cheetah vs leopard: how to tell them apart in two seconds.\n\nLook at the face. Cheetahs have black 'tear lines' running from the inner eye down to the mouth, and solid round spots on the body. Leopards have no tear lines, and most of their spots are grouped into rosettes. Cheetahs are slim and built for speed; leopards are heavier and built for stalking and climbing.\n\nWhich big cat would you most like to see in the wild?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Cheetah #Leopard #BigCats #WildlifeFacts",
+      "first_comment": "For more African wildlife facts explained simply, take a look at these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+    },
+    {
+      "code": "I2",
+      "type": "image",
+      "slot": "17:00",
+      "title": "Built to Survive: Swallows in South Africa",
+      "query": "barn swallow",
+      "pixabay_id": 3511842,
+      "overlay": "Many of Britain's barn swallows spend the winter in South Africa",
+      "subtext": "A journey of about 10,000 km",
+      "caption": "Where do swallows go in winter? Many of Britain's barn swallows fly to South Africa.\n\nEvery autumn, barn swallows that nested in Britain and much of Europe head south, crossing Europe, the Sahara and central Africa. Ringing studies have shown that many British swallows spend the northern winter in South Africa, a journey of around 10,000 km. They travel by day and feed on flying insects as they go.\n\nRight now, in the South African summer, they are swooping low over grasslands, rivers and farm dams, building up condition for the long trip back. In spring they return north, and many come back to the same area, sometimes even the same barn, where they nested before.\n\nSo a swallow over a Johannesburg dam and one in an English barn may be the very same bird.\n\nHave you noticed swallows where you live this season?\n\n#BarnSwallow #BirdMigration #UKWildlife #SouthAfricanBirds",
+      "first_comment": "In summer, European swallows hawk for insects over the South African bushveld, one of the small wonders you notice on a slow, multi-day safari at Londolozi. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+    },
+    {
+      "code": "R3",
+      "type": "reel",
+      "slot": "21:50",
+      "title": "Built to Survive: The Lion on Patrol",
+      "beats": [
+        {
+          "query": "lion",
+          "drive_id": "1iLkClLpguoALsyfH26T3sF43ZuUaHfvz",
+          "start": 1,
+          "move": "none",
+          "text": "Going where?",
+          "say": "Where is this male lion heading, all on his own?"
+        },
+        {
+          "query": "lion",
+          "drive_id": "1iLkClLpguoALsyfH26T3sF43ZuUaHfvz",
+          "start": 4,
+          "move": "in",
+          "text": "On patrol",
+          "say": "Males walk their territory, checking it for signs of rival males."
+        },
+        {
+          "query": "lion",
+          "drive_id": "1iLkClLpguoALsyfH26T3sF43ZuUaHfvz",
+          "start": 6,
+          "text": "Up to 20 hours",
+          "say": "Lions can rest up to twenty hours a day, so every walk counts.",
+          "card": {
+            "big": "Up to 20 hours",
+            "small": "a day that lions can spend resting, saving energy"
+          }
+        },
+        {
+          "query": "lion",
+          "drive_id": "1iLkClLpguoALsyfH26T3sF43ZuUaHfvz",
+          "start": 8,
+          "move": "out",
+          "text": "The mane signals",
+          "say": "A big, dark mane may tell rivals he is in good condition."
+        },
+        {
+          "query": "lion",
+          "drive_id": "1iLkClLpguoALsyfH26T3sF43ZuUaHfvz",
+          "start": 0,
+          "move": "none",
+          "loop": true,
+          "text": "Checking his ground",
+          "say": "So he is not wandering. He is checking what is his."
+        }
+      ],
+      "caption": "Why do male lions patrol? A lion's territory has to be checked, again and again.\n\nA male lion holds his ground by patrolling it, roaring and scent-marking so that rival males know the area is taken. Lions can rest for up to 20 hours a day, saving energy for walks like this one. Studies suggest a darker mane can signal a male in good condition.\n\nHave you ever seen a male lion on the move?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Lion #AfricanWildlife #KrugerNationalPark #BuiltToSurvive",
+      "first_comment": "Male lions patrolling their territory are a classic Kruger sight. Affiliate link: safari.com/kruger-national-park?a=GM26"
+    }
+  ]
+}
