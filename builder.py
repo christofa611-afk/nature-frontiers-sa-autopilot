@@ -178,8 +178,22 @@ def download(url, dest):
                 f.write(chunk)
 
 
-def find_video(query, min_len, used, tmp, pin=None, must=None):
-    """Return (path, credit) for a free clip matching query (Pixabay first, Pexels fallback)."""
+def fetch_own(drive_id, tmp, ext):
+    """Download one of the owner's own files from the shared Drive folder
+    "Nature Frontiers SA - my own footage" (link-shared by the owner, 2026-12-17)."""
+    import gdown
+    p = tmp / f"own_{drive_id}{ext}"
+    if not p.exists():
+        out = gdown.download(id=str(drive_id), output=str(p), quiet=True)
+        if not out or not p.exists() or p.stat().st_size == 0:
+            raise RuntimeError(f"own Drive file {drive_id} could not be downloaded (is the folder still shared by link?)")
+    return p, {"id": f"d{drive_id}", "by": "Nature Frontiers SA", "url": "", "site": "own"}
+
+
+def find_video(query, min_len, used, tmp, pin=None, must=None, drive=None):
+    """Return (path, credit) for a clip: the owner's own file if drive is set, else a free clip (Pixabay first, Pexels fallback)."""
+    if drive and not OFFLINE:
+        return fetch_own(drive, tmp, ".mp4")
     if OFFLINE:
         p = tmp / f"test_{random.randint(0, 1 << 30)}.mp4"
         run(["ffmpeg", "-y", "-f", "lavfi", "-i",
@@ -208,7 +222,15 @@ def find_video(query, min_len, used, tmp, pin=None, must=None):
     raise RuntimeError(f"no usable footage for '{query}'")
 
 
-def find_photo(query, used, tmp, pin=None):
+def find_photo(query, used, tmp, pin=None, drive=None):
+    if drive and not OFFLINE:
+        p, cr = fetch_own(drive, tmp, ".img")
+        try:
+            import pillow_heif
+            pillow_heif.register_heif_opener()
+        except Exception:
+            pass
+        return p, cr
     if OFFLINE:
         p = tmp / "test.jpg"
         Image.new("RGB", (1200, 1800), (70, 90, 60)).save(p)
@@ -362,16 +384,18 @@ def build_reel(post, outdir, used, tmp):
         wav = tmp / f"{post['code']}_{i}.wav"
         tts(b.get("say", ""), wav)
         dur = max(2.6, min(5.0, probe_duration(wav) + 0.35))
-        if b.get("loop") and first_clip is not None and not b.get("pixabay_id"):
+        if b.get("loop") and first_clip is not None and not b.get("pixabay_id") and not b.get("drive_id"):
             clip, cr = first_clip, None
         else:
             pin = b.get("pixabay_id")
-            if pin and str(pin) in pinned:
-                clip, cr = pinned[str(pin)], None
+            drive = b.get("drive_id")
+            key = f"d{drive}" if drive else (str(pin) if pin else None)
+            if key and key in pinned:
+                clip, cr = pinned[key], None
             else:
-                clip, cr = find_video(b["query"], dur + 1, used, tmp, pin=pin, must=b.get("must"))
-                if pin:
-                    pinned[str(pin)] = clip
+                clip, cr = find_video(b.get("query", ""), dur + 1, used, tmp, pin=pin, must=b.get("must"), drive=drive)
+                if key:
+                    pinned[key] = clip
             if first_clip is None:
                 first_clip = clip
         if cr and cr["id"] not in {c["id"] for c in credits}:
@@ -429,7 +453,7 @@ def build_reel(post, outdir, used, tmp):
 
 
 def build_image(post, outdir, used, tmp):
-    src, cr = find_photo(post["query"], used, tmp, pin=post.get("pixabay_id"))
+    src, cr = find_photo(post.get("query", ""), used, tmp, pin=post.get("pixabay_id"), drive=post.get("drive_id"))
     img = Image.open(src).convert("RGB")
     s = max(IW / img.width, IH / img.height)
     img = img.resize((round(img.width * s), round(img.height * s)), Image.LANCZOS)

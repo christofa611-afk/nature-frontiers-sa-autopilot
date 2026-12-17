@@ -29,7 +29,7 @@ jobs:
       - name: Install tools (ffmpeg, Pillow, Kokoro voice, Piper fallback)
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core libimage-exiftool-perl espeak-ng
-          pip install -q pillow requests
+          pip install -q pillow requests gdown pillow-heif
           pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch kokoro soundfile numpy || echo 'kokoro install failed, Piper fallback'
           pip uninstall -y -q spacy-curated-transformers curated-transformers || true
           curl -sSL -o piper.tgz https://github.com/rhasspy/piper/releases/download/2023.11.14-2/piper_linux_x86_64.tar.gz
