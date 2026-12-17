@@ -1,0 +1,29 @@
+name: Voice samples
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch kokoro soundfile numpy
+          curl -sSL -o piper.tgz https://github.com/rhasspy/piper/releases/download/2023.11.14-2/piper_linux_x86_64.tar.gz && tar -xzf piper.tgz
+          mkdir -p voices samples
+          curl -sSL -o voices/en_US-ljspeech-high.onnx https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/en/en_US/ljspeech/high/en_US-ljspeech-high.onnx
+          curl -sSL -o voices/en_US-ljspeech-high.onnx.json https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/en/en_US/ljspeech/high/en_US-ljspeech-high.onnx.json
+      - name: Make samples
+        run: python tools/voice_samples.py
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete voice-samples -y --cleanup-tag 2>/dev/null || true
+          gh release create voice-samples samples/*.mp3 --title "Voice samples" --notes "Narrator voice comparison (not used for posts)"
