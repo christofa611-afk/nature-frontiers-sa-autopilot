@@ -187,7 +187,8 @@ def fetch_own(drive_id, tmp, ext):
         out = gdown.download(id=str(drive_id), output=str(p), quiet=True)
         if not out or not p.exists() or p.stat().st_size == 0:
             raise RuntimeError(f"own Drive file {drive_id} could not be downloaded (is the folder still shared by link?)")
-    return p, {"id": f"d{drive_id}", "by": "Nature Frontiers SA", "url": "", "site": "own"}
+    # Source is decided by the daily task (own / Pexels / unknown), never assumed here.
+    return p, {"id": f"d{drive_id}", "by": "owner Drive folder", "url": "", "site": "drive"}
 
 
 def find_video(query, min_len, used, tmp, pin=None, must=None, drive=None):
