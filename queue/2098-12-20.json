@@ -1,0 +1,168 @@
+{
+  "date": "2098-12-20",
+  "note": "replacement Reels for 2026-12-20 slots (GitHub write access missing)",
+  "posts": [
+    {
+      "code": "R1",
+      "type": "reel",
+      "slot": "02:30",
+      "title": "Standoff #4: The Bison Stare",
+      "beats": [
+        {
+          "query": "bison",
+          "pixabay_id": 264387,
+          "start": 0,
+          "move": "in",
+          "text": "Who blinks first?",
+          "say": "This bison has stopped right beside the road. Who blinks first?"
+        },
+        {
+          "query": "bison",
+          "pixabay_id": 264387,
+          "start": 3,
+          "move": "none",
+          "text": "Stand and stare",
+          "say": "A bison rarely rushes in. First it stands and stares."
+        },
+        {
+          "query": "bison",
+          "pixabay_id": 264387,
+          "start": 1,
+          "text": "Around 900 kg",
+          "say": "A big bull can weigh around nine hundred kilograms.",
+          "card": {
+            "big": "900 kg",
+            "small": "a big bison bull can weigh around nine hundred kilograms"
+          }
+        },
+        {
+          "query": "bison",
+          "pixabay_id": 264387,
+          "start": 4,
+          "move": "out",
+          "text": "Give it space",
+          "say": "Any bison this close to you deserves plenty of space."
+        },
+        {
+          "query": "bison",
+          "pixabay_id": 264387,
+          "start": 0,
+          "move": "none",
+          "loop": true,
+          "text": "Step back",
+          "say": "So who blinks first? Smart visitors do, and step back."
+        }
+      ],
+      "caption": "Bison standoff: why a bison stares you down instead of charging.\n\nA bison facing you head-on is often sizing you up. A big bull can weigh around 900 kg and run far faster than a person, yet many encounters end with nothing more than a stare, as long as people back away. Yellowstone asks visitors to stay at least 25 yards (about 23 m) from bison.\n\nWhat would you do if a bison blocked the trail?\n\n#Bison #Yellowstone #WildlifeBehavior #Standoff",
+      "first_comment": "Curious how other big grazers protect themselves? It is all in these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+    },
+    {
+      "code": "R2",
+      "type": "reel",
+      "slot": "12:10",
+      "title": "Built to Survive: How Swan Parents Guard Cygnets",
+      "beats": [
+        {
+          "query": "swan",
+          "pixabay_id": 204747,
+          "start": 0,
+          "move": "in",
+          "text": "Why so bold?",
+          "say": "Why will a mute swan stand up to almost anything?"
+        },
+        {
+          "query": "swan",
+          "pixabay_id": 204747,
+          "start": 6,
+          "move": "none",
+          "text": "The black knob",
+          "say": "Look at the black knob at the base of that orange bill."
+        },
+        {
+          "query": "swan",
+          "pixabay_id": 218340,
+          "start": 0,
+          "text": "About 12 kg",
+          "say": "A big male can weigh about twelve kilograms.",
+          "card": {
+            "big": "About 12 kg",
+            "small": "a big male mute swan, one of the heaviest flying birds"
+          }
+        },
+        {
+          "query": "swan",
+          "pixabay_id": 218340,
+          "start": 8,
+          "move": "out",
+          "text": "Cygnets close",
+          "say": "Here a parent keeps its grey, fluffy cygnets close."
+        },
+        {
+          "query": "swan",
+          "pixabay_id": 204747,
+          "start": 14,
+          "move": "none",
+          "loop": true,
+          "text": "Size plus duty",
+          "say": "So the boldness is size, backed by fierce family duty."
+        }
+      ],
+      "caption": "Why are mute swans so protective? Size, and a strong sense of family.\n\nA big male mute swan can weigh about 12 kg, which puts it among the heaviest flying birds. Many pairs stay together for years, and both parents guard their cygnets, hissing and lifting their wings at anything that comes too close.\n\nHave you ever been hissed at by a swan?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#MuteSwan #UKWildlife #BirdBehaviour #SwanFacts",
+      "first_comment": "Prefer quiet riverside wildlife watching? The Sand River at Singita Boulders is a calm place for it. Affiliate link: safari.com/singita-boulders?a=GM26"
+    },
+    {
+      "code": "R3",
+      "type": "reel",
+      "slot": "21:50",
+      "title": "Built to Survive: The Bighorn's Heavy Crown",
+      "beats": [
+        {
+          "query": "bighorn",
+          "pixabay_id": 27044,
+          "start": 2,
+          "move": "in",
+          "text": "Why so heavy?",
+          "say": "Why does a bighorn ram carry such heavy horns?"
+        },
+        {
+          "query": "bighorn",
+          "pixabay_id": 27044,
+          "start": 7,
+          "move": "none",
+          "text": "Never shed",
+          "say": "Those curled horns are never shed. They grow every year."
+        },
+        {
+          "query": "bighorn",
+          "pixabay_id": 27044,
+          "start": 12,
+          "text": "About 14 kg",
+          "say": "A big ram's horns can weigh around fourteen kilograms.",
+          "card": {
+            "big": "About 14 kg",
+            "small": "the horns of a big bighorn ram"
+          }
+        },
+        {
+          "query": "bighorn",
+          "pixabay_id": 27044,
+          "start": 16,
+          "move": "out",
+          "text": "All-day weight",
+          "say": "Even while he grazes, he carries that weight all day."
+        },
+        {
+          "query": "bighorn",
+          "pixabay_id": 27044,
+          "start": 20,
+          "move": "none",
+          "loop": true,
+          "text": "Armour and status",
+          "say": "So those horns are armour and status, carried with every step."
+        }
+      ],
+      "caption": "Bighorn sheep horns explained: why a ram carries so much weight on his head.\n\nA bighorn ram never sheds his horns. They keep growing, adding a ring each year, and a big ram's horns can weigh around 14 kg. In the autumn rut, rams clash head to head, and a thick, double-layered skull helps absorb the impact.\n\nWhat do you think is harder: growing those horns or carrying them?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#BighornSheep #NorthAmericanWildlife #BuiltToSurvive #WildlifeFacts",
+      "first_comment": "Africa has its own horned heavyweights: Cape buffalo herds roam Kruger National Park. Affiliate link: safari.com/kruger-national-park?a=GM26"
+    }
+  ]
+}
