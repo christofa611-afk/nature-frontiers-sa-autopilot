@@ -15,6 +15,7 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
           pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch kokoro soundfile numpy
+          pip uninstall -y -q spacy-curated-transformers curated-transformers || true
           curl -sSL -o piper.tgz https://github.com/rhasspy/piper/releases/download/2023.11.14-2/piper_linux_x86_64.tar.gz && tar -xzf piper.tgz
           mkdir -p voices samples
           curl -sSL -o voices/en_US-ljspeech-high.onnx https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/en/en_US/ljspeech/high/en_US-ljspeech-high.onnx
