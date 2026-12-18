@@ -79,56 +79,51 @@
       "code": "R2",
       "type": "reel",
       "slot": "12:10",
-      "title": "Built to Survive: Why Meerkats Dig",
+      "title": "Mongoose Files #1: Why Cobras Think Twice",
       "beats": [
         {
-          "query": "meerkat",
-          "pixabay_id": 85018,
-          "start": 12.5,
+          "pixabay_id": 339753,
+          "start": 2,
           "move": "in",
-          "text": "Head-first. Why?",
-          "say": "Why dive head-first into a hole?"
+          "text": "Why snakes worry",
+          "say": "Why would a cobra think twice about this?"
         },
         {
-          "query": "meerkat",
-          "pixabay_id": 85018,
-          "start": 0,
-          "move": "right",
-          "text": "A digging team",
-          "say": "Meerkats dig together, and one burrow can have many entrances."
+          "pixabay_id": 339753,
+          "start": 6,
+          "move": "left",
+          "text": "Always moving",
+          "say": "A mongoose rarely stops, nose low, checking every tuft of grass."
         },
         {
-          "query": "meerkat",
-          "pixabay_id": 85018,
-          "start": 7,
+          "pixabay_id": 339753,
+          "start": 12,
           "move": "none",
-          "text": "Mongoose family",
-          "say": "Meerkats are actually a kind of mongoose, built for dry southern Africa.",
+          "text": "Venom shield",
+          "say": "Some mongooses have nerve receptors that cobra venom struggles to grip.",
           "card": {
-            "big": "Mongoose",
-            "small": "meerkats are a member of the mongoose family from dry southern Africa"
+            "big": "Venom shield",
+            "small": "some mongooses carry nerve receptors that cobra venom struggles to grip"
           }
         },
         {
-          "query": "meerkat",
-          "pixabay_id": 85018,
-          "start": 4,
+          "pixabay_id": 339753,
+          "start": 21,
           "move": "out",
-          "text": "Shelter below",
-          "say": "Burrows shelter them from midday heat, cold nights and hunting eagles."
+          "text": "Eyes up",
+          "say": "When it stops, it sits up and scans for danger."
         },
         {
-          "query": "meerkat",
-          "pixabay_id": 85018,
-          "start": 12.8,
-          "move": "left",
+          "pixabay_id": 339753,
+          "start": 27,
+          "move": "right",
           "loop": true,
-          "text": "Home in a hurry",
-          "say": "That head-first dive is how a meerkat gets home in a hurry."
+          "text": "Speed, not luck",
+          "say": "That alert, twitchy speed is why cobras think twice."
         }
       ],
-      "caption": "Why meerkats dig: their burrows are home, shelter and an escape hatch.\n\nMeerkats are a small member of the mongoose family from the dry country of southern Africa. A group digs together, and one burrow system can have many entrances, so there is always a hole nearby when an eagle or jackal shows up. Underground, they also escape the midday heat and the cold nights.\n\nWhat do you think is the hardest part of meerkat life?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Meerkat #Mongoose #KalahariWildlife #BuiltToSurvive",
-      "first_comment": "Mongooses of many kinds turn up on slow, patient tracking safaris like this one at Londolozi. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+      "caption": "Why mongooses face cobras: speed, nerve and a little help from their own biology.\n\nMongoose Files #1. Mongooses are small, restless hunters that eat insects, rodents, eggs and sometimes snakes. Against a cobra they rely on quick dodging and a coat of coarse hair, and some species carry nerve receptors that cobra venom struggles to latch onto. Even so, they usually pick their battles carefully.\n\nHave you ever seen a mongoose dart across a path?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Mongoose #MongooseFiles #WildlifeFacts #SnakeDefence",
+      "first_comment": "Mongooses are often seen dashing across the tracks on slow, multi-day safaris like this one at Londolozi. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
     },
     {
       "code": "I2",
