@@ -23,7 +23,12 @@ seconds, so the opening second decides most of the reach.
   no bait).
 - The caption's first line repeats the hook with a searchable phrase.
 
-## 2. Recurring characters
+## 2. Recurring characters and the daily mix
+
+- Default mix (owner, 2026-12-18): 2 of the 3 daily Reels are confrontation or
+  survival stories (Wild Rivals, Standoff, Honey Badger Files, Mongoose Files) and
+  1 is a "Built to Survive" or fact Reel, whenever real verified clips allow. If
+  they do not, say so in the summary rather than using a doubtful clip.
 
 - The page's proven stars are the honey badger and the mongoose. Whenever a real,
   verified clip of either exists (owner's Drive folder, Pexels files there, or
@@ -76,6 +81,16 @@ seconds, so the opening second decides most of the reach.
 | 2027-02-28   | 8,000                              |
 | 2027-03-31   | 20,000                             |
 | 2027-04-30   | 50,000                             |
+| 2027-05-31   | 80,000                             |
+| 2027-06-30   | 120,000                            |
+| 2027-08-31   | 200,000                            |
+| 2027-10-31   | 320,000                            |
+| 2027-12-31   | 500,000 (owner's stretch goal)     |
+
+The owner's goal (2026-12-18) is at least 500,000 organic views a day, reached step
+by step from about 200 a day. Rows after April 2027 are a stretch: they need several
+breakout Reels and a much bigger follower base, and they are only kept while the
+page is meeting the earlier rows.
 
 Growth on Facebook comes in jumps when a Reel breaks out, so the ramp is a guide,
 not a promise. If the page is below the ramp two weeks in a row, the weekly review
@@ -86,4 +101,9 @@ plan doc's weekly update:
 2. Make all 3 daily Reels confrontation or survival stories when verified clips allow.
 3. Test longer story Reels (30 to 45 seconds) for clips with a clear payoff.
 4. Offer the best Reel to a partner lodge or wildlife page for a share.
+5. Once longer story Reels beat 15-25 second Reels on watch time per Reel, make
+   one 45-90 second "Files" episode a week (Honey Badger Files, Mongoose Files or
+   a 2-part Standoff joined into one), built from verified clips only.
+6. Turn each week's best Reel into the next day's face-off card (same two animals,
+   new photos) so viewers who liked the Reel meet the page again in their feed.
 Never pay for boosts, never use bait, and never relax a policy rule to chase the ramp.
