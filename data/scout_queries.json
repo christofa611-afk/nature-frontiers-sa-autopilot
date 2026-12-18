@@ -1,0 +1,341 @@
+{
+ "_about": "Search words for the daily clip scout. priority words are searched every day until their first 5 result pages are used up; the rest take turns. The weekly review may add words (keep the format).",
+ "queries": [
+  {
+   "q": "honey badger",
+   "series": "Honey Badger Files",
+   "priority": true,
+   "max": 3
+  },
+  {
+   "q": "ratel",
+   "series": "Honey Badger Files",
+   "priority": true,
+   "max": 3
+  },
+  {
+   "q": "mongoose",
+   "series": "Mongoose Files",
+   "priority": true,
+   "max": 3
+  },
+  {
+   "q": "banded mongoose",
+   "series": "Mongoose Files",
+   "priority": true,
+   "max": 3
+  },
+  {
+   "q": "dwarf mongoose",
+   "series": "Mongoose Files",
+   "priority": true,
+   "max": 3
+  },
+  {
+   "q": "animals fighting",
+   "series": "Wild Rivals",
+   "priority": true,
+   "max": 3
+  },
+  {
+   "q": "hippo fight",
+   "series": "Wild Rivals",
+   "priority": true,
+   "max": 3
+  },
+  {
+   "q": "hippo yawn",
+   "series": "Standoff",
+   "priority": true,
+   "max": 3
+  },
+  {
+   "q": "elephant mock charge",
+   "series": "Standoff",
+   "priority": true,
+   "max": 3
+  },
+  {
+   "q": "elephant fight",
+   "series": "Wild Rivals",
+   "priority": true,
+   "max": 3
+  },
+  {
+   "q": "giraffe fight",
+   "series": "Wild Rivals",
+   "priority": true,
+   "max": 3
+  },
+  {
+   "q": "zebra fight",
+   "series": "Wild Rivals",
+   "priority": true,
+   "max": 3
+  },
+  {
+   "q": "impala fight",
+   "series": "Wild Rivals",
+   "priority": true,
+   "max": 3
+  },
+  {
+   "q": "deer fight",
+   "series": "Wild Rivals",
+   "priority": true,
+   "max": 3
+  },
+  {
+   "q": "stag rut",
+   "series": "Standoff",
+   "priority": true,
+   "max": 3
+  },
+  {
+   "q": "kangaroo fight",
+   "series": "Wild Rivals",
+   "priority": true,
+   "max": 3
+  },
+  {
+   "q": "lion roar",
+   "series": "Standoff",
+   "priority": true,
+   "max": 3
+  },
+  {
+   "q": "bird fight",
+   "series": "Wild Rivals",
+   "priority": true,
+   "max": 3
+  },
+  {
+   "q": "swan attack",
+   "series": "Standoff",
+   "priority": true,
+   "max": 3
+  },
+  {
+   "q": "cobra",
+   "series": "Standoff",
+   "priority": true,
+   "max": 3
+  },
+  {
+   "q": "wildebeest fight",
+   "max": 2
+  },
+  {
+   "q": "buffalo herd",
+   "max": 2
+  },
+  {
+   "q": "rhino",
+   "max": 2
+  },
+  {
+   "q": "warthog",
+   "max": 2
+  },
+  {
+   "q": "baboon fight",
+   "max": 2
+  },
+  {
+   "q": "monkey fight",
+   "max": 2
+  },
+  {
+   "q": "hyena",
+   "max": 2
+  },
+  {
+   "q": "wild dog africa",
+   "max": 2
+  },
+  {
+   "q": "crocodile",
+   "max": 2
+  },
+  {
+   "q": "monitor lizard",
+   "max": 2
+  },
+  {
+   "q": "snake strike",
+   "max": 2
+  },
+  {
+   "q": "elk bugle",
+   "max": 2
+  },
+  {
+   "q": "moose",
+   "max": 2
+  },
+  {
+   "q": "bison",
+   "max": 2
+  },
+  {
+   "q": "bighorn sheep",
+   "max": 2
+  },
+  {
+   "q": "mountain goat",
+   "max": 2
+  },
+  {
+   "q": "grizzly bear",
+   "max": 2
+  },
+  {
+   "q": "wolf",
+   "max": 2
+  },
+  {
+   "q": "fox hunting",
+   "max": 2
+  },
+  {
+   "q": "badger",
+   "max": 2
+  },
+  {
+   "q": "otter",
+   "max": 2
+  },
+  {
+   "q": "beaver",
+   "max": 2
+  },
+  {
+   "q": "seal fight",
+   "max": 2
+  },
+  {
+   "q": "sea lion",
+   "max": 2
+  },
+  {
+   "q": "walrus",
+   "max": 2
+  },
+  {
+   "q": "penguin",
+   "max": 2
+  },
+  {
+   "q": "eagle",
+   "max": 2
+  },
+  {
+   "q": "hawk",
+   "max": 2
+  },
+  {
+   "q": "owl",
+   "max": 2
+  },
+  {
+   "q": "heron",
+   "max": 2
+  },
+  {
+   "q": "goose",
+   "max": 2
+  },
+  {
+   "q": "rooster fight wild",
+   "max": 2
+  },
+  {
+   "q": "ostrich",
+   "max": 2
+  },
+  {
+   "q": "meerkat",
+   "max": 2
+  },
+  {
+   "q": "gorilla",
+   "max": 2
+  },
+  {
+   "q": "chimpanzee",
+   "max": 2
+  },
+  {
+   "q": "porcupine",
+   "max": 2
+  },
+  {
+   "q": "hedgehog",
+   "max": 2
+  },
+  {
+   "q": "armadillo",
+   "max": 2
+  },
+  {
+   "q": "chameleon",
+   "max": 2
+  },
+  {
+   "q": "octopus camouflage",
+   "max": 2
+  },
+  {
+   "q": "stick insect",
+   "max": 2
+  },
+  {
+   "q": "frog",
+   "max": 2
+  },
+  {
+   "q": "tortoise",
+   "max": 2
+  },
+  {
+   "q": "koala",
+   "max": 2
+  },
+  {
+   "q": "wombat",
+   "max": 2
+  },
+  {
+   "q": "kookaburra",
+   "max": 2
+  },
+  {
+   "q": "emu",
+   "max": 2
+  },
+  {
+   "q": "red deer",
+   "max": 2
+  },
+  {
+   "q": "fallow deer",
+   "max": 2
+  },
+  {
+   "q": "roe deer",
+   "max": 2
+  },
+  {
+   "q": "squirrel",
+   "max": 2
+  },
+  {
+   "q": "bee swarm",
+   "max": 2
+  },
+  {
+   "q": "ants",
+   "max": 2
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+name: Clip scout
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["data/scout_queries.json", "tools/scout.py"]
+  schedule:
+    - cron: "17 3 * * *"        # daily, 05:17 South Africa time
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-posts            # never at the same time as the post builder (both commit data/)
+  cancel-in-progress: false
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -q pillow requests
+
+      - name: Find new candidate clips
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: python tools/scout.py
+
+      - name: Publish contact sheets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          shopt -s nullglob
+          files=(out_scout/*.jpg)
+          [ ${#files[@]} -eq 0 ] && exit 0
+          tag="scout-$(TZ=Africa/Johannesburg date +%F)"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" "${files[@]}" --clobber
+          else
+            gh release create "$tag" "${files[@]}" --title "Clip scout $tag" --notes "Contact sheets of candidate clips (1 frame per second). Listed in data/candidates.json." --prerelease
+          fi
+
+      - name: Save scout state
+        run: |
+          git config user.name "nf-autopilot"
+          git config user.email "nf-autopilot@users.noreply.github.com"
+          git add data || true
+          git diff --cached --quiet || (git commit -m "Clip scout $(date +%F)" && git pull --rebase -q origin main && git push)

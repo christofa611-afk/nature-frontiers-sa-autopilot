@@ -75,6 +75,28 @@ def probe_duration(path):
 
 
 # ---------------------------------------------------------------- media sources
+USAGE = ROOT / "data" / "usage.json"
+_PREFIX = {"x": "pixabay", "y": "pixabay-photo", "v": "pexels", "p": "pexels-photo", "d": "drive"}
+
+
+def usage_key(credit_id):
+    """Credit id (x123, y123, v123, p123, d<Drive id>) -> clip library key (pixabay:123 ...)."""
+    cid = str(credit_id)
+    return f"{_PREFIX[cid[0]]}:{cid[1:]}" if cid and cid[0] in _PREFIX else None
+
+
+def record_usage(date, credits):
+    """Keep data/usage.json up to date: for every media file, the post dates it appears on.
+    The planner reads it for the 21-day no-repeat rule, so nobody has to log uses by hand."""
+    data = json.loads(USAGE.read_text()) if USAGE.exists() else {}
+    for c in credits or []:
+        k = usage_key(c.get("id", ""))
+        if k:
+            data[k] = sorted(set(data.get(k, [])) | {date})
+    USAGE.parent.mkdir(parents=True, exist_ok=True)
+    USAGE.write_text(json.dumps(dict(sorted(data.items())), indent=1))
+
+
 def load_used():
     if USED.exists():
         return set(json.loads(USED.read_text()))
@@ -191,8 +213,36 @@ def fetch_own(drive_id, tmp, ext):
     return p, {"id": f"d{drive_id}", "by": "owner Drive folder", "url": "", "site": "drive"}
 
 
-def find_video(query, min_len, used, tmp, pin=None, must=None, drive=None):
-    """Return (path, credit) for a clip: the owner's own file if drive is set, else a free clip (Pixabay first, Pexels fallback)."""
+def find_video_pexels_pin(pin, used, tmp):
+    """Exact Pexels video chosen by the planner (e.g. found by the clip scout)."""
+    v = pexels(f"videos/videos/{str(pin).lstrip('v')}", {})
+    files = [f for f in v.get("video_files", [])
+             if f.get("file_type") == "video/mp4" and (f.get("width") or 0) >= 540]
+    if not files:
+        raise RuntimeError(f"pinned Pexels video {pin} not available")
+    files.sort(key=lambda f: abs((f.get("height") or 0) - 1920))
+    vid = f"v{v['id']}"
+    p = tmp / f"{vid}.mp4"
+    if not p.exists():
+        download(files[0]["link"], p)
+    used.add(vid)
+    return p, {"id": vid, "by": v.get("user", {}).get("name", "Pexels"), "url": v.get("url", ""), "site": "Pexels"}
+
+
+def find_photo_pexels_pin(pin, used, tmp):
+    ph = pexels(f"v1/photos/{str(pin).lstrip('p')}", {})
+    pid = f"p{ph['id']}"
+    p = tmp / f"{pid}.jpg"
+    download(ph["src"]["large2x"], p)
+    used.add(pid)
+    return p, {"id": pid, "by": ph.get("photographer", "Pexels"), "url": ph.get("url", ""), "site": "Pexels"}
+
+
+def find_video(query, min_len, used, tmp, pin=None, must=None, drive=None, pexels_pin=None):
+    """Return (path, credit) for a clip: the owner's Drive file if drive is set, a pinned Pexels
+    clip if pexels_pin is set, else a free clip (Pixabay first, Pexels fallback)."""
+    if pexels_pin and not OFFLINE:
+        return find_video_pexels_pin(pexels_pin, used, tmp)
     if drive and not OFFLINE:
         return fetch_own(drive, tmp, ".mp4")
     if OFFLINE:
@@ -223,7 +273,9 @@ def find_video(query, min_len, used, tmp, pin=None, must=None, drive=None):
     raise RuntimeError(f"no usable footage for '{query}'")
 
 
-def find_photo(query, used, tmp, pin=None, drive=None):
+def find_photo(query, used, tmp, pin=None, drive=None, pexels_pin=None):
+    if pexels_pin and not OFFLINE:
+        return find_photo_pexels_pin(pexels_pin, used, tmp)
     if drive and not OFFLINE:
         p, cr = fetch_own(drive, tmp, ".img")
         try:
@@ -385,16 +437,17 @@ def build_reel(post, outdir, used, tmp):
         wav = tmp / f"{post['code']}_{i}.wav"
         tts(b.get("say", ""), wav)
         dur = max(2.6, min(5.0, probe_duration(wav) + 0.35))
-        if b.get("loop") and first_clip is not None and not b.get("pixabay_id") and not b.get("drive_id"):
+        if b.get("loop") and first_clip is not None and not b.get("pixabay_id") and not b.get("drive_id") and not b.get("pexels_id"):
             clip, cr = first_clip, None
         else:
             pin = b.get("pixabay_id")
             drive = b.get("drive_id")
-            key = f"d{drive}" if drive else (str(pin) if pin else None)
+            pex = b.get("pexels_id")
+            key = f"d{drive}" if drive else (f"v{pex}" if pex else (str(pin) if pin else None))
             if key and key in pinned:
                 clip, cr = pinned[key], None
             else:
-                clip, cr = find_video(b.get("query", ""), dur + 1, used, tmp, pin=pin, must=b.get("must"), drive=drive)
+                clip, cr = find_video(b.get("query", ""), dur + 1, used, tmp, pin=pin, must=b.get("must"), drive=drive, pexels_pin=pex)
                 if key:
                     pinned[key] = clip
             if first_clip is None:
@@ -468,7 +521,7 @@ def build_versus(post, outdir, used, tmp):
     halves, credits = [], []
     for side in ("left", "right"):
         s = post[side]
-        src, cr = find_photo(s.get("query", ""), used, tmp, pin=s.get("pixabay_id"), drive=s.get("drive_id"))
+        src, cr = find_photo(s.get("query", ""), used, tmp, pin=s.get("pixabay_id"), drive=s.get("drive_id"), pexels_pin=s.get("pexels_id"))
         halves.append(_cover(Image.open(src).convert("RGB"), IW // 2, IH))
         if cr["id"] not in {c["id"] for c in credits}:
             credits.append(cr)
@@ -521,7 +574,7 @@ def build_versus(post, outdir, used, tmp):
 def build_image(post, outdir, used, tmp):
     if post.get("layout") == "versus":
         return build_versus(post, outdir, used, tmp)
-    src, cr = find_photo(post.get("query", ""), used, tmp, pin=post.get("pixabay_id"), drive=post.get("drive_id"))
+    src, cr = find_photo(post.get("query", ""), used, tmp, pin=post.get("pixabay_id"), drive=post.get("drive_id"), pexels_pin=post.get("pexels_id"))
     img = Image.open(src).convert("RGB")
     s = max(IW / img.width, IH / img.height)
     img = img.resize((round(img.width * s), round(img.height * s)), Image.LANCZOS)
@@ -637,6 +690,8 @@ def main():
                     else:
                         path, credits = build_image(post, outdir, used, tmp)
                     entry.update(file=path.name, credits=credits, ok=True)
+                    if not date.startswith("209"):
+                        record_usage(date, credits)
                 except Exception as e:  # keep going; report the failure
                     entry.update(ok=False, error=str(e)[:300])
                 manifest["posts"].append(entry)

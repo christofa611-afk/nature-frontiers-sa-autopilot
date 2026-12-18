@@ -106,4 +106,24 @@ plan doc's weekly update:
    a 2-part Standoff joined into one), built from verified clips only.
 6. Turn each week's best Reel into the next day's face-off card (same two animals,
    new photos) so viewers who liked the Reel meet the page again in their feed.
+Levers 1 and 6 are always on since 2026-12-18 (see section 6), so when the page is
+behind, the weekly review turns on levers 2, 3, 4 and 5 in that order.
 Never pay for boosts, never use bait, and never relax a policy rule to chase the ramp.
+
+## 6. Always-on growth habits (owner, 2026-12-18)
+
+- Winner follow-up: each weekly review names the week's best Reel by watch time.
+  The daily task plans a follow-up into the next unplanned day: same animal or
+  behaviour, a new verified clip, a new hook and structure ("Part 2", a rival, or
+  "what happens next" only if the footage truly shows it). Never a re-upload.
+- Winner face-off: the day after that follow-up, I1 is a face-off card built around
+  the same animal (lever 6), with new photos.
+- Stars first: the clip scout searches honey badger, mongoose and contest words
+  every day before anything else (data/scout_queries.json, "priority"). Every
+  verified honey badger or mongoose clip becomes a "Files" episode within the
+  planning window.
+- Plan for the calendar: posts are planned 15 to 16 days ahead, so the weekly review
+  looks for wildlife events and seasons 2 to 3 weeks ahead (migrations, ruts,
+  breeding seasons, holidays in the target markets) and writes themes for those days.
+- Learn from search: each weekly review adds up to 10 new search words to
+  data/scout_queries.json for the animals and behaviours that did best.

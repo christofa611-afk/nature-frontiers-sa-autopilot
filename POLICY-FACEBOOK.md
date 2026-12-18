@@ -74,7 +74,11 @@ footage. Original narration and analysis are what keep each Reel original.
   monetized use.
 
 **How this system applies it:** no music or sound effects are added. Footage and
-photos come from Pixabay, whose content licence allows commercial use. The narrator
+photos come from Pixabay, whose content licence allows commercial use, and from Pexels
+(https://www.pexels.com/license/, checked 2026-12-18: commercial use and editing
+allowed, attribution not required but given anyway; not allowed: selling unaltered
+copies, redistributing on stock sites, implying endorsement by people or brands,
+showing identifiable people in a bad light). The narrator
 is the Kokoro-82M voice bm_lewis (chosen by the owner on 2026-12-17). Kokoro's model
 weights are Apache-2.0, which allows commercial use, and its makers state it was
 trained only on permissive or non-copyrighted audio
@@ -188,3 +192,6 @@ place (see Open gaps).
 - 2026-12-18: owner added GROWTH-RULES.md (face-off image cards, Facebook Stories
   re-sharing each Reel, recurring characters, daily-views ramp). Rule 5 note added
   for Stories. No rule loosened.
+- 2026-12-18: Pexels added as a footage and photo source (clip scout and pinned
+  `pexels_id`), licence checked and recorded in rule 3. The page's own rule against
+  recognisable faces already covers Pexels' people restrictions. No rule loosened.

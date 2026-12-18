@@ -1,0 +1,16 @@
+{
+  "_about": "Episode list for each series, in posting order. The daily task adds an entry whenever it plans an episode and gives it the next number. If a planned episode is replaced by a post of another series, mark it \"dropped\": true and renumber only episodes that are not yet scheduled.",
+  "Standoff": [
+    {"n": 1, "date": "2026-12-16", "animal": "hippo"},
+    {"n": 2, "date": "2026-12-17", "animal": "grey heron vs coot"},
+    {"n": 3, "date": "2026-12-19", "animal": "red deer stag"},
+    {"n": 4, "date": "2026-12-20", "animal": "bison"},
+    {"n": 5, "date": "2026-12-20", "animal": "lion"}
+  ],
+  "Wild Rivals": [
+    {"n": 1, "date": "2026-12-18", "animal": "springbok"},
+    {"n": 2, "date": "2026-12-19", "animal": "kangaroo"}
+  ],
+  "Honey Badger Files": [],
+  "Mongoose Files": []
+}
