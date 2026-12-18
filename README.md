@@ -1,7 +1,9 @@
 # Nature Frontiers SA autopilot
 
 Posts 3 Reels and 2 image posts a day to the Facebook page Nature Frontiers SA (and
-Instagram), always booked 15 days ahead, through Metricool.
+Instagram), always booked 15 days ahead, through Metricool. Every Sunday at 21:50 the
+Reel is a weekly episode of exactly 3 minutes, "Frontier Sunday". All themes up to
+4 January 2028 are in the 382-day calendar: `CALENDAR.md`.
 
 ## How it works, in plain words
 
@@ -40,6 +42,7 @@ Instagram), always booked 15 days ahead, through Metricool.
 | `data/usage.json` | builder | dates each clip was posted (21-day no-repeat rule) |
 | `data/series.json` | daily task | episode numbers for each series |
 | `data/scout_queries.json` | weekly review | the scout's search words |
+| `data/calendar.json` | weekly review (days 15+ ahead) | the 382-day theme calendar (readable: `CALENDAR.md`) |
 
 Plan format and fields: see "Step 2" in `AUTOPILOT.md`. Beats and images pin media
 with `pixabay_id`, `pexels_id` or `drive_id`.

@@ -428,15 +428,52 @@ def tag_ai_audio(path):
                         str(path)], check=False)
 
 
+EPISODE_MAX_BEAT = 9.0    # a weekly episode's beats may linger longer than a short Reel's
+
+
+def beat_durations(post, tmp):
+    """Voice every beat, then give each beat its length in seconds.
+    Short Reels: the narration length plus a breath, 2.6 to 5 s per beat.
+    Weekly episodes ("target_seconds", e.g. 180): the beats are stretched evenly
+    (each 2.6 to 9 s) so the whole video is exactly the target length, frame-exact at
+    30 fps. Too many words or too few beats for the target is an error, so the
+    planner fixes the script instead of the video being cut or padded with nothing."""
+    natural = []
+    for i, b in enumerate(post["beats"]):
+        wav = tmp / f"{post['code']}_{i}.wav"
+        tts(b.get("say", ""), wav)
+        natural.append(max(2.6, probe_duration(wav) + 0.35))
+    target = post.get("target_seconds")
+    if not target:
+        return [min(5.0, d) for d in natural]
+    target = float(target)
+    if sum(natural) > target:
+        raise RuntimeError(f"episode narration runs {sum(natural):.1f} s, more than {target:.0f} s: cut words or beats")
+    if len(natural) * EPISODE_MAX_BEAT < target:
+        raise RuntimeError(f"episode has {len(natural)} beats; needs at least {int(-(-target // EPISODE_MAX_BEAT))} for {target:.0f} s")
+    durs = list(natural)
+    for _ in range(50):                       # share the spare time out, respecting the 9 s cap
+        spare = target - sum(durs)
+        open_ = [i for i, d in enumerate(durs) if d < EPISODE_MAX_BEAT - 1e-6]
+        if spare < 1e-6 or not open_:
+            break
+        add = spare / len(open_)
+        for i in open_:
+            durs[i] = min(EPISODE_MAX_BEAT, durs[i] + add)
+    frames = [round(d * 30) for d in durs]   # whole frames, then the last beat takes the rounding
+    frames[-1] += round(target * 30) - sum(frames)
+    return [f / 30 for f in frames]
+
+
 def build_reel(post, outdir, used, tmp):
     beats = post["beats"]
     segs, credits, audio_parts = [], [], []
     first_clip = None
     pinned = {}
+    durs = beat_durations(post, tmp)
     for i, b in enumerate(beats):
         wav = tmp / f"{post['code']}_{i}.wav"
-        tts(b.get("say", ""), wav)
-        dur = max(2.6, min(5.0, probe_duration(wav) + 0.35))
+        dur = durs[i]
         if b.get("loop") and first_clip is not None and not b.get("pixabay_id") and not b.get("drive_id") and not b.get("pexels_id"):
             clip, cr = first_clip, None
         else:
@@ -500,8 +537,18 @@ def build_reel(post, outdir, used, tmp):
     aud = tmp / f"{post['code']}_a.wav"
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(alst), "-c", "copy", str(aud)])
     final = outdir / f"{post['code']}.mp4"
-    run(["ffmpeg", "-y", "-i", str(vid), "-i", str(aud), "-map", "0:v", "-map", "1:a",
-         "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(final)])
+    if post.get("target_seconds"):             # exact length: pad the sound, cut both at the target
+        t = f"{float(post['target_seconds']):.3f}"
+        run(["ffmpeg", "-y", "-i", str(vid), "-i", str(aud), "-map", "0:v", "-map", "1:a",
+             "-c:v", "copy", "-af", "apad", "-c:a", "aac", "-b:a", "160k", "-t", t,
+             "-movflags", "+faststart", str(final)])
+    else:
+        run(["ffmpeg", "-y", "-i", str(vid), "-i", str(aud), "-map", "0:v", "-map", "1:a",
+             "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(final)])
+    if post.get("target_seconds"):
+        got = probe_duration(final)
+        if abs(got - float(post["target_seconds"])) > 0.1:
+            raise RuntimeError(f"episode came out {got:.2f} s, not {post['target_seconds']} s")
     tag_ai_audio(final)
     return final, credits
 

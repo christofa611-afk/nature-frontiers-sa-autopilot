@@ -127,3 +127,14 @@ Never pay for boosts, never use bait, and never relax a policy rule to chase the
   breeding seasons, holidays in the target markets) and writes themes for those days.
 - Learn from search: each weekly review adds up to 10 new search words to
   data/scout_queries.json for the animals and behaviours that did best.
+
+## 7. Frontier Sunday and the 382-day calendar (owner, 2026-12-18)
+
+- Every Sunday from 2026-12-27, the 21:50 Reel is a weekly episode of exactly 3
+  minutes, "Frontier Sunday #N" (54 episodes up to 2028-01-02). Nothing else in the
+  posting plan changes. Details: AUTOPILOT.md, "The 382-day calendar".
+- Why: longer videos earn more watch time per viewer and give the page a weekly
+  appointment, while the daily short Reels keep reach up.
+- The calendar (data/calendar.json, CALENDAR.md) is a living plan: the weekly review
+  may rewrite themes more than 16 days ahead to follow results and trends, keeping
+  awareness days on their dates and the episode on Sundays.

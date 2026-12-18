@@ -13,7 +13,7 @@ fallback). A daily "Clip scout" workflow finds candidate clips; checked clips li
 plus Built to Survive. Growth plan doc: https://claude.ai/artifact/GKgcoXcdnUPisqDx85PCqb.
 This page is Nature Frontiers SA only. Do not publish or schedule anything; never spend
 vidIQ credits. You may edit only POLICY-FACEBOOK.md (step 0), data/scout_queries.json
-(step 2) and the growth plan doc.
+(step 2), data/calendar.json and CALENDAR.md (step 4) and the growth plan doc.
 
 0. Policy upkeep (owner's permanent rule, 2026-12-16): read POLICY-FACEBOOK.md. Check
    Meta's official pages for changes since the last change-log entry: Transparency
@@ -47,6 +47,8 @@ vidIQ credits. You may edit only POLICY-FACEBOOK.md (step 0), data/scout_queries
    "Winner" (GROWTH-RULES.md section 6). Add up to 10 new search words to
    data/scout_queries.json (same format, "max": 2; "priority": true only for honey
    badger, mongoose or contest words) for the animals and behaviours that did best.
+   Compare Frontier Sunday episodes (the weekly 3-minute video) with the short Reels:
+   views, average watch time and followers gained.
    Read data/scout_report.json and data/clips.json: report how many verified clips
    are free to use (not used in 21 days, see data/usage.json).
 
@@ -55,7 +57,13 @@ vidIQ credits. You may edit only POLICY-FACEBOOK.md (step 0), data/scout_queries
    Germany/Europe, Australia, South Africa and East Africa. Open the pages you rely on.
    Never invent statistics.
 
-4. In the growth plan doc, insert "Weekly update, <date>" directly above "Sources":
+4. Calendar upkeep: read data/calendar.json for days 15 to 30 ahead. Where results or
+   trends call for it, rewrite those days' themes (keep awareness days on their dates,
+   the episode on Sundays, 2 of 3 Reels a day in a confrontation series, and no animal
+   repeated within 3 days), and change the same rows in CALENDAR.md. Never change days
+   16 or fewer days ahead (already planned). If the week's Winner suits a later
+   Frontier Sunday better than its planned topic, you may swap the topic in.
+   In the growth plan doc, insert "Weekly update, <date>" directly above "Sources":
    the metrics table, a verdict against the current month's gate in "KPIs and monthly
    gates", a verdict against the ramp (and any lever switched on), the Winner, "Do
    more / do less" (3 lines each), "Themes" for the 7 days from 15 to 21 days ahead

@@ -31,6 +31,43 @@ Plans and builds run one day further (16 days ahead) so the next day is always r
   `drive_id`). Unpinned searches can pick a different clip on a rebuild, which would
   break posts that were already checked.
 
+## The 382-day calendar and the weekly episode (owner, 2026-12-18)
+
+`data/calendar.json` (readable copy: `CALENDAR.md`) sets the theme of every slot from
+2026-12-19 to 2028-01-04. When you plan a day, start from its calendar entry: the R1,
+R2 and R3 animal, angle and series, the I1 face-off pair and the I2 topic. The
+calendar sets themes; real, checked clips decide the post. If no verified clip fits a
+theme, swap in another theme from the same month and region of the calendar (or the
+nearest verified clip that fits the series) and name the swap in the summary. Never
+weaken a check or use a doubtful clip to stick to the calendar. Awareness days
+(`special`) are fixed to their date.
+
+FRONTIER SUNDAY (the weekly 3-minute episode). From 2026-12-27, every Sunday's R3 slot
+(21:50) carries "Frontier Sunday #N: <title>" from the calendar instead of a short
+Reel. The other four posts that day, and every other day, stay as they are.
+- Exactly 3 minutes: the plan post has `"target_seconds": 180`. The builder stretches
+  the beats evenly to exactly 180.0 seconds and refuses the build if the narration is
+  longer than 180 s or there are fewer than 20 beats. Write 30 to 40 beats; "say"
+  6 to 16 words each.
+- Real footage only (no AI files), at least 6 different verified clips, each beat
+  showing what its words say (rule A). Clips may include ones used in short Reels,
+  but none used in the last 21 days, and the script and structure must be new.
+- Structure: a hook beat on the strongest moment; 3 or 4 short chapters, each opening
+  with a fact card; a calm closing that answers the hook, with "loop": true on the
+  last beat. Vary chapter order and hooks week to week.
+- Caption: searchable first line, then "Frontier Sunday #N: <title>", 3 to 4 short
+  sentences, one warm question, 3 to 4 hashtags; the usual AI disclosure footer.
+  Facebook title "Frontier Sunday #N: <title>". Instagram as a Reel with
+  isAiGenerated true.
+- No Facebook Story for the episode (Stories are for the short Reels).
+- Plan each episode at least 7 days ahead and check it like any Reel (one frame per
+  second, all 180 frames, in as many sheets as needed). If there are not enough
+  verified clips for it by the Monday before, keep the slot full with a normal
+  short R3 Reel, move the episode to the next Sunday whose own episode can swap with
+  it (update `data/calendar.json` and `CALENDAR.md` for both Sundays), and report it.
+- Episode numbers count in posting order; keep them in `data/series.json` under
+  "Frontier Sunday".
+
 ## Owner's standing rules (highest priority)
 
 A. Every Reel's narration and on-screen text must match what is on screen at that
@@ -73,7 +110,8 @@ slot timing, topics and search phrases.
 ## Where things live (repo christofa611-afk/nature-frontiers-sa-autopilot)
 
 You may write only: `plans/`, `data/clips.json`, `data/candidates.json`,
-`data/series.json`, `data/scout_queries.json`. Never touch `builder.py`, workflows,
+`data/series.json`, `data/scout_queries.json`, and `data/calendar.json` plus
+`CALENDAR.md` (only to record a swap, as described above). Never touch `builder.py`, workflows,
 `POLICY-FACEBOOK.md`, `GROWTH-RULES.md`, this file, `built/`, `queue/`,
 `data/usage.json` or `data/used_media.json`.
 
@@ -202,7 +240,7 @@ locked slot time or by caption first line; drafts count as present):
   {"type":"REEL","title":"<title>"}, instagramData {"type":"REEL","showReelOnFeed":true,
   "isAiGenerated":true}. Images: facebookData {"type":"POST"}, instagramData
   {"type":"POST","isAiGenerated":<true only if AI>}.
-- STORIES: for every scheduled Reel whose Story time (R1 04:30, R2 14:10, R3 23:50, same
+- STORIES (not for the Sunday episode): for every scheduled Reel whose Story time (R1 04:30, R2 14:10, R3 23:50, same
   date) is at least 30 minutes away, make sure exactly one Facebook Story exists then:
   providers [{"network":"facebook"}], facebookData {"type":"STORY"}, the same media URL,
   no text, no first comment, autoPublish true, draft false. Never a Story for a Reel
@@ -212,8 +250,8 @@ locked slot time or by caption first line; drafts count as present):
 ## Step 2: plan ahead (up to 16 days ahead, at most 4 new days per run)
 
 Make sure `plans/YYYY-MM-DD.json` exists, complete with five posts, for every day from
-tomorrow to 16 days ahead. Days already planned keep their posts. Apply GROWTH-RULES.md
-to every new plan. Format:
+tomorrow to 16 days ahead. Days already planned keep their posts. Start each new day
+from its calendar entry (above) and apply GROWTH-RULES.md to every new plan. Format:
 
 ```
 {"date":"YYYY-MM-DD","posts":[
