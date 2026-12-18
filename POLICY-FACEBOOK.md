@@ -108,6 +108,9 @@ check). Captions carry 3 to 4 hashtags. Captions carry no links; one affiliate l
 goes in the first comment of each post. Posts are locked to 02:30, 07:20, 12:10,
 17:00 and 21:50 (Africa/Johannesburg), about 4 h 50 min apart, and the daily task
 reports any two posts less than 4 h 40 min apart.
+Each scheduled Reel is also re-shared once as a Facebook Story 2 hours after its slot
+(owner, 2026-12-18). Stories are not feed posts and are not counted in this spacing
+check; they carry the same file, so the IPTC AI-provenance marker comes with them.
 
 ## 6. Page monetization and account integrity
 
@@ -182,3 +185,6 @@ place (see Open gaps).
 - 2026-12-17: narrator switched to Kokoro-82M voice bm_lewis (Apache-2.0), Piper
   en_US-ljspeech-high kept as fallback (rule 3). Posts already scheduled for
   2026-12-17 to 2026-12-19 keep the previous voice.
+- 2026-12-18: owner added GROWTH-RULES.md (face-off image cards, Facebook Stories
+  re-sharing each Reel, recurring characters, daily-views ramp). Rule 5 note added
+  for Stories. No rule loosened.

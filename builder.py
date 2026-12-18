@@ -453,7 +453,74 @@ def build_reel(post, outdir, used, tmp):
     return final, credits
 
 
+def _cover(img, w, h):
+    s = max(w / img.width, h / img.height)
+    img = img.resize((round(img.width * s), round(img.height * s)), Image.LANCZOS)
+    left, top = (img.width - w) // 2, (img.height - h) // 2
+    return img.crop((left, top, left + w, top + h))
+
+
+def build_versus(post, outdir, used, tmp):
+    """Face-off card (owner, 2026-12-18): two real photos side by side with a VS badge,
+    a question headline on top and a label under each animal. Plan fields:
+    "layout": "versus", "overlay", optional "subtext", and "left"/"right" each with
+    "label" plus "pixabay_id", "drive_id" or "query"."""
+    halves, credits = [], []
+    for side in ("left", "right"):
+        s = post[side]
+        src, cr = find_photo(s.get("query", ""), used, tmp, pin=s.get("pixabay_id"), drive=s.get("drive_id"))
+        halves.append(_cover(Image.open(src).convert("RGB"), IW // 2, IH))
+        if cr["id"] not in {c["id"] for c in credits}:
+            credits.append(cr)
+    img = Image.new("RGBA", (IW, IH), (0, 0, 0, 255))
+    img.paste(halves[0], (0, 0))
+    img.paste(halves[1], (IW // 2, 0))
+    # top band for the question, bottom band for the labels
+    for y0, h, top in ((0, int(IH * 0.36), True), (int(IH * 0.80), int(IH * 0.20), False)):
+        band = Image.new("RGBA", (IW, h), (0, 0, 0, 0))
+        bd = ImageDraw.Draw(band)
+        for y in range(h):
+            frac = (1 - y / h) if top else (y / h)
+            bd.line([(0, y), (IW, y)], fill=(0, 0, 0, int(190 * frac)))
+        img.alpha_composite(band, (0, y0))
+    d = ImageDraw.Draw(img)
+    d.rectangle((IW // 2 - 3, int(IH * 0.36), IW // 2 + 3, IH), fill=(214, 170, 74, 255))
+    r, cx, cy = 78, IW // 2, int(IH * 0.55)
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(10, 18, 12, 235), outline=(214, 170, 74, 255), width=7)
+    fv = font(64)
+    tw = d.textlength("VS", font=fv)
+    d.text((cx - tw / 2, cy - 38), "VS", font=fv, fill=(240, 196, 92, 255))
+    f1, f2 = font(60), font(34)
+    y = 60
+    for ln in textwrap.wrap(post["overlay"], width=26)[:4]:
+        tw = d.textlength(ln, font=f1)
+        d.text(((IW - tw) / 2 + 3, y + 3), ln, font=f1, fill=(0, 0, 0, 220))
+        d.text(((IW - tw) / 2, y), ln, font=f1, fill=(255, 255, 255, 255))
+        y += 72
+    if post.get("subtext"):
+        y += 8
+        for ln in textwrap.wrap(post["subtext"], width=46)[:2]:
+            tw = d.textlength(ln, font=f2)
+            d.text(((IW - tw) / 2, y), ln, font=f2, fill=(235, 225, 190, 255))
+            y += 44
+    for i, side in enumerate(("left", "right")):
+        lab = str(post[side].get("label", "")).upper()[:18]
+        size = 44
+        while size > 26 and d.textlength(lab, font=font(size)) > IW // 2 - 50:
+            size -= 2
+        fl = font(size)
+        tw = d.textlength(lab, font=fl)
+        x = (IW // 4) * (1 + 2 * i) - tw / 2
+        d.text((x + 3, IH - 110 + 3), lab, font=fl, fill=(0, 0, 0, 220))
+        d.text((x, IH - 110), lab, font=fl, fill=(255, 255, 255, 255))
+    final = outdir / f"{post['code']}.jpg"
+    img.convert("RGB").save(final, quality=92)
+    return final, credits
+
+
 def build_image(post, outdir, used, tmp):
+    if post.get("layout") == "versus":
+        return build_versus(post, outdir, used, tmp)
     src, cr = find_photo(post.get("query", ""), used, tmp, pin=post.get("pixabay_id"), drive=post.get("drive_id"))
     img = Image.open(src).convert("RGB")
     s = max(IW / img.width, IH / img.height)
