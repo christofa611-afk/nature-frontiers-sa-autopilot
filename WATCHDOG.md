@@ -41,6 +41,15 @@ route. Never change the repo's code, plans, policy or rule files. Locked slots:
    yourself. Also count how many days ahead are fully booked (all 5 slots); if fewer
    than 20, mention it (the daily task should be keeping 30).
 
+2b. Autopilot health (owner, 2026-12-18: the autopilot must never go off): read
+   `data/heartbeat.json` in the repo. If `last_ok` is more than 10 hours old, start
+   the daily autopilot now with fire_trigger (trig_01NpNuQMmFJhef75NM9rqiH3), once
+   per watchdog run, and say so in the summary. If it is more than 26 hours old, start
+   the summary with "Action needed" and these steps: 1) open claude.ai and check you
+   have Claude usage left 2) open Scheduled tasks and check "Nature Frontiers SA daily
+   autopilot" is switched on 3) if both look fine, tell Claude in the Nature Frontiers
+   SA project: "the autopilot has stopped, please fix it".
+
 3. Builder health: `gh run list -R christofa611-afk/nature-frontiers-sa-autopilot -L 5`.
    If the last 3 "Build daily posts" runs failed, start it once with
    `gh workflow run main.yml -R christofa611-afk/nature-frontiers-sa-autopilot --ref main`
