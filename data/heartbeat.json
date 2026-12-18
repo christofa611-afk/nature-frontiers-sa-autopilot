@@ -1,0 +1,7 @@
+{
+ "last_ok": "2026-12-18T00:04:00+02:00",
+ "booked_through": "2026-12-19",
+ "next_planned_through": "2026-12-20",
+ "verified_free_clips": 0,
+ "note": "seeded by hand on 2026-12-18; the 13:47 run failed on the usage limit, so the next run must do full work"
+}

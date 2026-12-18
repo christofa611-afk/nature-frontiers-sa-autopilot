@@ -33,6 +33,30 @@ Plans and builds run one day further (31 days ahead) so the next day is always r
   `drive_id`). Unpinned searches can pick a different clip on a rebuild, which would
   break posts that were already checked.
 
+## Never-fail design (owner, 2026-12-18: "the autopilot must never fail")
+
+The task runs four times a day (05:47, 13:47, 18:47, 23:47). Any single run may fail
+(for example when the Claude usage limit is reached); the next run simply catches up,
+and the 30 days of posts already booked in Metricool keep publishing without any run.
+So every run must be safe to repeat and cheap when there is nothing to do:
+
+- QUICK START: first read `data/heartbeat.json`. If its `last_ok` is less than 10
+  hours old, `booked_through` is at least 30 days from today, `next_planned_through`
+  is at least 31 days from today, and `data/candidates.json` has no pending
+  candidates, there is nothing to do: write no summary beyond one line ("All booked
+  through <date>; nothing to do") and stop. Do not read anything else.
+- Otherwise do the steps below, nearest work first: gaps in the next 3 days, then
+  clip review, then scheduling, then planning. Commit plans and data files as you go
+  (small commits), so a run that is cut off part-way keeps what it finished.
+- Never assume an earlier run finished: check Metricool before creating anything, so
+  a repeated run never books a post or Story twice.
+- LAST STEP of every run that did any work, even a partial one: write
+  `data/heartbeat.json` with {"last_ok": "<ISO time, Africa/Johannesburg>",
+  "booked_through": "<last date with all 5 slots booked>", "next_planned_through":
+  "<last date with a complete plan>", "verified_free_clips": <number>, "note":
+  "<one line>"} and commit it ("Heartbeat <time>"). The GitHub "Autopilot health"
+  check watches this file and emails the owner (as a GitHub issue) if it goes stale.
+
 ## The 382-day calendar and the weekly episode (owner, 2026-12-18)
 
 `data/calendar.json` (readable copy: `CALENDAR.md`) sets the theme of every slot from
@@ -112,7 +136,7 @@ slot timing, topics and search phrases.
 ## Where things live (repo christofa611-afk/nature-frontiers-sa-autopilot)
 
 You may write only: `plans/`, `data/clips.json`, `data/candidates.json`,
-`data/series.json`, `data/scout_queries.json`, and `data/calendar.json` plus
+`data/series.json`, `data/scout_queries.json`, `data/heartbeat.json`, and `data/calendar.json` plus
 `CALENDAR.md` (only to record a swap, as described above). Never touch `builder.py`, workflows,
 `POLICY-FACEBOOK.md`, `GROWTH-RULES.md`, this file, `built/`, `queue/`,
 `data/usage.json` or `data/used_media.json`.

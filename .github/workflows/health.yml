@@ -1,0 +1,58 @@
+name: Autopilot health
+
+# Runs on GitHub, uses no Claude usage. Every 6 hours it reads data/heartbeat.json
+# (written by the daily autopilot after each run). If the autopilot has not finished a
+# run for 26 hours, or fewer than 7 days are booked ahead, it opens (or updates) one
+# GitHub issue titled "Autopilot needs attention", which GitHub emails to the owner.
+# When things are healthy again it closes that issue.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */6 * * *"
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check heartbeat
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY' > status.txt
+          import json, datetime as dt
+          h = json.load(open("data/heartbeat.json"))
+          now = dt.datetime.now(dt.timezone(dt.timedelta(hours=2)))
+          last = dt.datetime.fromisoformat(h["last_ok"])
+          hours = (now - last).total_seconds() / 3600
+          booked = dt.date.fromisoformat(h["booked_through"])
+          days = (booked - now.date()).days
+          problems = []
+          if hours > 26:
+              problems.append(f"The daily autopilot has not finished a run for {hours:.0f} hours (last: {h['last_ok']}).")
+          if days < 7 and now.date() >= dt.date(2026, 12, 26):   # grace week while the 30-day booking fills up
+              problems.append(f"Only {max(days,0)} days are booked ahead (booked through {h['booked_through']}).")
+          print("BAD" if problems else "OK")
+          for p in problems:
+              print(p)
+          print(f"Last note from the autopilot: {h.get('note','')}")
+          PY
+          cat status.txt
+          num=$(gh issue list --state open --search "Autopilot needs attention in:title" --json number -q '.[0].number')
+          if head -1 status.txt | grep -q BAD; then
+            body="$(tail -n +2 status.txt)
+
+          Your posts already booked in Metricool keep going out on their own. What to do:
+          1. Open claude.ai and check you still have Claude usage left (the autopilot stops when the usage limit is reached; it catches up by itself at its next run once usage resets).
+          2. In Claude, open Scheduled tasks and check \"Nature Frontiers SA daily autopilot\" is switched on.
+          3. If both look fine, open a chat in the Nature Frontiers SA project and say: \"the autopilot health check opened an issue, please fix it\"."
+            if [ -n "$num" ]; then gh issue comment "$num" --body "$body"; else gh issue create --title "Autopilot needs attention" --body "$body"; fi
+          elif [ -n "$num" ]; then
+            gh issue close "$num" --comment "Healthy again: $(tail -n +2 status.txt | head -1)"
+          fi

@@ -33,6 +33,12 @@ Reel is a weekly episode of exactly 3 minutes, "Frontier Sunday". All themes up 
 | `WATCHDOG.md` | Everything the watchdog does |
 | `WEEKLY-REVIEW.md` | Everything the weekly review does |
 
+## Safety nets
+
+- Posts are booked 30 days ahead in Metricool, so they keep publishing even if every Claude run fails.
+- The daily autopilot runs 4 times a day; each run catches up whatever an earlier failed run missed.
+- `data/heartbeat.json` records the last good run; the free GitHub check "Autopilot health" (every 6 hours) opens an issue, which GitHub emails you, if it goes quiet for 26 hours.
+
 ## Data files
 
 | File | Written by | What it holds |
