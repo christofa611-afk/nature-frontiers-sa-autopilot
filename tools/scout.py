@@ -86,6 +86,26 @@ def pexels_search(q, page):
     return out
 
 
+GENERIC = {"fight", "fighting", "yawn", "mock", "charge", "attack", "roar", "rut", "strike",
+           "hunting", "herd", "swarm", "camouflage", "wild", "boxing", "bugle", "animals",
+           "africa", "american", "bird"}
+
+
+def animal_words(q):
+    """Words that must appear in a clip's tags: the query's 'must' list, else its animal words."""
+    if q.get("must"):
+        return [m.lower() for m in q["must"]]
+    words = [w for w in q["q"].lower().split() if w not in GENERIC]
+    return words[-1:] or q["q"].lower().split()[-1:]
+
+
+def tags_match(h, q):
+    tags = h.get("tags", "").lower().replace("-", " ")
+    if q["q"].lower() in ("animals fighting", "bird fight"):
+        return "zoo" not in tags and "animation" not in tags
+    return all(w in tags for w in animal_words(q)) and "zoo" not in tags
+
+
 def contact_sheet(video, dest, label):
     """One frame per second, numbered, tiled COLS wide."""
     with tempfile.TemporaryDirectory() as td:
@@ -151,7 +171,7 @@ def main():
                 continue
             known.add(h["key"])
             seen["keys"].append(h["key"])
-            if not (MIN_LEN <= (h["length_s"] or 0) <= MAX_LEN) or h["height"] < 540:
+            if not (MIN_LEN <= (h["length_s"] or 0) <= MAX_LEN) or h["height"] < 540 or not tags_match(h, q):
                 continue
             name = h["key"].replace(":", "_")
             try:
