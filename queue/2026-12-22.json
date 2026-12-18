@@ -5,56 +5,56 @@
       "code": "R1",
       "type": "reel",
       "slot": "02:30",
-      "title": "Built to Survive: Why Penguins Preen So Much",
+      "title": "Built to Survive: Why Owls Preen So Much",
       "beats": [
         {
-          "query": "gentoo penguin",
-          "pixabay_id": 327101,
-          "start": 2,
-          "move": "in",
-          "text": "Why all the preening?",
-          "say": "Why does this penguin spend so long preening?"
-        },
-        {
-          "query": "gentoo penguin",
-          "pixabay_id": 327101,
-          "start": 5,
-          "move": "left",
-          "text": "Oiling every feather",
-          "say": "It spreads oil from a gland near the base of its tail."
-        },
-        {
-          "query": "gentoo penguin",
-          "pixabay_id": 327101,
+          "query": "owl",
+          "drive_id": "1eT3Buk7m0qHtGVa1fF_gwHsNh0XX3pVi",
           "start": 0,
+          "move": "in",
+          "text": "Why scratch with a foot?",
+          "say": "Why is this owl scratching with its foot?"
+        },
+        {
+          "query": "owl",
+          "drive_id": "1oPLN6gKPLx-9ycamonf9nbjZAV5sANtW",
+          "start": 0,
+          "move": "left",
+          "text": "Preening every feather",
+          "say": "Owls preen constantly to keep their soft feathers in perfect order."
+        },
+        {
+          "query": "owl",
+          "drive_id": "1eT3Buk7m0qHtGVa1fF_gwHsNh0XX3pVi",
+          "start": 6,
           "move": "none",
-          "text": "Fastest penguin",
-          "say": "Gentoos can swim around thirty-six kilometres an hour, the fastest penguin.",
+          "text": "Silent wings",
+          "say": "Soft, fringed feathers let many owls fly almost without a sound.",
           "card": {
-            "big": "36 km/h",
-            "small": "gentoo penguins can swim at around 36 km/h, the fastest of any penguin"
+            "big": "Silent",
+            "small": "soft, fringed feathers let many owls fly almost without a sound"
           }
         },
         {
-          "query": "gentoo penguin",
-          "pixabay_id": 327101,
-          "start": 9,
+          "query": "owl",
+          "drive_id": "1oPLN6gKPLx-9ycamonf9nbjZAV5sANtW",
+          "start": 6,
           "move": "out",
-          "text": "Sealed against the cold",
-          "say": "Tightly packed, oiled feathers keep icy water away from its skin."
+          "text": "No rustle allowed",
+          "say": "Ragged feathers would rustle, and a noisy owl goes hungry."
         },
         {
-          "query": "gentoo penguin",
-          "pixabay_id": 327101,
-          "start": 3,
+          "query": "owl",
+          "drive_id": "1eT3Buk7m0qHtGVa1fF_gwHsNh0XX3pVi",
+          "start": 0.3,
           "move": "right",
           "loop": true,
-          "text": "Preening = survival",
-          "say": "So all that preening isn't vanity. It's how a penguin survives the sea."
+          "text": "A foot for the face",
+          "say": "A beak can't reach its own head, so a foot does the job."
         }
       ],
-      "caption": "Why penguins preen so much: it is how they stay waterproof.\n\nA gentoo penguin spends a lot of time running its beak through its feathers. It is spreading oil from a gland near its tail, which keeps its tightly packed feathers sealed against icy water. Without that care, cold water would reach its skin and steal its body heat.\n\nWhich penguin would you most like to see in the wild?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Penguin #GentooPenguin #Antarctica #BuiltToSurvive",
-      "first_comment": "From Antarctic ice to the warm bushveld: the Sabi Sands is a great place to watch wildlife up close. Affiliate link: safari.com/sabi-sand?a=GM26"
+      "caption": "Why owls preen so much: their hunting depends on silent feathers.\n\nOwls spend a lot of their resting time grooming. Their feathers are soft, with fringed edges that break up the sound of air rushing over the wings, so many owls can fly almost silently. Damaged or messy feathers would make noise and give the owl away to its prey. A beak cannot reach the owl's own head, so it scratches and tidies there with a foot.\n\nHave you ever heard an owl at night near your home?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Owl #BirdsOfPrey #OwlFacts #BuiltToSurvive",
+      "first_comment": "Africa has its own owls, from tiny scops owls to big eagle-owls, and night drives in the Sabi Sands are a good time to look for them. Affiliate link: safari.com/sabi-sand?a=GM26"
     },
     {
       "code": "I1",
@@ -84,7 +84,7 @@
         {
           "query": "meerkat",
           "pixabay_id": 85018,
-          "start": 14,
+          "start": 12.5,
           "move": "in",
           "text": "Head-first. Why?",
           "say": "Why dive head-first into a hole?"
@@ -105,8 +105,8 @@
           "text": "Mongoose family",
           "say": "Meerkats are actually a kind of mongoose, built for dry southern Africa.",
           "card": {
-            "big": "Mongoose kin",
-            "small": "meerkats belong to the mongoose family and live in the dry country of southern Africa"
+            "big": "Mongoose",
+            "small": "meerkats are a member of the mongoose family from dry southern Africa"
           }
         },
         {
@@ -120,7 +120,7 @@
         {
           "query": "meerkat",
           "pixabay_id": 85018,
-          "start": 11,
+          "start": 12.8,
           "move": "left",
           "loop": true,
           "text": "Home in a hurry",
