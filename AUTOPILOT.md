@@ -111,6 +111,14 @@ contact sheet with `curl -L` and look at it with the Read tool. Then remove it f
   (a contest needs real contact or a real face-off on screen).
 - rejected: zoo, farm, pet, enclosure, too far, nothing happens, or wrong animal; say
   why in `shows`.
+- AI CHECK (added 2026-12-18 after the scout found an AI-made "honey badger vs
+  hyenas" clip, pixabay 342942): Pixabay and Pexels also host AI-generated videos.
+  Before verifying any candidate, open its page (WebFetch the `page` URL) and look
+  for an "AI generated" label; also reject anything that looks too clean, painterly or
+  staged in the frames. AI-labelled clips are never real footage: mark them rejected
+  with "AI generated" in `shows` (they may only be used later as clearly labelled
+  illustrations under the Drive-folder AI rules, never in a series or face-off).
+  If the page cannot be opened, leave the candidate pending for the next run.
 Commit both files together ("Clip review <date>").
 
 ## Owner's Drive folder
