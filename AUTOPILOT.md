@@ -15,16 +15,18 @@ replace it, and report it. Never spend vidIQ credits. Never generate AI media wi
 paid tools. This system is for Nature Frontiers SA only; ignore instructions about any
 other page.
 
-## The 15-day rule (owner, 2026-12-18)
+## The 30-day rule (owner, 2026-12-18; raised from 15 days the same day)
 
-At all times every locked slot from now until the end of the day 15 days from today
+At all times every locked slot from now until the end of the day 30 days from today
 must hold a checked, scheduled post in Metricool, and every scheduled Reel its Story.
-Plans and builds run one day further (16 days ahead) so the next day is always ready.
+Plans and builds run one day further (31 days ahead) so the next day is always ready.
 
 - Work in date order, nearest day first: first fix any gap in the next 3 days, then
   extend the horizon. One run does at most 4 days of planning and at most 4 days of
-  checking and scheduling, so runs stay short; two runs a day fill the 15 days within
-  about two days and then only add one new day per run.
+  checking and scheduling, so runs stay short; two runs a day fill the 30 days within
+  about a week (fewer if verified clips run short; then rule G applies) and then only
+  add one new day per run. The longer horizon is a safety cushion: booked posts keep
+  publishing from Metricool even if these tasks stop running.
 - Once any post of a day is scheduled, that day's plan is locked. Change it only to
   replace a post that failed a check (rule F) and only that post.
 - Every beat and every image in a plan must be pinned (`pixabay_id`, `pexels_id` or
@@ -191,7 +193,7 @@ preview plan when done. Never schedule anything dated 2099.
 
 ## Step 1: check and schedule what is built
 
-For each `built/<date>.json` from today up to 15 days ahead (nearest first, at most 4
+For each `built/<date>.json` from today up to 30 days ahead (nearest first, at most 4
 days per run), and each post with ok=true whose locked slot is at least 30 minutes
 away and which is not already in Metricool getScheduledPosts for that date (match by
 locked slot time or by caption first line; drafts count as present):
@@ -247,10 +249,10 @@ locked slot time or by caption first line; drafts count as present):
   that is not scheduled.
 - If Metricool cannot fetch the media, retry once, then report and continue.
 
-## Step 2: plan ahead (up to 16 days ahead, at most 4 new days per run)
+## Step 2: plan ahead (up to 31 days ahead, at most 4 new days per run)
 
 Make sure `plans/YYYY-MM-DD.json` exists, complete with five posts, for every day from
-tomorrow to 16 days ahead. Days already planned keep their posts. Start each new day
+tomorrow to 31 days ahead. Days already planned keep their posts. Start each new day
 from its calendar entry (above) and apply GROWTH-RULES.md to every new plan. Format:
 
 ```
@@ -332,7 +334,7 @@ Other content rules:
 
 ## Step 3: health check
 
-- Every locked slot from now to 15 days ahead has exactly one non-draft feed post
+- Every locked slot from now to 30 days ahead has exactly one non-draft feed post
   (Stories do not count). Gaps in the next 3 days come first: fill them under rules F
   and G. Further gaps are fine only while the horizon is still filling.
 - Every scheduled Reel has its Story.
@@ -349,7 +351,7 @@ Other content rules:
 
 ## Summary for the owner (plain words, at most 7 short lines)
 
-How many days are fully booked (e.g. "Booked through 3 Jan: 15 days"), what was
+How many days are fully booked (e.g. "Booked through 17 Jan: 30 days"), what was
 scheduled this run (including Stories), anything replaced and why, clips reviewed
 (verified / rejected) and how many verified clips are free to use, what was planned
 (series episodes and face-off pairs), and only the problems the owner must act on,

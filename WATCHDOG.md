@@ -39,7 +39,7 @@ route. Never change the repo's code, plans, policy or rule files. Locked slots:
    slot is empty or two posts share one, start the daily autopilot task now with
    fire_trigger (trig_01NpNuQMmFJhef75NM9rqiH3) and say so. Do not fill future slots
    yourself. Also count how many days ahead are fully booked (all 5 slots); if fewer
-   than 10, mention it (the daily task should be keeping 15).
+   than 20, mention it (the daily task should be keeping 30).
 
 3. Builder health: `gh run list -R christofa611-afk/nature-frontiers-sa-autopilot -L 5`.
    If the last 3 "Build daily posts" runs failed, start it once with

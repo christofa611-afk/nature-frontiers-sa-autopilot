@@ -4,7 +4,7 @@ The "Nature Frontiers SA weekly growth review" scheduled task reads this file ev
 Sunday at 12:37 Africa/Johannesburg. Moved here from the task's prompt on 2026-12-18.
 
 How the page runs: the daily autopilot (AUTOPILOT.md) plans, checks and schedules 3
-Reels and 2 image posts a day, 15 days ahead, through Metricool (brand "Nature
+Reels and 2 image posts a day, 30 days ahead, through Metricool (brand "Nature
 Frontiers", blogId 5976843; Facebook + Instagram naturefrontieers2026) at 02:30,
 07:20, 12:10, 17:00 and 21:50 Africa/Johannesburg, plus a Facebook Story of each Reel 2
 hours later. A GitHub Action builds the media (Kokoro bm_lewis AI voice, Piper
@@ -52,21 +52,21 @@ vidIQ credits. You may edit only POLICY-FACEBOOK.md (step 0), data/scout_queries
    Read data/scout_report.json and data/clips.json: report how many verified clips
    are free to use (not used in 21 days, see data/usage.json).
 
-3. Trends: search the web for wildlife and nature events and seasons 2 to 3 weeks
+3. Trends: search the web for wildlife and nature events and seasons 4 to 6 weeks
    ahead (the days the daily task will plan this week) in US/Canada, UK,
    Germany/Europe, Australia, South Africa and East Africa. Open the pages you rely on.
    Never invent statistics.
 
-4. Calendar upkeep: read data/calendar.json for days 15 to 30 ahead. Where results or
+4. Calendar upkeep: read data/calendar.json for days 32 to 45 ahead. Where results or
    trends call for it, rewrite those days' themes (keep awareness days on their dates,
    the episode on Sundays, 2 of 3 Reels a day in a confrontation series, and no animal
    repeated within 3 days), and change the same rows in CALENDAR.md. Never change days
-   16 or fewer days ahead (already planned). If the week's Winner suits a later
+   31 or fewer days ahead (already planned). If the week's Winner suits a later
    Frontier Sunday better than its planned topic, you may swap the topic in.
    In the growth plan doc, insert "Weekly update, <date>" directly above "Sources":
    the metrics table, a verdict against the current month's gate in "KPIs and monthly
    gates", a verdict against the ramp (and any lever switched on), the Winner, "Do
-   more / do less" (3 lines each), "Themes" for the 7 days from 15 to 21 days ahead
+   more / do less" (3 lines each), "Themes" for the 7 days from 32 to 38 days ahead
    (per day: R1 North America, R2 Australia or UK/Europe, R3 Africa, the I1 face-off
    pair, the I2 topic; at least 2 of 3 Reels confrontation episodes when verified
    clips allow; at least one 2-part series), 12-15 ranked Facebook search phrases, one

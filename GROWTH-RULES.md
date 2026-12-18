@@ -122,8 +122,8 @@ Never pay for boosts, never use bait, and never relax a policy rule to chase the
   every day before anything else (data/scout_queries.json, "priority"). Every
   verified honey badger or mongoose clip becomes a "Files" episode within the
   planning window.
-- Plan for the calendar: posts are planned 15 to 16 days ahead, so the weekly review
-  looks for wildlife events and seasons 2 to 3 weeks ahead (migrations, ruts,
+- Plan for the calendar: posts are planned 30 to 31 days ahead, so the weekly review
+  looks for wildlife events and seasons 4 to 6 weeks ahead (migrations, ruts,
   breeding seasons, holidays in the target markets) and writes themes for those days.
 - Learn from search: each weekly review adds up to 10 new search words to
   data/scout_queries.json for the animals and behaviours that did best.
@@ -136,5 +136,5 @@ Never pay for boosts, never use bait, and never relax a policy rule to chase the
 - Why: longer videos earn more watch time per viewer and give the page a weekly
   appointment, while the daily short Reels keep reach up.
 - The calendar (data/calendar.json, CALENDAR.md) is a living plan: the weekly review
-  may rewrite themes more than 16 days ahead to follow results and trends, keeping
+  may rewrite themes more than 31 days ahead to follow results and trends, keeping
   awareness days on their dates and the episode on Sundays.
