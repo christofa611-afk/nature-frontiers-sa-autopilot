@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-22",
+  "posts": [
+    {
+      "code": "R1",
+      "type": "reel",
+      "slot": "02:30",
+      "title": "Built to Survive: Why Penguins Preen So Much",
+      "beats": [
+        {
+          "query": "gentoo penguin",
+          "pixabay_id": 327101,
+          "start": 2,
+          "move": "in",
+          "text": "Why all the preening?",
+          "say": "Why does this penguin spend so long preening?"
+        },
+        {
+          "query": "gentoo penguin",
+          "pixabay_id": 327101,
+          "start": 5,
+          "move": "left",
+          "text": "Oiling every feather",
+          "say": "It spreads oil from a gland near the base of its tail."
+        },
+        {
+          "query": "gentoo penguin",
+          "pixabay_id": 327101,
+          "start": 0,
+          "move": "none",
+          "text": "Fastest penguin",
+          "say": "Gentoos can swim around thirty-six kilometres an hour, the fastest penguin.",
+          "card": {
+            "big": "36 km/h",
+            "small": "gentoo penguins can swim at around 36 km/h, the fastest of any penguin"
+          }
+        },
+        {
+          "query": "gentoo penguin",
+          "pixabay_id": 327101,
+          "start": 9,
+          "move": "out",
+          "text": "Sealed against the cold",
+          "say": "Tightly packed, oiled feathers keep icy water away from its skin."
+        },
+        {
+          "query": "gentoo penguin",
+          "pixabay_id": 327101,
+          "start": 3,
+          "move": "right",
+          "loop": true,
+          "text": "Preening = survival",
+          "say": "So all that preening isn't vanity. It's how a penguin survives the sea."
+        }
+      ],
+      "caption": "Why penguins preen so much: it is how they stay waterproof.\n\nA gentoo penguin spends a lot of time running its beak through its feathers. It is spreading oil from a gland near its tail, which keeps its tightly packed feathers sealed against icy water. Without that care, cold water would reach its skin and steal its body heat.\n\nWhich penguin would you most like to see in the wild?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Penguin #GentooPenguin #Antarctica #BuiltToSurvive",
+      "first_comment": "From Antarctic ice to the warm bushveld: the Sabi Sands is a great place to watch wildlife up close. Affiliate link: safari.com/sabi-sand?a=GM26"
+    },
+    {
+      "code": "I1",
+      "type": "image",
+      "layout": "versus",
+      "slot": "07:20",
+      "title": "Face-off: Banded Mongoose vs Puff Adder",
+      "overlay": "Can a troop of banded mongooses face down a puff adder?",
+      "subtext": "Teamwork versus a lightning strike",
+      "left": {
+        "label": "Banded mongoose",
+        "pixabay_id": 10072812
+      },
+      "right": {
+        "label": "Puff adder",
+        "pixabay_id": 2847781
+      },
+      "caption": "Banded mongoose vs puff adder: who usually backs down?\n\nBanded mongooses live in noisy family troops, often of 10 to 30 animals. When they find a snake, they often bunch up and mob it together, darting in and out and growling until the snake retreats. Their speed and thick fur help, and they sometimes catch and eat smaller snakes.\n\nA puff adder plays a different game. It is a heavy, slow-moving ambush hunter that relies on camouflage and one of the fastest strikes of any African snake. Its venom is dangerous to mongooses too, so neither side gets off lightly when things go wrong.\n\nMost of the time the troop wins by pressure, not by fighting: the adder slides off and the mongooses carry on foraging. Both animals live across much of southern Africa, including Kruger.\n\nHave you ever watched a mongoose troop on the move?\n\n#BandedMongoose #PuffAdder #AfricanWildlife #KrugerNationalPark",
+      "first_comment": "Banded mongooses and puff adders both live in Kruger National Park. Affiliate link: safari.com/kruger-national-park?a=GM26"
+    },
+    {
+      "code": "R2",
+      "type": "reel",
+      "slot": "12:10",
+      "title": "Built to Survive: Why Meerkats Dig",
+      "beats": [
+        {
+          "query": "meerkat",
+          "pixabay_id": 85018,
+          "start": 14,
+          "move": "in",
+          "text": "Head-first. Why?",
+          "say": "Why dive head-first into a hole?"
+        },
+        {
+          "query": "meerkat",
+          "pixabay_id": 85018,
+          "start": 0,
+          "move": "right",
+          "text": "A digging team",
+          "say": "Meerkats dig together, and one burrow can have many entrances."
+        },
+        {
+          "query": "meerkat",
+          "pixabay_id": 85018,
+          "start": 7,
+          "move": "none",
+          "text": "Mongoose family",
+          "say": "Meerkats are actually a kind of mongoose, built for dry southern Africa.",
+          "card": {
+            "big": "Mongoose kin",
+            "small": "meerkats belong to the mongoose family and live in the dry country of southern Africa"
+          }
+        },
+        {
+          "query": "meerkat",
+          "pixabay_id": 85018,
+          "start": 4,
+          "move": "out",
+          "text": "Shelter below",
+          "say": "Burrows shelter them from midday heat, cold nights and hunting eagles."
+        },
+        {
+          "query": "meerkat",
+          "pixabay_id": 85018,
+          "start": 11,
+          "move": "left",
+          "loop": true,
+          "text": "Home in a hurry",
+          "say": "That head-first dive is how a meerkat gets home in a hurry."
+        }
+      ],
+      "caption": "Why meerkats dig: their burrows are home, shelter and an escape hatch.\n\nMeerkats are a small member of the mongoose family from the dry country of southern Africa. A group digs together, and one burrow system can have many entrances, so there is always a hole nearby when an eagle or jackal shows up. Underground, they also escape the midday heat and the cold nights.\n\nWhat do you think is the hardest part of meerkat life?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Meerkat #Mongoose #KalahariWildlife #BuiltToSurvive",
+      "first_comment": "Mongooses of many kinds turn up on slow, patient tracking safaris like this one at Londolozi. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+    },
+    {
+      "code": "I2",
+      "type": "image",
+      "slot": "17:00",
+      "title": "Built to Survive: Grey Seal Pups in Winter",
+      "query": "grey seal pup",
+      "pixabay_id": 6851329,
+      "overlay": "Grey seal pups pile on weight fast on milk that is very rich in fat",
+      "subtext": "Born on British beaches in winter",
+      "caption": "Grey seal pups: why winter is baby season on Britain's beaches.\n\nWhile it is summer here in South Africa, grey seals are busy having pups on the coasts of the UK. Big colonies such as Donna Nook in Lincolnshire fill up in November and December.\n\nA newborn grey seal is covered in fluffy white fur. Its mother feeds it for only about three weeks, but her milk is extremely rich, roughly 60% fat, so the pup puts on weight very fast. Then she leaves. The pup sheds its white coat for a waterproof grey one and lives off its fat stores until it heads out to sea to learn to hunt alone.\n\nIt is a tough start, and pups do best when people keep their distance, so they are not stressed or chased into the water too early.\n\nHave you ever seen seals in the wild?\n\n#GreySeal #SealPup #UKWildlife #BuiltToSurvive",
+      "first_comment": "More surprising animal facts like this, explained simply in quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+    },
+    {
+      "code": "R3",
+      "type": "reel",
+      "slot": "21:50",
+      "title": "Built to Survive: How a Crocodile Vanishes",
+      "beats": [
+        {
+          "query": "crocodile",
+          "drive_id": "1PKkztWsRHelzmYN3vEwyQJey11OpVAjA",
+          "start": 2,
+          "move": "in",
+          "text": "Gone in seconds",
+          "say": "Watch this crocodile simply disappear."
+        },
+        {
+          "query": "crocodile",
+          "drive_id": "1QT--L_ALd1Blc42ouK33p8z3qVxE7R-c",
+          "start": 2,
+          "move": "left",
+          "text": "Hiding in plain sight",
+          "say": "With eyes and nostrils high on its head, it can lurk almost hidden."
+        },
+        {
+          "query": "crocodile",
+          "drive_id": "1QT--L_ALd1Blc42ouK33p8z3qVxE7R-c",
+          "start": 3,
+          "move": "none",
+          "text": "An hour or more",
+          "say": "A resting crocodile can stay underwater for an hour or more.",
+          "card": {
+            "big": "1 hour+",
+            "small": "a resting crocodile can stay underwater for an hour or more"
+          }
+        },
+        {
+          "query": "crocodile",
+          "drive_id": "1PKkztWsRHelzmYN3vEwyQJey11OpVAjA",
+          "start": 2,
+          "move": "out",
+          "text": "Seals itself shut",
+          "say": "As it sinks, flaps close over its ears and nostrils."
+        },
+        {
+          "query": "crocodile",
+          "drive_id": "1QT--L_ALd1Blc42ouK33p8z3qVxE7R-c",
+          "start": 4,
+          "move": "right",
+          "loop": true,
+          "text": "No splash",
+          "say": "That's how a crocodile vanishes: no splash, just patience."
+        }
+      ],
+      "caption": "How crocodiles disappear underwater without a splash.\n\nA crocodile's eyes, ears and nostrils sit on top of its head, so it can watch and breathe while almost all of it stays hidden. When it sinks, flaps of skin close over its ears and nostrils, and a resting crocodile can stay under for an hour or more.\n\nHave you ever spotted a crocodile before it spotted you?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Crocodile #Reptiles #AfricanWildlife #BuiltToSurvive",
+      "first_comment": "African rivers like the Sand River at Singita Boulders are home to hippos and crocodiles. Affiliate link: safari.com/singita-boulders?a=GM26"
+    }
+  ]
+}
