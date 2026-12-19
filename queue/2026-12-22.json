@@ -83,43 +83,43 @@
       "beats": [
         {
           "pixabay_id": 339753,
-          "start": 2,
+          "start": 3,
           "move": "in",
           "text": "Why snakes worry",
           "say": "Why would a cobra think twice about this?"
         },
         {
           "pixabay_id": 339753,
-          "start": 6,
-          "move": "left",
-          "text": "Always moving",
-          "say": "A mongoose rarely stops, nose low, checking every tuft of grass."
+          "start": 21,
+          "move": "out",
+          "text": "Always watching",
+          "say": "When it pauses, it turns and scans the grass around it."
         },
         {
           "pixabay_id": 339753,
           "start": 12,
           "move": "none",
-          "text": "Venom shield",
-          "say": "Some mongooses have nerve receptors that cobra venom struggles to grip.",
+          "text": "Venom resistance",
+          "say": "Some mongooses carry nerve receptors that cobra venom struggles to grip.",
           "card": {
-            "big": "Venom shield",
+            "big": "Resists",
             "small": "some mongooses carry nerve receptors that cobra venom struggles to grip"
           }
         },
         {
           "pixabay_id": 339753,
-          "start": 21,
-          "move": "out",
-          "text": "Eyes up",
-          "say": "When it stops, it sits up and scans for danger."
+          "start": 4,
+          "move": "left",
+          "text": "Coarse coat",
+          "say": "Its coarse, grizzled coat can bristle up to look bigger."
         },
         {
           "pixabay_id": 339753,
-          "start": 27,
-          "move": "right",
+          "start": 25,
+          "move": "left",
           "loop": true,
-          "text": "Speed, not luck",
-          "say": "That alert, twitchy speed is why cobras think twice."
+          "text": "Caution, not luck",
+          "say": "That alert, twitchy caution is why cobras think twice."
         }
       ],
       "caption": "Why mongooses face cobras: speed, nerve and a little help from their own biology.\n\nMongoose Files #1. Mongooses are small, restless hunters that eat insects, rodents, eggs and sometimes snakes. Against a cobra they rely on quick dodging and a coat of coarse hair, and some species carry nerve receptors that cobra venom struggles to latch onto. Even so, they usually pick their battles carefully.\n\nHave you ever seen a mongoose dart across a path?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Mongoose #MongooseFiles #WildlifeFacts #SnakeDefence",
