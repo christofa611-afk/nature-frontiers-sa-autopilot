@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-23",
+  "posts": [
+    {
+      "code": "R1",
+      "type": "reel",
+      "slot": "02:30",
+      "title": "Built to Survive: Why Zebras Run Together",
+      "beats": [
+        {
+          "pixabay_id": 213835,
+          "start": 14,
+          "move": "none",
+          "text": "Safety in stripes?",
+          "say": "Why does a zebra herd run as one?"
+        },
+        {
+          "pixabay_id": 213835,
+          "start": 5,
+          "move": "in",
+          "text": "Bunching up",
+          "say": "From above, watch the herd bunch tighter as it moves."
+        },
+        {
+          "pixabay_id": 213835,
+          "start": 9,
+          "move": "none",
+          "text": "About 65 km/h",
+          "say": "Plains zebras can briefly hit about sixty-five kilometres an hour.",
+          "card": {
+            "big": "65 km/h",
+            "small": "plains zebras can briefly reach about 65 kilometres an hour"
+          }
+        },
+        {
+          "pixabay_id": 213835,
+          "start": 15,
+          "move": "left",
+          "text": "Hard to single out",
+          "say": "A tight blur of stripes may make one zebra harder to pick out."
+        },
+        {
+          "pixabay_id": 213835,
+          "start": 19,
+          "move": "out",
+          "loop": true,
+          "text": "Safety in numbers",
+          "say": "So they run as one, because a crowd is safer."
+        }
+      ],
+      "caption": "Why do zebras run together? A bird's-eye view of a plains zebra herd on the move.\n\nPlains zebras live in family groups that join into bigger herds. When something spooks them, they bunch up and run, and a lion or hyena watching a blur of stripes may struggle to pick out one animal. Staying close is often their best defence.\n\nWhere would you most like to watch a zebra herd?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Zebra #ZebraHerd #AfricanWildlife #BuiltToSurvive",
+      "first_comment": "Big zebra herds crossing open grassland are one of the classic sights of the Serengeti. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+    },
+    {
+      "code": "I1",
+      "type": "image",
+      "layout": "versus",
+      "slot": "07:20",
+      "title": "Face-off: Spotted Hyena vs Blue Wildebeest",
+      "overlay": "When hyenas test a wildebeest herd, who usually comes out ahead?",
+      "subtext": "A contest played out on African plains",
+      "left": {
+        "label": "Spotted hyena",
+        "pixabay_id": 3474798
+      },
+      "right": {
+        "label": "Blue wildebeest",
+        "pixabay_id": 3806998
+      },
+      "caption": "Spotted hyena vs blue wildebeest: what usually happens when they meet?\n\nSpotted hyenas are skilled hunters, not just scavengers, and wildebeest are among their most common prey in East and southern Africa. A hyena often trots towards a herd to make it run, watching for an animal that is slow, very young or unwell. A healthy adult wildebeest usually comes out ahead simply by running, and it can also turn and face a hyena with its curved horns and a lowered head. Most of these tests end with the herd moving on and the hyenas trying somewhere else.\n\nSo the real answer is usually the wildebeest, as long as it is fit and stays with the herd. Hyenas win mostly by patience and teamwork, not by strength alone.\n\nHave you ever watched a herd react when a predator walked past?\n\n#SpottedHyena #Wildebeest #AfricanWildlife #FaceOff",
+      "first_comment": "Spotted hyenas and blue wildebeest both live in Kruger National Park. Affiliate link: safari.com/kruger-national-park?a=GM26"
+    },
+    {
+      "code": "R2",
+      "type": "reel",
+      "slot": "12:10",
+      "title": "Built to Survive: Why Only Impala Rams Have Horns",
+      "beats": [
+        {
+          "pixabay_id": 210875,
+          "start": 0,
+          "move": "in",
+          "text": "Why the long horns?",
+          "say": "Why does only this impala carry horns like these?"
+        },
+        {
+          "pixabay_id": 210875,
+          "start": 4,
+          "move": "none",
+          "text": "Rams only",
+          "say": "Only male impala grow horns, ridged and curving upwards."
+        },
+        {
+          "pixabay_id": 210875,
+          "start": 7,
+          "move": "none",
+          "text": "Almost 90 cm",
+          "say": "A big ram's horns can grow to almost ninety centimetres.",
+          "card": {
+            "big": "Almost 90 cm",
+            "small": "a big impala ram's horns can grow to almost 90 centimetres long"
+          }
+        },
+        {
+          "pixabay_id": 210875,
+          "start": 10,
+          "move": "left",
+          "text": "Never linger",
+          "say": "Drinking leaves any antelope exposed, so most never linger long."
+        },
+        {
+          "pixabay_id": 210875,
+          "start": 3,
+          "move": "out",
+          "loop": true,
+          "text": "Rivals and risk",
+          "say": "The horns are for rivals; the caution is for survival."
+        }
+      ],
+      "caption": "Why do only impala rams have horns? They are built for rivals, not for show.\n\nOnly male impala grow the long, ridged, lyre-shaped horns. In the rut, rams use them to spar with other males over territory and females. At a waterhole any impala keeps its visit short, because predators know exactly where animals come to drink.\n\nHave you ever sat and watched animals at a waterhole?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Impala #Antelope #AfricanWildlife #BuiltToSurvive",
+      "first_comment": "Waterholes are where a slow, multi-day tracking safari at Londolozi really pays off. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+    },
+    {
+      "code": "I2",
+      "type": "image",
+      "slot": "17:00",
+      "title": "Built to Survive: Why Koalas Sleep So Much",
+      "pixabay_id": 1249511,
+      "overlay": "Koalas can sleep up to 20 hours a day to save energy",
+      "subtext": "Eucalyptus leaves give very little energy",
+      "caption": "Why do koalas sleep so much? Their food gives them very little energy.\n\nA koala can spend up to 20 hours a day asleep or resting, usually wedged into the fork of a eucalyptus tree. Eucalyptus leaves are tough, low in nutrients and full of compounds that most animals cannot handle. Koalas have a long gut, with special bacteria, that slowly breaks the leaves down. Sleeping for most of the day is how they save energy on such a poor diet.\n\nIt is summer in Australia right now, and on hot days koalas often hug cooler tree trunks to shed heat. They get most of their water from the leaves themselves, although they do drink when it is very hot and dry.\n\nIf you could spend a day watching one Australian animal, which would it be?\n\n#Koala #AustralianWildlife #AnimalFacts #BuiltToSurvive",
+      "first_comment": "More surprising animal facts like this one, explained simply, are in these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+    },
+    {
+      "code": "R3",
+      "type": "reel",
+      "slot": "21:50",
+      "title": "Built to Survive: How an Elephant Drinks",
+      "beats": [
+        {
+          "pixabay_id": 81760,
+          "start": 0,
+          "move": "in",
+          "text": "Trunk, not mouth",
+          "say": "Why doesn't this elephant drink with its mouth?"
+        },
+        {
+          "pixabay_id": 81760,
+          "start": 2,
+          "move": "none",
+          "text": "Built-in straw",
+          "say": "It draws water up its trunk, then squirts it into its mouth."
+        },
+        {
+          "pixabay_id": 134761,
+          "start": 6,
+          "move": "none",
+          "text": "About 8 litres",
+          "say": "An adult's trunk can hold around eight litres of water at once.",
+          "card": {
+            "big": "About 8 L",
+            "small": "an adult elephant's trunk can hold around 8 litres of water at once"
+          }
+        },
+        {
+          "pixabay_id": 134761,
+          "start": 13,
+          "move": "out",
+          "text": "Ears as fans",
+          "say": "Young elephants spread their ears wide, and flapping helps them cool."
+        },
+        {
+          "pixabay_id": 134761,
+          "start": 27,
+          "move": "none",
+          "loop": true,
+          "text": "Back to eating",
+          "say": "Then back to eating, which fills most of an elephant's day."
+        }
+      ],
+      "caption": "How do elephants drink? With a trunk that works like a straw and a hose.\n\nAn elephant cannot reach the water with its mouth, so it draws water part way up its trunk and squirts it in. Adults may drink well over 100 litres in a day, and families rarely stray far from water in the dry months.\n\nWhat surprised you most about how elephants drink?\n\nFollow Nature Frontiers SA for daily wildlife survival stories.\n\n#Elephant #AfricanElephant #ElephantFacts #BuiltToSurvive",
+      "first_comment": "Elephants often come down to drink along rivers like the Sand River at Singita Boulders. Affiliate link: safari.com/singita-boulders?a=GM26"
+    }
+  ]
+}
