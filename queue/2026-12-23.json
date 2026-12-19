@@ -34,14 +34,14 @@
         },
         {
           "pixabay_id": 213835,
-          "start": 15,
-          "move": "left",
+          "start": 10,
+          "move": "none",
           "text": "Hard to single out",
           "say": "A tight blur of stripes may make one zebra harder to pick out."
         },
         {
           "pixabay_id": 213835,
-          "start": 19,
+          "start": 12,
           "move": "out",
           "loop": true,
           "text": "Safety in numbers",
@@ -61,11 +61,11 @@
       "subtext": "A contest played out on African plains",
       "left": {
         "label": "Spotted hyena",
-        "pixabay_id": 3474798
+        "pixabay_id": 410825
       },
       "right": {
         "label": "Blue wildebeest",
-        "pixabay_id": 3806998
+        "pixabay_id": 103027
       },
       "caption": "Spotted hyena vs blue wildebeest: what usually happens when they meet?\n\nSpotted hyenas are skilled hunters, not just scavengers, and wildebeest are among their most common prey in East and southern Africa. A hyena often trots towards a herd to make it run, watching for an animal that is slow, very young or unwell. A healthy adult wildebeest usually comes out ahead simply by running, and it can also turn and face a hyena with its curved horns and a lowered head. Most of these tests end with the herd moving on and the hyenas trying somewhere else.\n\nSo the real answer is usually the wildebeest, as long as it is fit and stays with the herd. Hyenas win mostly by patience and teamwork, not by strength alone.\n\nHave you ever watched a herd react when a predator walked past?\n\n#SpottedHyena #Wildebeest #AfricanWildlife #FaceOff",
       "first_comment": "Spotted hyenas and blue wildebeest both live in Kruger National Park. Affiliate link: safari.com/kruger-national-park?a=GM26"
@@ -97,7 +97,7 @@
           "text": "Almost 90 cm",
           "say": "A big ram's horns can grow to almost ninety centimetres.",
           "card": {
-            "big": "Almost 90 cm",
+            "big": "90 cm",
             "small": "a big impala ram's horns can grow to almost 90 centimetres long"
           }
         },
@@ -125,10 +125,10 @@
       "type": "image",
       "slot": "17:00",
       "title": "Built to Survive: Why Koalas Sleep So Much",
-      "pixabay_id": 1249511,
+      "pixabay_id": 9960,
       "overlay": "Koalas can sleep up to 20 hours a day to save energy",
       "subtext": "Eucalyptus leaves give very little energy",
-      "caption": "Why do koalas sleep so much? Their food gives them very little energy.\n\nA koala can spend up to 20 hours a day asleep or resting, usually wedged into the fork of a eucalyptus tree. Eucalyptus leaves are tough, low in nutrients and full of compounds that most animals cannot handle. Koalas have a long gut, with special bacteria, that slowly breaks the leaves down. Sleeping for most of the day is how they save energy on such a poor diet.\n\nIt is summer in Australia right now, and on hot days koalas often hug cooler tree trunks to shed heat. They get most of their water from the leaves themselves, although they do drink when it is very hot and dry.\n\nIf you could spend a day watching one Australian animal, which would it be?\n\n#Koala #AustralianWildlife #AnimalFacts #BuiltToSurvive",
+      "caption": "Why do koalas sleep so much? Their food gives them very little energy.\n\nA koala can spend up to 20 hours a day asleep or resting, usually tucked into a eucalyptus tree. Eucalyptus leaves are tough, low in nutrients and full of compounds that most animals cannot handle. Koalas have a long gut, with special bacteria, that slowly breaks the leaves down. Sleeping for most of the day is how they save energy on such a poor diet.\n\nIt is summer in Australia right now, and on hot days koalas often hug cooler tree trunks to shed heat. They get most of their water from the leaves themselves, although they do drink when it is very hot and dry.\n\nIf you could spend a day watching one Australian animal, which would it be?\n\n#Koala #AustralianWildlife #AnimalFacts #BuiltToSurvive",
       "first_comment": "More surprising animal facts like this one, explained simply, are in these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
     },
     {
@@ -171,7 +171,7 @@
         },
         {
           "pixabay_id": 134761,
-          "start": 27,
+          "start": 28,
           "move": "none",
           "loop": true,
           "text": "Back to eating",
