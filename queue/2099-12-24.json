@@ -1,0 +1,317 @@
+{
+  "date": "2099-12-24",
+  "posts": [
+    {
+      "code": "R1",
+      "type": "reel",
+      "slot": "02:30",
+      "title": "TEST preview 199221 lions",
+      "beats": [
+        {
+          "pixabay_id": 199221,
+          "start": 0,
+          "move": "none",
+          "text": "199221 at 0",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 199221,
+          "start": 4,
+          "move": "none",
+          "text": "199221 at 4",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 199221,
+          "start": 8,
+          "move": "none",
+          "text": "199221 at 8",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 199221,
+          "start": 12,
+          "move": "none",
+          "text": "199221 at 12",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 199221,
+          "start": 16,
+          "move": "none",
+          "text": "199221 at 16",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 199221,
+          "start": 20,
+          "move": "none",
+          "text": "199221 at 20",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 199221,
+          "start": 24,
+          "move": "none",
+          "text": "199221 at 24",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 199221,
+          "start": 28,
+          "move": "none",
+          "text": "199221 at 28",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 199221,
+          "start": 32,
+          "move": "none",
+          "text": "199221 at 32",
+          "say": "This is a test beat for the clip preview only.",
+          "loop": true
+        }
+      ],
+      "caption": "TEST clip preview, never to be posted.",
+      "first_comment": "TEST"
+    },
+    {
+      "code": "R2",
+      "type": "reel",
+      "slot": "07:20",
+      "title": "TEST preview 113204 lion",
+      "beats": [
+        {
+          "pixabay_id": 113204,
+          "start": 0,
+          "move": "none",
+          "text": "113204 at 0",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 113204,
+          "start": 4,
+          "move": "none",
+          "text": "113204 at 4",
+          "say": "This is a test beat for the clip preview only.",
+          "loop": true
+        }
+      ],
+      "caption": "TEST clip preview, never to be posted.",
+      "first_comment": "TEST"
+    },
+    {
+      "code": "R3",
+      "type": "reel",
+      "slot": "12:10",
+      "title": "TEST preview 331630 buffalo",
+      "beats": [
+        {
+          "pixabay_id": 331630,
+          "start": 0,
+          "move": "none",
+          "text": "331630 at 0",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 331630,
+          "start": 4,
+          "move": "none",
+          "text": "331630 at 4",
+          "say": "This is a test beat for the clip preview only.",
+          "loop": true
+        }
+      ],
+      "caption": "TEST clip preview, never to be posted.",
+      "first_comment": "TEST"
+    },
+    {
+      "code": "R4",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "TEST preview 267186 wildlife",
+      "beats": [
+        {
+          "pixabay_id": 267186,
+          "start": 0,
+          "move": "none",
+          "text": "267186 at 0",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 267186,
+          "start": 4,
+          "move": "none",
+          "text": "267186 at 4",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 267186,
+          "start": 8,
+          "move": "none",
+          "text": "267186 at 8",
+          "say": "This is a test beat for the clip preview only.",
+          "loop": true
+        }
+      ],
+      "caption": "TEST clip preview, never to be posted.",
+      "first_comment": "TEST"
+    },
+    {
+      "code": "R5",
+      "type": "reel",
+      "slot": "21:50",
+      "title": "TEST preview 174260 baboon",
+      "beats": [
+        {
+          "pixabay_id": 174260,
+          "start": 0,
+          "move": "none",
+          "text": "174260 at 0",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 174260,
+          "start": 4,
+          "move": "none",
+          "text": "174260 at 4",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 174260,
+          "start": 8,
+          "move": "none",
+          "text": "174260 at 8",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 174260,
+          "start": 12,
+          "move": "none",
+          "text": "174260 at 12",
+          "say": "This is a test beat for the clip preview only.",
+          "loop": true
+        }
+      ],
+      "caption": "TEST clip preview, never to be posted.",
+      "first_comment": "TEST"
+    },
+    {
+      "code": "R6",
+      "type": "reel",
+      "slot": "03:00",
+      "title": "TEST preview 207829 baboon infant",
+      "beats": [
+        {
+          "pixabay_id": 207829,
+          "start": 0,
+          "move": "none",
+          "text": "207829 at 0",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 207829,
+          "start": 4,
+          "move": "none",
+          "text": "207829 at 4",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 207829,
+          "start": 8,
+          "move": "none",
+          "text": "207829 at 8",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 207829,
+          "start": 12,
+          "move": "none",
+          "text": "207829 at 12",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 207829,
+          "start": 16,
+          "move": "none",
+          "text": "207829 at 16",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 207829,
+          "start": 20,
+          "move": "none",
+          "text": "207829 at 20",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 207829,
+          "start": 24,
+          "move": "none",
+          "text": "207829 at 24",
+          "say": "This is a test beat for the clip preview only.",
+          "loop": true
+        }
+      ],
+      "caption": "TEST clip preview, never to be posted.",
+      "first_comment": "TEST"
+    },
+    {
+      "code": "R7",
+      "type": "reel",
+      "slot": "04:00",
+      "title": "TEST preview 134324 baboon",
+      "beats": [
+        {
+          "pixabay_id": 134324,
+          "start": 0,
+          "move": "none",
+          "text": "134324 at 0",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 134324,
+          "start": 4,
+          "move": "none",
+          "text": "134324 at 4",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 134324,
+          "start": 8,
+          "move": "none",
+          "text": "134324 at 8",
+          "say": "This is a test beat for the clip preview only.",
+          "loop": true
+        }
+      ],
+      "caption": "TEST clip preview, never to be posted.",
+      "first_comment": "TEST"
+    },
+    {
+      "code": "R8",
+      "type": "reel",
+      "slot": "05:00",
+      "title": "TEST preview 137403 baboon",
+      "beats": [
+        {
+          "pixabay_id": 137403,
+          "start": 0,
+          "move": "none",
+          "text": "137403 at 0",
+          "say": "This is a test beat for the clip preview only."
+        },
+        {
+          "pixabay_id": 137403,
+          "start": 4,
+          "move": "none",
+          "text": "137403 at 4",
+          "say": "This is a test beat for the clip preview only.",
+          "loop": true
+        }
+      ],
+      "caption": "TEST clip preview, never to be posted.",
+      "first_comment": "TEST"
+    }
+  ]
+}
