@@ -1,24 +1,9 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "pixabay_key": true,
  "pexels_key": false,
- "searched": [
-  "honey badger p5: 20 hits",
-  "ratel p5: 0 hits",
-  "mongoose p5: 0 hits",
-  "banded mongoose p5: 20 hits",
-  "dwarf mongoose p5: 0 hits",
-  "animals fighting p5: 20 hits",
-  "hippo fight p5: 15 hits",
-  "hippo yawn p5: 0 hits",
-  "elephant mock charge p5: 20 hits",
-  "elephant fight p5: 20 hits",
-  "giraffe fight p5: 20 hits",
-  "zebra fight p4: 20 hits",
-  "impala fight p4: 9 hits",
-  "deer fight p4: 20 hits"
- ],
+ "searched": [],
  "errors": [],
- "added": 18,
+ "added": 0,
  "pending_total": 120
 }
