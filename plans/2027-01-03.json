@@ -10,7 +10,7 @@
     {
      "query": "japanese macaque",
      "pixabay_id": 167329,
-     "start": 1,
+     "start": 0,
      "move": "in",
      "text": "Not a sunburn",
      "say": "This monkey is not sunburnt."
@@ -18,7 +18,7 @@
     {
      "query": "japanese macaque",
      "pixabay_id": 167329,
-     "start": 2,
+     "start": 0.4,
      "move": "left",
      "text": "Island monkeys",
      "say": "It lives on Yakushima, a wet and wild island in Japan."
@@ -26,7 +26,7 @@
     {
      "query": "japanese macaque",
      "pixabay_id": 167329,
-     "start": 3,
+     "start": 0,
      "move": "out",
      "text": "Thin skin",
      "say": "The skin on its face is thin, with blood just underneath.",
@@ -38,7 +38,7 @@
     {
      "query": "japanese macaque",
      "pixabay_id": 167329,
-     "start": 4,
+     "start": 0.3,
      "move": "right",
      "text": "Redder in season",
      "say": "In the breeding season, the red gets even stronger."
@@ -46,7 +46,7 @@
     {
      "query": "japanese macaque",
      "pixabay_id": 167329,
-     "start": 1,
+     "start": 0,
      "move": "in",
      "text": "A face that talks",
      "say": "So that red face is not a burn. It is a message.",
@@ -191,7 +191,7 @@
     {
      "query": "tree frog",
      "pixabay_id": 113403,
-     "start": 3,
+     "start": 2,
      "move": "out",
      "text": "Sticky toes",
      "say": "And those round toe pads let it hold on to smooth stems.",
@@ -203,7 +203,7 @@
     {
      "query": "tree frog",
      "pixabay_id": 113403,
-     "start": 4,
+     "start": 1,
      "move": "right",
      "text": "A risky skin",
      "say": "But thin skin also lets in dirt and poison."
