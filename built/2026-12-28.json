@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-28",
+  "posts": [
+    {
+      "code": "R2",
+      "type": "reel",
+      "slot": "12:10",
+      "title": "Built to Survive: The Kangaroo's Fifth Leg",
+      "caption": "Why do kangaroos have such big tails? At slow speed, the tail works like a fifth leg.\n\nWhen a kangaroo grazes, it does not hop. It leans on its small front legs and its tail, then swings both back legs forward together. Researchers who measured the forces found that the tail pushes the animal along, doing a job much like a leg. When the kangaroo speeds up, it switches to hopping and the tail helps with balance instead.\n\nDid you know a tail could do that?\n\n#Kangaroo #AustralianWildlife #AnimalFacts #BuiltToSurvive",
+      "first_comment": "Kangaroos are Australia's grazers. To follow Africa's own on foot and by vehicle, a multi-day tracking safari at Londolozi is a slow way to do it. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26",
+      "file": "R2.mp4",
+      "credits": [
+        {
+          "id": "x285702",
+          "by": "TonyDias7",
+          "url": "https://pixabay.com/videos/id-285702/",
+          "site": "Pixabay"
+        },
+        {
+          "id": "x287002",
+          "by": "TonyDias7",
+          "url": "https://pixabay.com/videos/id-287002/",
+          "site": "Pixabay"
+        }
+      ],
+      "ok": true
+    },
+    {
+      "code": "R3",
+      "type": "reel",
+      "slot": "21:50",
+      "title": "Built to Survive: The Ostrich's Giant Eye",
+      "caption": "Do ostriches bury their heads in the sand? No. They are usually just eating.\n\nFrom far away, a feeding ostrich can look as if its head has disappeared. In fact it is picking at plants near the ground. When it looks up, it has a big advantage: an eye about 5 cm across, the largest of any living land animal, on top of a very long neck. If it does need to leave, an ostrich can reach about 70 km/h.\n\nHad you heard the head-in-the-sand story before?\n\n#Ostrich #AfricanWildlife #BirdFacts #BuiltToSurvive",
+      "first_comment": "Ostriches live in Kruger National Park, where the open plains are the best place to look. Affiliate link: safari.com/kruger-national-park?a=GM26",
+      "file": "R3.mp4",
+      "credits": [
+        {
+          "id": "x80296",
+          "by": "mda621326",
+          "url": "https://pixabay.com/videos/id-80296/",
+          "site": "Pixabay"
+        },
+        {
+          "id": "x307786",
+          "by": "makabera",
+          "url": "https://pixabay.com/videos/id-307786/",
+          "site": "Pixabay"
+        }
+      ],
+      "ok": true
+    }
+  ]
+}

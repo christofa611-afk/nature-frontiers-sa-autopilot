@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-31",
+  "posts": [
+    {
+      "code": "R1",
+      "type": "reel",
+      "slot": "02:30",
+      "title": "Built to Survive: The Pup That Swims on Day One",
+      "beats": [
+        {
+          "query": "harbor seal",
+          "pixabay_id": 205259,
+          "start": 0,
+          "move": "in",
+          "text": "Born ready",
+          "say": "This pup's kind can swim almost from birth."
+        },
+        {
+          "query": "harbor seal",
+          "pixabay_id": 205259,
+          "start": 2,
+          "move": "left",
+          "text": "A harbour seal",
+          "say": "It is a young harbour seal, resting on the sand."
+        },
+        {
+          "query": "harbor seal",
+          "pixabay_id": 289882,
+          "start": 0,
+          "move": "out",
+          "text": "Low tide, high tide",
+          "say": "Many are born on shores that the tide will cover."
+        },
+        {
+          "query": "harbor seal",
+          "pixabay_id": 289882,
+          "start": 3,
+          "move": "in",
+          "text": "Hours, not weeks",
+          "say": "So a pup can swim within hours.",
+          "card": {
+            "big": "Within hours",
+            "small": "harbour seal pups can swim soon after birth"
+          }
+        },
+        {
+          "query": "harbor seal",
+          "pixabay_id": 289882,
+          "start": 6,
+          "move": "right",
+          "text": "Resting matters",
+          "say": "Back on land, they rest and save energy."
+        },
+        {
+          "query": "harbor seal",
+          "pixabay_id": 205259,
+          "start": 1,
+          "move": "in",
+          "text": "Leave it be",
+          "say": "So if you find one, keep your distance.",
+          "loop": true
+        }
+      ],
+      "caption": "How soon can a seal pup swim? A harbour seal pup can do it within hours of being born.\n\nMany harbour seals are born on beaches, sandbanks and rocks that go under water at high tide, so there is no time for slow lessons. Pups shed their fluffy first coat before birth and are ready for the sea. They still need rest, and a pup alone on a beach has often not been abandoned. Its mother may be feeding nearby. If you see one, stay well back, keep dogs away and call a local wildlife rescue if you are worried.\n\nHave you ever met a seal on a beach?\n\n#HarbourSeal #SealPup #OceanLife #BuiltToSurvive",
+      "first_comment": "More animal babies and their survival skills are in these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+    },
+    {
+      "code": "I1",
+      "type": "image",
+      "slot": "07:20",
+      "title": "Cheetahs cannot roar",
+      "query": "cheetah",
+      "pixabay_id": 10327172,
+      "overlay": "The fastest cat on land cannot roar at all",
+      "subtext": "It purrs, and it chirps like a bird",
+      "caption": "Can a cheetah roar? No. The fastest land animal purrs instead, and it can chirp like a bird.\n\nLions, tigers, leopards and jaguars can roar because of the way their voice box is built. A cheetah's voice box is different. It can purr while breathing in and breathing out, much like a house cat, but it cannot make a true roar.\n\nWhen a mother wants to find her cubs, or when friends are separated, cheetahs use a short, high chirp that many people mistake for a bird call. It can carry a long way over open ground.\n\nThat quiet life suits them. Cheetahs are light and built for speed, and they often give up a meal rather than fight a lion or a hyena. Being loud would not help.\n\nIf you heard a chirp in the grass, would you guess cheetah?\n\n#Cheetah #BigCats #AnimalFacts #AfricanWildlife",
+      "first_comment": "Cheetahs hunt by day on the open plains of the Serengeti. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+    },
+    {
+      "code": "R2",
+      "type": "reel",
+      "slot": "12:10",
+      "title": "Built to Survive: Why Zebras and Impala Share a Table",
+      "beats": [
+        {
+          "query": "zebra impala",
+          "pixabay_id": 249461,
+          "start": 3,
+          "move": "in",
+          "text": "Two menus",
+          "say": "Same field. Two very different menus."
+        },
+        {
+          "query": "zebra impala",
+          "pixabay_id": 249461,
+          "start": 0,
+          "move": "left",
+          "text": "Zebras eat rough grass",
+          "say": "Zebras can live on tall, tough grass."
+        },
+        {
+          "query": "zebra impala",
+          "pixabay_id": 249461,
+          "start": 4,
+          "move": "out",
+          "text": "Impala choose",
+          "say": "Impala are pickier. They look for softer green bits.",
+          "card": {
+            "big": "Two menus",
+            "small": "sharing means less competition"
+          }
+        },
+        {
+          "query": "zebra impala",
+          "pixabay_id": 249461,
+          "start": 1,
+          "move": "right",
+          "text": "More lookouts",
+          "say": "And together, there are more eyes watching for lions."
+        },
+        {
+          "query": "zebra impala",
+          "pixabay_id": 249461,
+          "start": 3,
+          "move": "in",
+          "text": "Good neighbours",
+          "say": "Different food, shared safety. Good neighbours.",
+          "loop": true
+        }
+      ],
+      "caption": "Why do zebras and impala graze together? They share the lookout, but not always the same food.\n\nA zebra's gut can handle large amounts of tall, tough grass. An impala is smaller and pickier: it chooses softer green grass and also browses leaves. That leaves less to argue about. Feeding near each other also means more eyes and ears, so when one animal notices a predator, the others can react to its alarm.\n\nWhich two animals would you like to see side by side?\n\n#Zebra #Impala #AfricanWildlife #BuiltToSurvive",
+      "first_comment": "Impala are the antelope you will meet most often in the Sabi Sands, and zebras are often close by. Affiliate link: safari.com/sabi-sand?a=GM26"
+    },
+    {
+      "code": "I2",
+      "type": "image",
+      "slot": "17:00",
+      "title": "Lace monitor",
+      "query": "monitor lizard",
+      "pixabay_id": 10350485,
+      "overlay": "This lizard smells the world with its tongue",
+      "subtext": "A lace monitor, one of Australia's biggest lizards",
+      "caption": "How does a monitor lizard find its food? It tastes the air.\n\nThis is a lace monitor, one of Australia's largest lizards. It can grow to around two metres, and much of that is tail. Like a snake, it has a long forked tongue. Each flick picks up tiny scent particles and carries them to a special organ in the roof of the mouth. Because the tongue has two tips, the lizard can work out which side a smell is stronger on, and turn that way.\n\nThose curved claws are not only for show. Lace monitors are excellent climbers and spend much of their time in trees, where they look for eggs, insects and small animals. On the ground they can walk several kilometres in a day.\n\nA nose on the end of a tongue may sound odd, but it has worked for a very long time.\n\nWould you stop to watch one, or walk the other way?\n\n#MonitorLizard #AustralianWildlife #Reptiles #BuiltToSurvive",
+      "first_comment": "South Africa has giant lizards of its own: both the Nile monitor and the rock monitor live in Kruger National Park. Affiliate link: safari.com/kruger-national-park?a=GM26"
+    },
+    {
+      "code": "R3",
+      "type": "reel",
+      "slot": "21:50",
+      "title": "Built to Survive: The Elephant's Snorkel",
+      "beats": [
+        {
+          "query": "elephant river",
+          "pixabay_id": 81786,
+          "start": 3,
+          "move": "in",
+          "text": "Trunk first",
+          "say": "An elephant always brings its own snorkel."
+        },
+        {
+          "query": "elephant river",
+          "pixabay_id": 81786,
+          "start": 0,
+          "move": "left",
+          "text": "Deep water",
+          "say": "In deep water, the body sinks low."
+        },
+        {
+          "query": "elephant river",
+          "pixabay_id": 81786,
+          "start": 4,
+          "move": "out",
+          "text": "Air from above",
+          "say": "It can lift its trunk and breathe above the surface.",
+          "card": {
+            "big": "Snorkel",
+            "small": "a raised trunk reaches the air"
+          }
+        },
+        {
+          "query": "elephant river",
+          "pixabay_id": 81786,
+          "start": 2,
+          "move": "right",
+          "text": "Strong swimmers",
+          "say": "Elephants are strong swimmers, even at this size."
+        },
+        {
+          "query": "elephant river",
+          "pixabay_id": 81786,
+          "start": 3,
+          "move": "in",
+          "text": "Time together",
+          "say": "And a river is a good place to be together.",
+          "loop": true
+        }
+      ],
+      "caption": "Can elephants swim? Yes, and they bring their own snorkel.\n\nAn elephant can swim with almost its whole body under water, holding its trunk up to breathe. Its size helps too: that big body floats better than you might expect. Elephants visit rivers to drink, cool down and look after their skin, and herds often spend time close together in the water.\n\nAs the year ends, who do you most like to spend quiet time with?\n\n#Elephant #AfricanWildlife #AnimalFacts #BuiltToSurvive",
+      "first_comment": "Elephants often come down to the Sand River, right beside Singita Boulders. Affiliate link: safari.com/singita-boulders?a=GM26"
+    }
+  ]
+}
