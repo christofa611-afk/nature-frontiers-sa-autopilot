@@ -1,0 +1,981 @@
+{
+ "date": "2099-11-01",
+ "posts": [
+  {
+   "code": "V1",
+   "type": "reel",
+   "slot": "12:10",
+   "title": "TEST clip preview 1",
+   "beats": [
+    {
+     "query": "cheetah savanna",
+     "must": [
+      "cheetah"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "cheetah 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "cheetah savanna",
+     "must": [
+      "cheetah"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "cheetah 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "cheetah savanna",
+     "must": [
+      "cheetah"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "cheetah 3",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "leopard wild africa",
+     "must": [
+      "leopard"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "leopard 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "leopard wild africa",
+     "must": [
+      "leopard"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "leopard 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "leopard wild africa",
+     "must": [
+      "leopard"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "leopard 3",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "nile crocodile",
+     "must": [
+      "crocodile"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "crocodile 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "nile crocodile",
+     "must": [
+      "crocodile"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "crocodile 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "nile crocodile",
+     "must": [
+      "crocodile"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "crocodile 3",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "cape buffalo",
+     "must": [
+      "buffalo"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "buffalo 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "cape buffalo",
+     "must": [
+      "buffalo"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "buffalo 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "cape buffalo",
+     "must": [
+      "buffalo"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "buffalo 3",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "spotted hyena",
+     "must": [
+      "hyena"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "hyena 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "spotted hyena",
+     "must": [
+      "hyena"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "hyena 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "spotted hyena",
+     "must": [
+      "hyena"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "hyena 3",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "african wild dog",
+     "must": [
+      "wild dog"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "wild dog 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "african wild dog",
+     "must": [
+      "wild dog"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "wild dog 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "african wild dog",
+     "must": [
+      "wild dog"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "wild dog 3",
+     "say": "One quick test line to check this wild clip."
+    }
+   ],
+   "caption": "TEST",
+   "first_comment": "TEST"
+  },
+  {
+   "code": "V2",
+   "type": "reel",
+   "slot": "12:10",
+   "title": "TEST clip preview 2",
+   "beats": [
+    {
+     "query": "warthog",
+     "must": [
+      "warthog"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "warthog 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "warthog",
+     "must": [
+      "warthog"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "warthog 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "warthog",
+     "must": [
+      "warthog"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "warthog 3",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "rhinoceros africa",
+     "must": [
+      "rhinoceros"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "rhinoceros 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "rhinoceros africa",
+     "must": [
+      "rhinoceros"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "rhinoceros 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "rhinoceros africa",
+     "must": [
+      "rhinoceros"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "rhinoceros 3",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "baboon wild",
+     "must": [
+      "baboon"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "baboon 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "baboon wild",
+     "must": [
+      "baboon"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "baboon 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "baboon wild",
+     "must": [
+      "baboon"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "baboon 3",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "vulture",
+     "must": [
+      "vulture"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "vulture 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "vulture",
+     "must": [
+      "vulture"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "vulture 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "vulture",
+     "must": [
+      "vulture"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "vulture 3",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "wildebeest migration",
+     "must": [
+      "wildebeest"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "wildebeest 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "wildebeest migration",
+     "must": [
+      "wildebeest"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "wildebeest 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "wildebeest migration",
+     "must": [
+      "wildebeest"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "wildebeest 3",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "ostrich wild",
+     "must": [
+      "ostrich"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "ostrich 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "ostrich wild",
+     "must": [
+      "ostrich"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "ostrich 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "ostrich wild",
+     "must": [
+      "ostrich"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "ostrich 3",
+     "say": "One quick test line to check this wild clip."
+    }
+   ],
+   "caption": "TEST",
+   "first_comment": "TEST"
+  },
+  {
+   "code": "V3",
+   "type": "reel",
+   "slot": "12:10",
+   "title": "TEST clip preview 3",
+   "beats": [
+    {
+     "query": "wolf wild snow",
+     "must": [
+      "wolf"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "wolf 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "wolf wild snow",
+     "must": [
+      "wolf"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "wolf 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "wolf wild snow",
+     "must": [
+      "wolf"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "wolf 3",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "grizzly bear river",
+     "must": [
+      "bear"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "bear 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "grizzly bear river",
+     "must": [
+      "bear"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "bear 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "grizzly bear river",
+     "must": [
+      "bear"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "bear 3",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "polar bear ice",
+     "must": [
+      "polar bear"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "polar bear 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "polar bear ice",
+     "must": [
+      "polar bear"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "polar bear 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "polar bear ice",
+     "must": [
+      "polar bear"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "polar bear 3",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "moose",
+     "must": [
+      "moose"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "moose 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "moose",
+     "must": [
+      "moose"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "moose 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "moose",
+     "must": [
+      "moose"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "moose 3",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "bald eagle",
+     "must": [
+      "eagle"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "eagle 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "bald eagle",
+     "must": [
+      "eagle"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "eagle 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "bald eagle",
+     "must": [
+      "eagle"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "eagle 3",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "sea otter",
+     "must": [
+      "otter"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "otter 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "sea otter",
+     "must": [
+      "otter"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "otter 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "sea otter",
+     "must": [
+      "otter"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "otter 3",
+     "say": "One quick test line to check this wild clip."
+    }
+   ],
+   "caption": "TEST",
+   "first_comment": "TEST"
+  },
+  {
+   "code": "V4",
+   "type": "reel",
+   "slot": "12:10",
+   "title": "TEST clip preview 4",
+   "beats": [
+    {
+     "query": "elephant seal",
+     "must": [
+      "seal"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "seal 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "elephant seal",
+     "must": [
+      "seal"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "seal 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "elephant seal",
+     "must": [
+      "seal"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "seal 3",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "rattlesnake",
+     "must": [
+      "snake"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "snake 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "rattlesnake",
+     "must": [
+      "snake"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "snake 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "rattlesnake",
+     "must": [
+      "snake"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "snake 3",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "octopus reef",
+     "must": [
+      "octopus"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "octopus 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "octopus reef",
+     "must": [
+      "octopus"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "octopus 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "octopus reef",
+     "must": [
+      "octopus"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "octopus 3",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "crab fighting",
+     "must": [
+      "crab"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "crab 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "crab fighting",
+     "must": [
+      "crab"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "crab 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "crab fighting",
+     "must": [
+      "crab"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "crab 3",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "puffin",
+     "must": [
+      "puffin"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "puffin 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "puffin",
+     "must": [
+      "puffin"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "puffin 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "puffin",
+     "must": [
+      "puffin"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "puffin 3",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "wild boar forest",
+     "must": [
+      "wild boar"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "wild boar 1",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "wild boar forest",
+     "must": [
+      "wild boar"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "wild boar 2",
+     "say": "One quick test line to check this wild clip."
+    },
+    {
+     "query": "wild boar forest",
+     "must": [
+      "wild boar"
+     ],
+     "start": 1,
+     "move": "none",
+     "text": "wild boar 3",
+     "say": "One quick test line to check this wild clip."
+    }
+   ],
+   "caption": "TEST",
+   "first_comment": "TEST"
+  },
+  {
+   "code": "P1",
+   "type": "image",
+   "layout": "versus",
+   "slot": "07:20",
+   "title": "TEST photo preview",
+   "overlay": "TEST",
+   "left": {
+    "label": "leopard tree",
+    "query": "leopard tree"
+   },
+   "right": {
+    "label": "nile crocodile mou",
+    "query": "nile crocodile mouth"
+   },
+   "caption": "TEST",
+   "first_comment": "TEST"
+  },
+  {
+   "code": "P2",
+   "type": "image",
+   "layout": "versus",
+   "slot": "07:20",
+   "title": "TEST photo preview",
+   "overlay": "TEST",
+   "left": {
+    "label": "cape buffalo",
+    "query": "cape buffalo"
+   },
+   "right": {
+    "label": "spotted hyena",
+    "query": "spotted hyena"
+   },
+   "caption": "TEST",
+   "first_comment": "TEST"
+  },
+  {
+   "code": "P3",
+   "type": "image",
+   "layout": "versus",
+   "slot": "07:20",
+   "title": "TEST photo preview",
+   "overlay": "TEST",
+   "left": {
+    "label": "african wild dog",
+    "query": "african wild dog"
+   },
+   "right": {
+    "label": "cheetah face",
+    "query": "cheetah face"
+   },
+   "caption": "TEST",
+   "first_comment": "TEST"
+  },
+  {
+   "code": "P4",
+   "type": "image",
+   "layout": "versus",
+   "slot": "07:20",
+   "title": "TEST photo preview",
+   "overlay": "TEST",
+   "left": {
+    "label": "honey badger",
+    "query": "honey badger"
+   },
+   "right": {
+    "label": "king cobra",
+    "query": "king cobra"
+   },
+   "caption": "TEST",
+   "first_comment": "TEST"
+  },
+  {
+   "code": "P5",
+   "type": "image",
+   "layout": "versus",
+   "slot": "07:20",
+   "title": "TEST photo preview",
+   "overlay": "TEST",
+   "left": {
+    "label": "banded mongoose",
+    "query": "banded mongoose"
+   },
+   "right": {
+    "label": "martial eagle",
+    "query": "martial eagle"
+   },
+   "caption": "TEST",
+   "first_comment": "TEST"
+  },
+  {
+   "code": "P6",
+   "type": "image",
+   "layout": "versus",
+   "slot": "07:20",
+   "title": "TEST photo preview",
+   "overlay": "TEST",
+   "left": {
+    "label": "black rhino",
+    "query": "black rhino"
+   },
+   "right": {
+    "label": "hippo mouth open",
+    "query": "hippo mouth open"
+   },
+   "caption": "TEST",
+   "first_comment": "TEST"
+  },
+  {
+   "code": "P7",
+   "type": "image",
+   "layout": "versus",
+   "slot": "07:20",
+   "title": "TEST photo preview",
+   "overlay": "TEST",
+   "left": {
+    "label": "porcupine africa",
+    "query": "porcupine africa"
+   },
+   "right": {
+    "label": "lioness hunting",
+    "query": "lioness hunting"
+   },
+   "caption": "TEST",
+   "first_comment": "TEST"
+  },
+  {
+   "code": "P8",
+   "type": "image",
+   "layout": "versus",
+   "slot": "07:20",
+   "title": "TEST photo preview",
+   "overlay": "TEST",
+   "left": {
+    "label": "secretary bird",
+    "query": "secretary bird"
+   },
+   "right": {
+    "label": "grey wolf",
+    "query": "grey wolf"
+   },
+   "caption": "TEST",
+   "first_comment": "TEST"
+  },
+  {
+   "code": "P9",
+   "type": "image",
+   "layout": "versus",
+   "slot": "07:20",
+   "title": "TEST photo preview",
+   "overlay": "TEST",
+   "left": {
+    "label": "moose bull",
+    "query": "moose bull"
+   },
+   "right": {
+    "label": "grizzly bear",
+    "query": "grizzly bear"
+   },
+   "caption": "TEST",
+   "first_comment": "TEST"
+  },
+  {
+   "code": "P10",
+   "type": "image",
+   "layout": "versus",
+   "slot": "07:20",
+   "title": "TEST photo preview",
+   "overlay": "TEST",
+   "left": {
+    "label": "warthog",
+    "query": "warthog"
+   },
+   "right": {
+    "label": "baboon teeth",
+    "query": "baboon teeth"
+   },
+   "caption": "TEST",
+   "first_comment": "TEST"
+  },
+  {
+   "code": "P11",
+   "type": "image",
+   "layout": "versus",
+   "slot": "07:20",
+   "title": "TEST photo preview",
+   "overlay": "TEST",
+   "left": {
+    "label": "nile monitor lizar",
+    "query": "nile monitor lizard"
+   },
+   "right": {
+    "label": "chameleon",
+    "query": "chameleon"
+   },
+   "caption": "TEST",
+   "first_comment": "TEST"
+  },
+  {
+   "code": "P12",
+   "type": "image",
+   "layout": "versus",
+   "slot": "07:20",
+   "title": "TEST photo preview",
+   "overlay": "TEST",
+   "left": {
+    "label": "scorpion",
+    "query": "scorpion"
+   },
+   "right": {
+    "label": "pangolin",
+    "query": "pangolin"
+   },
+   "caption": "TEST",
+   "first_comment": "TEST"
+  }
+ ]
+}
