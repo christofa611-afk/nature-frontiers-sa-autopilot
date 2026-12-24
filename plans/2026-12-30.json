@@ -1,0 +1,218 @@
+{
+ "date": "2026-12-30",
+ "posts": [
+  {
+   "code": "R1",
+   "type": "reel",
+   "slot": "02:30",
+   "title": "Built to Survive: Seven Bones in a Giraffe's Neck",
+   "beats": [
+    {
+     "query": "giraffe",
+     "pixabay_id": 267188,
+     "start": 4,
+     "move": "in",
+     "text": "How many bones?",
+     "say": "How many bones hold up that neck?"
+    },
+    {
+     "query": "giraffe",
+     "pixabay_id": 180668,
+     "start": 2,
+     "move": "left",
+     "text": "Two metres long",
+     "say": "A giraffe's neck can be about two metres long."
+    },
+    {
+     "query": "giraffe",
+     "pixabay_id": 267188,
+     "start": 0,
+     "move": "out",
+     "text": "Only seven",
+     "say": "But it has only seven neck bones.",
+     "card": {
+      "big": "7 bones",
+      "small": "the same number as in your neck"
+     }
+    },
+    {
+     "query": "giraffe",
+     "pixabay_id": 180668,
+     "start": 5,
+     "move": "right",
+     "text": "Each one is huge",
+     "say": "Each one is simply huge, longer than your hand."
+    },
+    {
+     "query": "giraffe",
+     "pixabay_id": 267188,
+     "start": 6,
+     "move": "in",
+     "text": "The view from up there",
+     "say": "From up there, giraffes can spot danger far away."
+    },
+    {
+     "query": "giraffe",
+     "pixabay_id": 267188,
+     "start": 4,
+     "move": "in",
+     "text": "Same as you",
+     "say": "Seven bones. Exactly the same as you.",
+     "loop": true
+    }
+   ],
+   "caption": "How many bones are in a giraffe's neck? Seven, the same number as in yours.\n\nAlmost every mammal, from a mouse to a giraffe, has seven neck bones. A giraffe does not have extra ones. Each bone is stretched, and can be around 25 cm long. All that height helps giraffes reach leaves other animals cannot and watch for lions across open ground. It also needs a powerful heart to push blood up to the brain.\n\nWould you have guessed seven?\n\n#Giraffe #AfricanWildlife #AnimalFacts #BuiltToSurvive",
+   "first_comment": "Giraffes are often seen browsing beside the roads in Kruger National Park. Affiliate link: safari.com/kruger-national-park?a=GM26"
+  },
+  {
+   "code": "I1",
+   "type": "image",
+   "slot": "07:20",
+   "title": "Secretary bird kick",
+   "query": "secretary bird",
+   "pixabay_id": 10082480,
+   "overlay": "This bird of prey hunts on foot, and it kicks",
+   "subtext": "Meet the secretary bird",
+   "caption": "Why does the secretary bird kick snakes? Because its legs are its best weapon, and they keep its body out of reach.\n\nMost birds of prey hunt from the air. The secretary bird walks. It strides through African grassland on very long legs, often covering many kilometres in a day, and looks for insects, lizards, small mammals and sometimes snakes.\n\nWhen it finds one, it stamps. Scientists who measured a trained bird in the UK found that it could kick with a force of about five times its own body weight, and that each strike touched the target for only around 15 milliseconds. That is far quicker than the blink of an eye.\n\nLook at the face in this photo: bare orange-red skin, a hooked beak, and long lashes that help shade the eye.\n\nSecretary birds are now listed as Endangered, mostly because they are losing open grassland.\n\nHave you ever seen one walking in the wild?\n\n#SecretaryBird #BirdsOfPrey #AfricanWildlife #BuiltToSurvive",
+   "first_comment": "Secretary birds stride across the open grasslands of the Serengeti. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+  },
+  {
+   "code": "R2",
+   "type": "reel",
+   "slot": "12:10",
+   "title": "Built to Survive: The Snake That Swims",
+   "beats": [
+    {
+     "query": "snake swimming",
+     "pixabay_id": 65302,
+     "start": 0,
+     "move": "in",
+     "text": "Not a danger",
+     "say": "A snake in the pond. Should you worry?"
+    },
+    {
+     "query": "snake swimming",
+     "pixabay_id": 65302,
+     "start": 2,
+     "move": "left",
+     "text": "Check the collar",
+     "say": "Look behind the head. See that pale collar?"
+    },
+    {
+     "query": "snake swimming",
+     "pixabay_id": 65302,
+     "start": 4,
+     "move": "out",
+     "text": "A grass snake",
+     "say": "It looks like a grass snake, a harmless swimmer.",
+     "card": {
+      "big": "No venom",
+      "small": "grass snakes are harmless to people"
+     }
+    },
+    {
+     "query": "snake swimming",
+     "pixabay_id": 65302,
+     "start": 1,
+     "move": "right",
+     "text": "Head up",
+     "say": "It swims with its head up, looking for frogs."
+    },
+    {
+     "query": "snake swimming",
+     "pixabay_id": 65302,
+     "start": 3,
+     "move": "in",
+     "text": "A great actor",
+     "say": "If caught, it may roll over and play dead."
+    },
+    {
+     "query": "snake swimming",
+     "pixabay_id": 65302,
+     "start": 0,
+     "move": "in",
+     "text": "Let it swim",
+     "say": "So should you worry? No. Just let it swim.",
+     "loop": true
+    }
+   ],
+   "caption": "Is that snake in the pond dangerous? If it has a pale collar like this one, it is probably a grass snake, and it is harmless to people.\n\nGrass snakes live across much of Europe and are strong swimmers. They hunt frogs, toads and newts around ponds and slow water. They are not venomous. When a grass snake is caught it may hiss, release a horrible smell, or roll over with its mouth open and pretend to be dead. If you are ever unsure what a snake is, give it space and leave it alone.\n\nWould you have recognised the collar?\n\n#GrassSnake #Reptiles #AnimalFacts #BuiltToSurvive",
+   "first_comment": "Want more simple guides to surprising animals? They are all in these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+  },
+  {
+   "code": "I2",
+   "type": "image",
+   "slot": "17:00",
+   "title": "Black wildebeest",
+   "query": "black wildebeest",
+   "pixabay_id": 10348362,
+   "overlay": "This southern African wildebeest was nearly lost for good",
+   "subtext": "The black wildebeest came back from the brink",
+   "caption": "What is the difference between a black wildebeest and a blue wildebeest? Start with the horns.\n\nA black wildebeest's horns sweep down and forward, then curve up like hooks. A blue wildebeest's horns spread out to the sides, a little like a cow's. The black wildebeest is also smaller, with a stiff brush of hair on its face and a long pale tail that gave it the old name white-tailed gnu.\n\nIt is a true southern African animal, at home on the open grassland of South Africa. By the end of the 1800s, hunting had brought it close to extinction, and the last few herds survived mostly because some farmers chose to protect them. Today there are thousands again.\n\nThe blue wildebeest is the one in the famous Serengeti migration. The black wildebeest stays closer to home.\n\nHave you seen a black wildebeest in South Africa?\n\n#BlackWildebeest #SouthAfrica #Conservation #AfricanWildlife",
+   "first_comment": "Its bigger cousin, the blue wildebeest, is the one you are more likely to meet on a multi-day safari at Londolozi. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+  },
+  {
+   "code": "R3",
+   "type": "reel",
+   "slot": "21:50",
+   "title": "Built to Survive: The Clean-Up Crew",
+   "beats": [
+    {
+     "query": "vulture",
+     "pixabay_id": 80027,
+     "start": 0,
+     "move": "in",
+     "text": "The bald truth",
+     "say": "That bare neck has a very good reason."
+    },
+    {
+     "query": "vulture",
+     "pixabay_id": 80027,
+     "start": 3,
+     "move": "left",
+     "text": "Messy meals",
+     "say": "Vultures eat animals that are already dead."
+    },
+    {
+     "query": "vulture",
+     "pixabay_id": 80027,
+     "start": 6,
+     "move": "out",
+     "text": "Easy to clean",
+     "say": "Fewer feathers there means less mess, and helps it cool down."
+    },
+    {
+     "query": "vulture",
+     "pixabay_id": 80027,
+     "start": 2,
+     "move": "right",
+     "text": "Powerful stomach",
+     "say": "Its stomach acid destroys germs that make others sick.",
+     "card": {
+      "big": "Super acid",
+      "small": "it breaks down many dangerous germs"
+     }
+    },
+    {
+     "query": "vulture",
+     "pixabay_id": 80027,
+     "start": 5,
+     "move": "in",
+     "text": "Nature's cleaners",
+     "say": "So vultures clean the land before disease can spread."
+    },
+    {
+     "query": "vulture",
+     "pixabay_id": 80027,
+     "start": 0,
+     "move": "in",
+     "text": "Not ugly",
+     "say": "That neck is not ugly. It is a uniform.",
+     "loop": true
+    }
+   ],
+   "caption": "Why do vultures have bare necks? It helps them stay clean, and it helps them stay cool.\n\nVultures feed on animals that have already died, which is messy work. Few feathers on the head and neck means less to clean, and that bare skin also lets heat escape. Inside, very strong stomach acid breaks down many germs that would make other animals ill. By clearing carcasses quickly, vultures may help stop disease spreading. Several African species are now Critically Endangered.\n\nDo vultures deserve a better name?\n\n#Vulture #AfricanWildlife #Conservation #BuiltToSurvive",
+   "first_comment": "Vultures circling or sitting in the treetops are a common sight in the Sabi Sands, and guides often follow them. Affiliate link: safari.com/sabi-sand?a=GM26"
+  }
+ ]
+}

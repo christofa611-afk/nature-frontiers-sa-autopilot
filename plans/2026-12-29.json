@@ -1,0 +1,219 @@
+{
+ "date": "2026-12-29",
+ "posts": [
+  {
+   "code": "R1",
+   "type": "reel",
+   "slot": "02:30",
+   "title": "Built to Survive: The Sea Otter's Coat",
+   "beats": [
+    {
+     "query": "sea otter",
+     "pixabay_id": 3342,
+     "start": 0,
+     "move": "in",
+     "text": "No blubber",
+     "say": "This sea mammal has no blubber at all."
+    },
+    {
+     "query": "sea otter",
+     "pixabay_id": 3342,
+     "start": 3,
+     "move": "left",
+     "text": "Cold water",
+     "say": "Yet sea otters live in the cold North Pacific."
+    },
+    {
+     "query": "sea otter",
+     "pixabay_id": 3342,
+     "start": 6,
+     "move": "out",
+     "text": "The thickest fur",
+     "say": "Their secret is the densest fur of any animal.",
+     "card": {
+      "big": "Densest fur",
+      "small": "of any animal on Earth"
+     }
+    },
+    {
+     "query": "sea otter",
+     "pixabay_id": 3342,
+     "start": 9,
+     "move": "in",
+     "text": "Trapped air",
+     "say": "The fur traps air, so cold water stays off the skin."
+    },
+    {
+     "query": "sea otter",
+     "pixabay_id": 3342,
+     "start": 4,
+     "move": "right",
+     "text": "Always grooming",
+     "say": "That is why they groom so much. Dirty fur leaks."
+    },
+    {
+     "query": "sea otter",
+     "pixabay_id": 3342,
+     "start": 0,
+     "move": "in",
+     "text": "Fur, not fat",
+     "say": "No blubber needed. Just an extraordinary coat.",
+     "loop": true
+    }
+   ],
+   "caption": "How do sea otters stay warm without blubber? They wear the densest fur in the animal kingdom.\n\nSeals and whales rely on a thick layer of fat. Sea otters do not have one. Their fur is so dense that it traps a layer of air next to the skin and keeps cold water out. That only works while the coat is clean, so otters spend hours grooming. They also eat a huge amount, around a quarter of their body weight a day, to keep their inner heater running.\n\nWould you swap a winter jacket for this coat?\n\n#SeaOtter #OceanLife #AnimalFacts #BuiltToSurvive",
+   "first_comment": "More clever animal survival tricks, explained simply, are in these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+  },
+  {
+   "code": "I1",
+   "type": "image",
+   "layout": "versus",
+   "slot": "07:20",
+   "title": "Grizzly vs wolf pack",
+   "overlay": "Grizzly vs wolf pack: who keeps the meal?",
+   "subtext": "Size against numbers",
+   "left": {
+    "label": "Grizzly bear",
+    "query": "grizzly",
+    "pixabay_id": 7460699
+   },
+   "right": {
+    "label": "Grey wolf",
+    "query": "wolf",
+    "pixabay_id": 10522670
+   },
+   "caption": "Grizzly bear vs wolf pack: who usually keeps the meal?\n\nIn Yellowstone, grizzly bears and grey wolves often meet at the same carcass. The bear has the size: a large male can weigh several times more than a wolf. The wolves have the numbers, and they can rush in from different sides.\n\nMost of these meetings are more about pressure than contact. The wolves circle and dart in, the bear turns to face them, and each side works out whether the food is worth the risk. Researchers have found that grizzlies often take over food from wolves, and a big bear is very hard to move once it has settled on a meal. Wolves tend to do better when they are defending pups near a den.\n\nSo at the dinner table, size often wins. Around the den, teamwork has the edge.\n\nWho would you back: the bear or the pack?\n\n#GrizzlyBear #GreyWolf #WildRivals #AnimalBehaviour",
+   "first_comment": "Africa has its own version of this contest between lions and spotted hyenas, and both live in the Sabi Sands. Affiliate link: safari.com/sabi-sand?a=GM26"
+  },
+  {
+   "code": "R2",
+   "type": "reel",
+   "slot": "12:10",
+   "title": "Built to Survive: The Cat That Needs a Family",
+   "beats": [
+    {
+     "query": "lion",
+     "pixabay_id": 249464,
+     "start": 0,
+     "move": "in",
+     "text": "The odd cat out",
+     "say": "Most wild cats live alone. Lions break the rule."
+    },
+    {
+     "query": "lion",
+     "pixabay_id": 249464,
+     "start": 3,
+     "move": "left",
+     "text": "They live in prides",
+     "say": "They live in family groups called prides."
+    },
+    {
+     "query": "lion",
+     "pixabay_id": 249464,
+     "start": 5,
+     "move": "out",
+     "text": "Sisters stay",
+     "say": "Related females often stay together for life.",
+     "card": {
+      "big": "For life",
+      "small": "many lionesses never leave their pride"
+     }
+    },
+    {
+     "query": "lion",
+     "pixabay_id": 249464,
+     "start": 2,
+     "move": "right",
+     "text": "Brothers team up",
+     "say": "Young males leave, and often team up with brothers."
+    },
+    {
+     "query": "lion",
+     "pixabay_id": 249464,
+     "start": 0,
+     "move": "in",
+     "text": "Stronger together",
+     "say": "For a lion, company is not comfort. It is survival.",
+     "loop": true
+    }
+   ],
+   "caption": "Why do lions live in groups when most cats live alone? Because together they can hold on to what matters.\n\nA pride is usually built around related females who share a territory and often raise their cubs together. Young males leave as they grow up, and many team up with brothers or cousins, because a group of males has a better chance of winning and keeping a pride. Living together also helps lions defend food and cubs from rivals.\n\nWho is the lion of your family?\n\n#Lion #BigCats #AfricanWildlife #BuiltToSurvive",
+   "first_comment": "Lion prides are one of the big reasons people visit Kruger National Park. Affiliate link: safari.com/kruger-national-park?a=GM26"
+  },
+  {
+   "code": "I2",
+   "type": "image",
+   "slot": "17:00",
+   "title": "Chameleon eyes",
+   "query": "chameleon",
+   "pixabay_id": 233095,
+   "overlay": "A chameleon can look in two directions at once",
+   "subtext": "Until it spots dinner",
+   "caption": "Can a chameleon really look two ways at once? Yes, each eye can turn on its own.\n\nThis is a veiled chameleon, a species from Yemen and Saudi Arabia. Its eyes sit in cone-shaped turrets of skin, with only a small opening for the pupil. While one eye checks the branch ahead, the other can look behind, so the animal can search a wide area while its body stays almost still.\n\nWhen it finds an insect, everything changes. Both eyes swing forward and lock on to the same spot, which helps it judge the distance. Then the tongue shoots out, often further than the length of the chameleon's own body, and the sticky tip brings the meal back in a fraction of a second.\n\nColour change gets all the attention, but the eyes may be the chameleon's best tool.\n\nWhat would you look at first if your eyes could do this?\n\n#Chameleon #Reptiles #AnimalFacts #BuiltToSurvive",
+   "first_comment": "Africa has wild chameleons too: guides at Londolozi sometimes find flap-necked chameleons by torchlight after dark. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+  },
+  {
+   "code": "R3",
+   "type": "reel",
+   "slot": "21:50",
+   "title": "Wild Rivals: The Stag's Yearly Crown",
+   "beats": [
+    {
+     "query": "red deer",
+     "pixabay_id": 137897,
+     "start": 9,
+     "move": "in",
+     "text": "Gone by spring",
+     "say": "This stag will lose his crown."
+    },
+    {
+     "query": "red deer",
+     "pixabay_id": 137897,
+     "start": 3,
+     "move": "left",
+     "text": "Antlers, not horns",
+     "say": "These are antlers, not horns. They fall off every year."
+    },
+    {
+     "query": "red deer",
+     "pixabay_id": 137897,
+     "start": 14,
+     "move": "out",
+     "text": "Grown again",
+     "say": "Then he grows a whole new set in a few months.",
+     "card": {
+      "big": "Every year",
+      "small": "a stag drops and regrows his antlers"
+     }
+    },
+    {
+     "query": "red deer",
+     "pixabay_id": 137897,
+     "start": 6,
+     "move": "right",
+     "text": "For the rut",
+     "say": "He needs them in autumn, when stags compete for hinds."
+    },
+    {
+     "query": "red deer",
+     "pixabay_id": 137897,
+     "start": 16,
+     "move": "in",
+     "text": "Mostly a warning",
+     "say": "Often a roar and a good look settle it."
+    },
+    {
+     "query": "red deer",
+     "pixabay_id": 137897,
+     "start": 9,
+     "move": "in",
+     "text": "One season",
+     "say": "All that bone, for just one season.",
+     "loop": true
+    }
+   ],
+   "caption": "Why do stags lose their antlers every year? Because antlers are built for one season at a time.\n\nHorns, like those of a buffalo, stay for life. Antlers are bone, and a red deer stag sheds his in late winter or spring. New ones start growing soon after, covered in soft skin called velvet, and are ready again before the autumn rut. Rival stags roar and walk side by side to size each other up, and many contests end there without a clash.\n\nDid you know antlers and horns were different?\n\n#RedDeer #Stag #WildRivals #AnimalFacts",
+   "first_comment": "Africa's plains have a rut of their own: wildebeest bulls compete for females during the Serengeti migration. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+  }
+ ]
+}

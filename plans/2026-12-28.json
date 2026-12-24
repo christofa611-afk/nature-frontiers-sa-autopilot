@@ -1,0 +1,131 @@
+{
+ "date": "2026-12-28",
+ "posts": [
+  {
+   "code": "R2",
+   "type": "reel",
+   "slot": "12:10",
+   "title": "Built to Survive: The Kangaroo's Fifth Leg",
+   "beats": [
+    {
+     "query": "kangaroo",
+     "pixabay_id": 285702,
+     "start": 1,
+     "move": "in",
+     "text": "A fifth leg?",
+     "say": "This animal walks on five legs."
+    },
+    {
+     "query": "kangaroo",
+     "pixabay_id": 287002,
+     "start": 3,
+     "move": "left",
+     "text": "Built for hopping",
+     "say": "Big back legs make kangaroos superb at hopping."
+    },
+    {
+     "query": "kangaroo",
+     "pixabay_id": 285702,
+     "start": 10,
+     "move": "out",
+     "text": "Slow is awkward",
+     "say": "But at slow speed, hopping wastes energy."
+    },
+    {
+     "query": "kangaroo",
+     "pixabay_id": 285702,
+     "start": 20,
+     "move": "in",
+     "text": "The tail pushes",
+     "say": "So the tail presses down and pushes the body forward.",
+     "card": {
+      "big": "5th leg",
+      "small": "the tail works like an extra leg at slow speed"
+     }
+    },
+    {
+     "query": "kangaroo",
+     "pixabay_id": 287002,
+     "start": 30,
+     "move": "right",
+     "text": "Not just balance",
+     "say": "Scientists measured it. The tail works like a leg."
+    },
+    {
+     "query": "kangaroo",
+     "pixabay_id": 285702,
+     "start": 1,
+     "move": "in",
+     "text": "Look again",
+     "say": "Look at that tail again, and count the legs.",
+     "loop": true
+    }
+   ],
+   "caption": "Why do kangaroos have such big tails? At slow speed, the tail works like a fifth leg.\n\nWhen a kangaroo grazes, it does not hop. It leans on its small front legs and its tail, then swings both back legs forward together. Researchers who measured the forces found that the tail pushes the animal along, doing a job much like a leg. When the kangaroo speeds up, it switches to hopping and the tail helps with balance instead.\n\nDid you know a tail could do that?\n\n#Kangaroo #AustralianWildlife #AnimalFacts #BuiltToSurvive",
+   "first_comment": "Kangaroos are Australia's grazers. To follow Africa's own on foot and by vehicle, a multi-day tracking safari at Londolozi is a slow way to do it. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+  },
+  {
+   "code": "R3",
+   "type": "reel",
+   "slot": "21:50",
+   "title": "Built to Survive: The Ostrich's Giant Eye",
+   "beats": [
+    {
+     "query": "ostrich",
+     "pixabay_id": 80296,
+     "start": 0,
+     "move": "in",
+     "text": "Head down",
+     "say": "Is this ostrich hiding its head? No."
+    },
+    {
+     "query": "ostrich",
+     "pixabay_id": 80296,
+     "start": 3,
+     "move": "left",
+     "text": "It is eating",
+     "say": "It is feeding, picking at plants close to the ground."
+    },
+    {
+     "query": "ostrich",
+     "pixabay_id": 307786,
+     "start": 0,
+     "move": "out",
+     "text": "Built to look",
+     "say": "Then the neck goes up, and the lookout begins."
+    },
+    {
+     "query": "ostrich",
+     "pixabay_id": 307786,
+     "start": 3,
+     "move": "in",
+     "text": "Five centimetres wide",
+     "say": "Its eye is about five centimetres across.",
+     "card": {
+      "big": "5 cm",
+      "small": "the biggest eye of any land animal"
+     }
+    },
+    {
+     "query": "ostrich",
+     "pixabay_id": 307786,
+     "start": 6,
+     "move": "right",
+     "text": "Two toes, long legs",
+     "say": "If danger comes, those long legs can outrun most trouble."
+    },
+    {
+     "query": "ostrich",
+     "pixabay_id": 80296,
+     "start": 0,
+     "move": "in",
+     "text": "Not hiding",
+     "say": "So when the head goes down, it is only lunch.",
+     "loop": true
+    }
+   ],
+   "caption": "Do ostriches bury their heads in the sand? No. They are usually just eating.\n\nFrom far away, a feeding ostrich can look as if its head has disappeared. In fact it is picking at plants near the ground. When it looks up, it has a big advantage: an eye about 5 cm across, the largest of any living land animal, on top of a very long neck. If it does need to leave, an ostrich can reach about 70 km/h.\n\nHad you heard the head-in-the-sand story before?\n\n#Ostrich #AfricanWildlife #BirdFacts #BuiltToSurvive",
+   "first_comment": "Ostriches live in Kruger National Park, where the open plains are the best place to look. Affiliate link: safari.com/kruger-national-park?a=GM26"
+  }
+ ]
+}
