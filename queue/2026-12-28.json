@@ -5,64 +5,64 @@
       "code": "R2",
       "type": "reel",
       "slot": "12:10",
-      "title": "Built to Survive: The Kangaroo's Fifth Leg",
+      "title": "Built to Survive: Springs in a Kangaroo's Legs",
       "beats": [
         {
           "query": "kangaroo",
           "pixabay_id": 285702,
           "start": 1,
           "move": "in",
-          "text": "A fifth leg?",
-          "say": "This animal walks on five legs."
+          "text": "Look at that foot",
+          "say": "Look at the size of that back foot."
         },
         {
           "query": "kangaroo",
           "pixabay_id": 287002,
           "start": 3,
           "move": "left",
-          "text": "Built for hopping",
-          "say": "Big back legs make kangaroos superb at hopping."
+          "text": "Big-footed family",
+          "say": "Kangaroos are macropods. The name means big foot."
         },
         {
           "query": "kangaroo",
           "pixabay_id": 285702,
           "start": 10,
           "move": "out",
-          "text": "Slow is awkward",
-          "say": "But at slow speed, hopping wastes energy."
+          "text": "Built-in springs",
+          "say": "Behind that foot, long tendons work like springs.",
+          "card": {
+            "big": "Springs",
+            "small": "tendons store energy with every landing"
+          }
         },
         {
           "query": "kangaroo",
           "pixabay_id": 285702,
           "start": 20,
           "move": "in",
-          "text": "The tail pushes",
-          "say": "So the tail presses down and pushes the body forward.",
-          "card": {
-            "big": "5th leg",
-            "small": "the tail works like an extra leg at slow speed"
-          }
+          "text": "Stretch, then bounce",
+          "say": "They stretch on landing, then help throw the body forward."
         },
         {
           "query": "kangaroo",
           "pixabay_id": 287002,
           "start": 30,
           "move": "right",
-          "text": "Not just balance",
-          "say": "Scientists measured it. The tail works like a leg."
+          "text": "Long journeys",
+          "say": "That saves energy when food and water are far apart."
         },
         {
           "query": "kangaroo",
           "pixabay_id": 285702,
           "start": 1,
           "move": "in",
-          "text": "Look again",
-          "say": "Look at that tail again, and count the legs.",
+          "text": "One big foot",
+          "say": "It all begins with one very big foot.",
           "loop": true
         }
       ],
-      "caption": "Why do kangaroos have such big tails? At slow speed, the tail works like a fifth leg.\n\nWhen a kangaroo grazes, it does not hop. It leans on its small front legs and its tail, then swings both back legs forward together. Researchers who measured the forces found that the tail pushes the animal along, doing a job much like a leg. When the kangaroo speeds up, it switches to hopping and the tail helps with balance instead.\n\nDid you know a tail could do that?\n\n#Kangaroo #AustralianWildlife #AnimalFacts #BuiltToSurvive",
-      "first_comment": "Kangaroos are Australia's grazers. To follow Africa's own on foot and by vehicle, a multi-day tracking safari at Londolozi is a slow way to do it. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+      "caption": "How do kangaroos hop so far without wearing themselves out? They have springs in their legs.\n\nKangaroos belong to a family called macropods, which means big foot. Long, stretchy tendons run down their back legs. Each landing stretches them, and some of that energy comes back in the next jump. In tests, red kangaroos hopping on a treadmill used hardly any extra energy as they sped up. In dry country, where food and water can be far apart, that is a big help.\n\nWould you like springs in your legs?\n\n#Kangaroo #AustralianWildlife #AnimalFacts #BuiltToSurvive",
+      "first_comment": "Kangaroos are Australia's grazers. To track Africa's own wildlife with a guide over several days, a safari at Londolozi is a slow way to do it. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
     },
     {
       "code": "R3",

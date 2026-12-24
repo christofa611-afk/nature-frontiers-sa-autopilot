@@ -10,7 +10,7 @@
         {
           "query": "sea otter",
           "pixabay_id": 3342,
-          "start": 0,
+          "start": 9,
           "move": "in",
           "text": "No blubber",
           "say": "This sea mammal has no blubber at all."
@@ -18,7 +18,7 @@
         {
           "query": "sea otter",
           "pixabay_id": 3342,
-          "start": 3,
+          "start": 4,
           "move": "left",
           "text": "Cold water",
           "say": "Yet sea otters live in the cold North Pacific."
@@ -26,19 +26,19 @@
         {
           "query": "sea otter",
           "pixabay_id": 3342,
-          "start": 6,
+          "start": 9,
           "move": "out",
           "text": "The thickest fur",
           "say": "Their secret is the densest fur of any animal.",
           "card": {
-            "big": "Densest fur",
-            "small": "of any animal on Earth"
+            "big": "No.1 fur",
+            "small": "the densest of any animal on Earth"
           }
         },
         {
           "query": "sea otter",
           "pixabay_id": 3342,
-          "start": 9,
+          "start": 9.5,
           "move": "in",
           "text": "Trapped air",
           "say": "The fur traps air, so cold water stays off the skin."
@@ -54,7 +54,7 @@
         {
           "query": "sea otter",
           "pixabay_id": 3342,
-          "start": 0,
+          "start": 9,
           "move": "in",
           "text": "Fur, not fat",
           "say": "No blubber needed. Just an extraordinary coat.",
@@ -89,56 +89,64 @@
       "code": "R2",
       "type": "reel",
       "slot": "12:10",
-      "title": "Built to Survive: The Cat That Needs a Family",
+      "title": "Built to Survive: Why Wildebeest Never Stop Moving",
       "beats": [
         {
-          "query": "lion",
-          "pixabay_id": 249464,
+          "query": "wildebeest",
+          "pixabay_id": 127475,
           "start": 0,
           "move": "in",
-          "text": "The odd cat out",
-          "say": "Most wild cats live alone. Lions break the rule."
+          "text": "Always moving",
+          "say": "Why are wildebeest always on the move?"
         },
         {
-          "query": "lion",
-          "pixabay_id": 249464,
-          "start": 3,
+          "query": "wildebeest",
+          "pixabay_id": 290523,
+          "start": 0,
           "move": "left",
-          "text": "They live in prides",
-          "say": "They live in family groups called prides."
+          "text": "Following the rain",
+          "say": "They follow the rain, because rain brings fresh grass."
         },
         {
-          "query": "lion",
-          "pixabay_id": 249464,
-          "start": 5,
+          "query": "wildebeest",
+          "pixabay_id": 132828,
+          "start": 0,
           "move": "out",
-          "text": "Sisters stay",
-          "say": "Related females often stay together for life.",
+          "text": "A huge herd",
+          "say": "In the Serengeti, more than a million make the journey.",
           "card": {
-            "big": "For life",
-            "small": "many lionesses never leave their pride"
+            "big": "1 million+",
+            "small": "wildebeest in the Serengeti migration"
           }
         },
         {
-          "query": "lion",
-          "pixabay_id": 249464,
-          "start": 2,
+          "query": "wildebeest",
+          "pixabay_id": 132828,
+          "start": 3,
           "move": "right",
-          "text": "Brothers team up",
-          "say": "Young males leave, and often team up with brothers."
+          "text": "Safety in numbers",
+          "say": "In a crowd this size, each one is harder to pick out."
         },
         {
-          "query": "lion",
-          "pixabay_id": 249464,
+          "query": "wildebeest",
+          "pixabay_id": 290523,
+          "start": 4,
+          "move": "in",
+          "text": "Ready early",
+          "say": "Calves can stand within minutes, and soon keep up."
+        },
+        {
+          "query": "wildebeest",
+          "pixabay_id": 127475,
           "start": 0,
           "move": "in",
-          "text": "Stronger together",
-          "say": "For a lion, company is not comfort. It is survival.",
+          "text": "Moving is living",
+          "say": "For a wildebeest, moving is how you stay alive.",
           "loop": true
         }
       ],
-      "caption": "Why do lions live in groups when most cats live alone? Because together they can hold on to what matters.\n\nA pride is usually built around related females who share a territory and often raise their cubs together. Young males leave as they grow up, and many team up with brothers or cousins, because a group of males has a better chance of winning and keeping a pride. Living together also helps lions defend food and cubs from rivals.\n\nWho is the lion of your family?\n\n#Lion #BigCats #AfricanWildlife #BuiltToSurvive",
-      "first_comment": "Lion prides are one of the big reasons people visit Kruger National Park. Affiliate link: safari.com/kruger-national-park?a=GM26"
+      "caption": "Why do wildebeest migrate? They are following the rain, and the fresh grass that comes with it.\n\nIn the Serengeti and Maasai Mara, more than a million wildebeest travel in a rough loop each year, along with zebras and gazelles. There is no single leader and no fixed timetable: the herds move as the grass changes. Travelling in a crowd also makes it harder for a predator to pick out one animal. Calves can often stand within minutes of birth, because the herd does not wait long.\n\nWould you like to see the migration one day?\n\n#Wildebeest #GreatMigration #AfricanWildlife #BuiltToSurvive",
+      "first_comment": "At this time of year the great herds are usually gathering on the southern Serengeti plains. Affiliate link: safari.com/destinations/serengeti?a=GM26"
     },
     {
       "code": "I2",
@@ -147,8 +155,8 @@
       "title": "Chameleon eyes",
       "query": "chameleon",
       "pixabay_id": 233095,
-      "overlay": "A chameleon can look in two directions at once",
-      "subtext": "Until it spots dinner",
+      "overlay": "Each of its eyes can look its own way",
+      "subtext": "",
       "caption": "Can a chameleon really look two ways at once? Yes, each eye can turn on its own.\n\nThis is a veiled chameleon, a species from Yemen and Saudi Arabia. Its eyes sit in cone-shaped turrets of skin, with only a small opening for the pupil. While one eye checks the branch ahead, the other can look behind, so the animal can search a wide area while its body stays almost still.\n\nWhen it finds an insect, everything changes. Both eyes swing forward and lock on to the same spot, which helps it judge the distance. Then the tongue shoots out, often further than the length of the chameleon's own body, and the sticky tip brings the meal back in a fraction of a second.\n\nColour change gets all the attention, but the eyes may be the chameleon's best tool.\n\nWhat would you look at first if your eyes could do this?\n\n#Chameleon #Reptiles #AnimalFacts #BuiltToSurvive",
       "first_comment": "Africa has wild chameleons too: guides at Londolozi sometimes find flap-necked chameleons by torchlight after dark. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
     },
@@ -182,7 +190,7 @@
           "text": "Grown again",
           "say": "Then he grows a whole new set in a few months.",
           "card": {
-            "big": "Every year",
+            "big": "Yearly",
             "small": "a stag drops and regrows his antlers"
           }
         },
@@ -213,7 +221,7 @@
         }
       ],
       "caption": "Why do stags lose their antlers every year? Because antlers are built for one season at a time.\n\nHorns, like those of a buffalo, stay for life. Antlers are bone, and a red deer stag sheds his in late winter or spring. New ones start growing soon after, covered in soft skin called velvet, and are ready again before the autumn rut. Rival stags roar and walk side by side to size each other up, and many contests end there without a clash.\n\nDid you know antlers and horns were different?\n\n#RedDeer #Stag #WildRivals #AnimalFacts",
-      "first_comment": "Africa's plains have a rut of their own: wildebeest bulls compete for females during the Serengeti migration. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+      "first_comment": "Africa's impala have a noisy rut of their own, around May, and Kruger National Park is full of them. Affiliate link: safari.com/kruger-national-park?a=GM26"
     }
   ]
 }
