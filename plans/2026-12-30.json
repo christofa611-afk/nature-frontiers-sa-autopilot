@@ -80,34 +80,34 @@
    "code": "R2",
    "type": "reel",
    "slot": "12:10",
-   "title": "Built to Survive: The Snake That Swims",
+   "title": "Built to Survive: Never Judge a Snake by Its Collar",
    "beats": [
     {
      "query": "snake swimming",
      "pixabay_id": 65302,
      "start": 0,
      "move": "in",
-     "text": "Not a danger",
-     "say": "A snake in the pond. Should you worry?"
+     "text": "Europe's grass snake",
+     "say": "This pale collar belongs to Europe's grass snake."
     },
     {
      "query": "snake swimming",
      "pixabay_id": 65302,
      "start": 2,
      "move": "left",
-     "text": "Check the collar",
-     "say": "Look behind the head. See that pale collar?"
+     "text": "A strong swimmer",
+     "say": "It is a strong swimmer, at home in ponds."
     },
     {
      "query": "snake swimming",
      "pixabay_id": 65302,
      "start": 4,
      "move": "out",
-     "text": "A grass snake",
-     "say": "It looks like a grass snake, a harmless swimmer.",
+     "text": "A great actor",
+     "say": "If caught, it may roll over and play dead.",
      "card": {
-      "big": "No venom",
-      "small": "grass snakes are harmless to people"
+      "big": "Plays dead",
+      "small": "a grass snake's best trick"
      }
     },
     {
@@ -123,20 +123,20 @@
      "pixabay_id": 65302,
      "start": 3,
      "move": "in",
-     "text": "A great actor",
-     "say": "If caught, it may roll over and play dead."
+     "text": "Not in Africa",
+     "say": "In South Africa, the rinkhals can have pale neck bands. It is dangerous."
     },
     {
      "query": "snake swimming",
      "pixabay_id": 65302,
      "start": 0,
      "move": "in",
-     "text": "Let it swim",
-     "say": "So should you worry? No. Just let it swim.",
+     "text": "Keep your distance",
+     "say": "So never judge a snake by its collar.",
      "loop": true
     }
    ],
-   "caption": "Is that snake in the pond dangerous? If it has a pale collar like this one, it is probably a grass snake, and it is harmless to people.\n\nGrass snakes live across much of Europe and are strong swimmers. They hunt frogs, toads and newts around ponds and slow water. They are not venomous. When a grass snake is caught it may hiss, release a horrible smell, or roll over with its mouth open and pretend to be dead. If you are ever unsure what a snake is, give it space and leave it alone.\n\nWould you have recognised the collar?\n\n#GrassSnake #Reptiles #AnimalFacts #BuiltToSurvive",
+   "caption": "Can you tell if a snake is safe by its collar? No, and this is why.\n\nThis pale-collared swimmer looks like a grass snake, a non-venomous snake found across much of Europe. It hunts frogs, toads and newts around ponds, and if it is caught it may roll over with its mouth open and pretend to be dead.\n\nBut a pale collar is not a safety sign. In South Africa, the rinkhals, a dangerous spitting snake, can have pale bands on its neck too. Wherever you live, give any snake space, never try to pick it up, and call a trained snake catcher if one is in your home.\n\nDid you know about the rinkhals?\n\n#GrassSnake #Rinkhals #SnakeSafety #BuiltToSurvive",
    "first_comment": "Want more simple guides to surprising animals? They are all in these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
   },
   {
