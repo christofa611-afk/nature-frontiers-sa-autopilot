@@ -1,0 +1,280 @@
+{
+ "date": "2027-01-03",
+ "posts": [
+  {
+   "code": "R1",
+   "type": "reel",
+   "slot": "02:30",
+   "title": "Wild Faces: Why This Monkey's Face Is Red",
+   "beats": [
+    {
+     "query": "japanese macaque",
+     "pixabay_id": 167329,
+     "start": 1,
+     "move": "in",
+     "text": "Not a sunburn",
+     "say": "This monkey is not sunburnt."
+    },
+    {
+     "query": "japanese macaque",
+     "pixabay_id": 167329,
+     "start": 2,
+     "move": "left",
+     "text": "Island monkeys",
+     "say": "It lives on Yakushima, a wet and wild island in Japan."
+    },
+    {
+     "query": "japanese macaque",
+     "pixabay_id": 167329,
+     "start": 3,
+     "move": "out",
+     "text": "Thin skin",
+     "say": "The skin on its face is thin, with blood just underneath.",
+     "card": {
+      "big": "Thin skin",
+      "small": "lets the red colour show"
+     }
+    },
+    {
+     "query": "japanese macaque",
+     "pixabay_id": 167329,
+     "start": 4,
+     "move": "right",
+     "text": "Redder in season",
+     "say": "In the breeding season, the red gets even stronger."
+    },
+    {
+     "query": "japanese macaque",
+     "pixabay_id": 167329,
+     "start": 1,
+     "move": "in",
+     "text": "A face that talks",
+     "say": "So that red face is not a burn. It is a message.",
+     "loop": true
+    }
+   ],
+   "caption": "Why do Japanese macaques have red faces? The colour is a message, not a sunburn.\n\nThe skin on a macaque's face has no fur and is very thin, so the blood underneath shows through. In the autumn and winter breeding season, hormones make the red much stronger, and other monkeys notice. This one was filmed on Yakushima, a rainy island in southern Japan where macaques are also famous for spending time with wild deer, sometimes grooming them.\n\nWhat would you say this face is telling us?\n\n#JapaneseMacaque #Yakushima #MonkeyFacts #WildFaces",
+   "first_comment": "Enjoy learning how animals talk without words? These quick visual guides explain more. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+  },
+  {
+   "code": "R2",
+   "type": "reel",
+   "slot": "07:20",
+   "title": "Built to Survive: The Squirrel That Plants Trees",
+   "beats": [
+    {
+     "query": "red squirrel",
+     "pixabay_id": 3904,
+     "start": 1,
+     "move": "in",
+     "text": "A tiny gardener",
+     "say": "This squirrel may be planting a forest."
+    },
+    {
+     "query": "red squirrel",
+     "pixabay_id": 3904,
+     "start": 2,
+     "move": "left",
+     "text": "One to eat",
+     "say": "It eats some food now, and hides some for winter."
+    },
+    {
+     "query": "red squirrel",
+     "pixabay_id": 3904,
+     "start": 3,
+     "move": "out",
+     "text": "Many small hiding places",
+     "say": "It buries nuts and seeds in many different spots.",
+     "card": {
+      "big": "Hidden",
+      "small": "food stored for the cold months"
+     }
+    },
+    {
+     "query": "red squirrel",
+     "pixabay_id": 3904,
+     "start": 4,
+     "move": "right",
+     "text": "Lost and found",
+     "say": "It finds many by smell and memory. But not all."
+    },
+    {
+     "query": "red squirrel",
+     "pixabay_id": 3904,
+     "start": 1,
+     "move": "in",
+     "text": "The ones it forgets",
+     "say": "And the ones left behind can grow into trees.",
+     "loop": true
+    }
+   ],
+   "caption": "Can a squirrel plant a tree? Yes, by forgetting its lunch.\n\nRed squirrels do not sleep through the whole winter, so they need food when the trees are bare. In autumn they hide nuts, seeds and cones, and even dry mushrooms on branches. They find many of them again with a good nose and a good memory. Some are never collected, and a few of those buried seeds can sprout. This one is enjoying a meal at a garden feeder.\n\nWhat do you always forget where you put?\n\n#RedSquirrel #ForestLife #AnimalFacts #BuiltToSurvive",
+   "first_comment": "Tree squirrels chatter and scold from the branches in Kruger National Park too, often warning about a snake or a cat. Affiliate link: safari.com/kruger-national-park?a=GM26"
+  },
+  {
+   "code": "R3",
+   "type": "reel",
+   "slot": "12:10",
+   "title": "Tiny Hunter: Hanging by a Thread",
+   "beats": [
+    {
+     "query": "spider web",
+     "pixabay_id": 19666,
+     "start": 1,
+     "move": "in",
+     "text": "One thin thread",
+     "say": "Everything this spider owns hangs by a thread."
+    },
+    {
+     "query": "spider web",
+     "pixabay_id": 19666,
+     "start": 2,
+     "move": "left",
+     "text": "Stronger than it looks",
+     "say": "But for its weight, spider silk can be stronger than steel."
+    },
+    {
+     "query": "spider web",
+     "pixabay_id": 19666,
+     "start": 3,
+     "move": "out",
+     "text": "Made to order",
+     "say": "A spider can make different silk for different jobs.",
+     "card": {
+      "big": "Many silks",
+      "small": "one to hang from, one to trap prey"
+     }
+    },
+    {
+     "query": "spider web",
+     "pixabay_id": 19666,
+     "start": 4,
+     "move": "right",
+     "text": "Feeling the web",
+     "say": "It feels tiny shakes in the web through its legs."
+    },
+    {
+     "query": "spider web",
+     "pixabay_id": 19666,
+     "start": 1,
+     "move": "in",
+     "text": "Waiting",
+     "say": "So it hangs very still, and waits for a message.",
+     "loop": true
+    }
+   ],
+   "caption": "How strong is spider silk? Weight for weight, the best of it can be stronger than steel.\n\nA web-building spider makes several kinds of silk. One is strong and is used for the frame and the safety line. Another is stretchy or sticky and is used to catch insects. Many web spiders do not see well, so the web itself becomes a sense: the spider feels small shakes through its legs and can tell when something has landed.\n\nAre you a spider fan, or do you prefer to admire them from far away?\n\n#Spider #SpiderWeb #TinyHunters #NatureScience",
+   "first_comment": "In summer, big golden orb webs hang between the trees in the Sabi Sands. Affiliate link: safari.com/sabi-sand?a=GM26"
+  },
+  {
+   "code": "R4",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "Built to Survive: The Frog That Drinks Through Its Skin",
+   "beats": [
+    {
+     "query": "tree frog",
+     "pixabay_id": 113403,
+     "start": 1,
+     "move": "in",
+     "text": "It never takes a sip",
+     "say": "This frog never takes a sip of water."
+    },
+    {
+     "query": "tree frog",
+     "pixabay_id": 113403,
+     "start": 2,
+     "move": "left",
+     "text": "Skin, not mouth",
+     "say": "It takes in water through its skin."
+    },
+    {
+     "query": "tree frog",
+     "pixabay_id": 113403,
+     "start": 3,
+     "move": "out",
+     "text": "Sticky toes",
+     "say": "And those round toe pads let it hold on to smooth stems.",
+     "card": {
+      "big": "Toe pads",
+      "small": "grip like tiny soft cushions"
+     }
+    },
+    {
+     "query": "tree frog",
+     "pixabay_id": 113403,
+     "start": 4,
+     "move": "right",
+     "text": "A risky skin",
+     "say": "But thin skin also lets in dirt and poison."
+    },
+    {
+     "query": "tree frog",
+     "pixabay_id": 113403,
+     "start": 1,
+     "move": "in",
+     "text": "Clean water matters",
+     "say": "So when frogs call at night, it is often a good sign.",
+     "loop": true
+    }
+   ],
+   "caption": "How do frogs drink? Not with their mouths. They take in water through their skin.\n\nMost frogs have a patch of thin skin on the belly and thighs that soaks up water when they sit somewhere damp. A tree frog also has round, soft toe pads that grip smooth leaves and stems. That thin skin has a cost: pollution passes through it easily, so frogs are often among the first animals to suffer when water is dirty.\n\nCan you hear frogs at night where you live?\n\n#TreeFrog #FrogFacts #Amphibians #BuiltToSurvive",
+   "first_comment": "After summer rain, frogs call along the Sand River, right by Singita Boulders. Affiliate link: safari.com/singita-boulders?a=GM26"
+  },
+  {
+   "code": "R5",
+   "type": "reel",
+   "slot": "21:50",
+   "title": "Tiny Worker: A Bee's Whole Life in One Spoon",
+   "beats": [
+    {
+     "query": "honeybee",
+     "pixabay_id": 178826,
+     "start": 1,
+     "move": "in",
+     "text": "A life in a spoon",
+     "say": "How much honey does one bee make?"
+    },
+    {
+     "query": "honeybee",
+     "pixabay_id": 178826,
+     "start": 2,
+     "move": "left",
+     "text": "Flower after flower",
+     "say": "She visits flower after flower, day after day."
+    },
+    {
+     "query": "honeybee",
+     "pixabay_id": 178826,
+     "start": 3,
+     "move": "out",
+     "text": "A tiny amount",
+     "say": "In her whole life, about a twelfth of a teaspoon.",
+     "card": {
+      "big": "1/12 tsp",
+      "small": "of honey in one worker bee's life"
+     }
+    },
+    {
+     "query": "honeybee",
+     "pixabay_id": 178826,
+     "start": 4,
+     "move": "right",
+     "text": "Something bigger",
+     "say": "But she also carries pollen from bloom to bloom."
+    },
+    {
+     "query": "honeybee",
+     "pixabay_id": 178826,
+     "start": 1,
+     "move": "in",
+     "text": "Say thank you",
+     "say": "So the next spoon of honey took many whole lives.",
+     "loop": true
+    }
+   ],
+   "caption": "How much honey does one bee make in its life? Only about one twelfth of a teaspoon.\n\nA worker honeybee in summer lives for around six weeks and spends only the last part of that time collecting nectar. It takes a huge team to fill a jar. While she feeds, pollen sticks to her hairy body and is carried to the next flower, which helps many plants, including food crops, make seeds and fruit. That work may be worth far more than the honey.\n\nWhat is flowering near you right now?\n\n#Honeybee #Pollinators #TinyWorkers #NatureScience",
+   "first_comment": "In Africa, a bird called the honeyguide can lead people to wild bees, and it lives around Londolozi. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+  }
+ ]
+}

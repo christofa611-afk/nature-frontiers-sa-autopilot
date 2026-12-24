@@ -1,0 +1,312 @@
+{
+ "date": "2027-01-02",
+ "posts": [
+  {
+   "code": "R1",
+   "type": "reel",
+   "slot": "02:30",
+   "title": "Built to Survive: The Penguin That Fooled Explorers",
+   "beats": [
+    {
+     "query": "king penguin chick",
+     "pixabay_id": 115177,
+     "start": 1,
+     "move": "in",
+     "text": "Same animal?",
+     "say": "This brown bird fooled early explorers."
+    },
+    {
+     "query": "king penguin chick",
+     "pixabay_id": 115176,
+     "start": 1,
+     "move": "left",
+     "text": "The neat ones",
+     "say": "They knew these sleek king penguins."
+    },
+    {
+     "query": "king penguin chick",
+     "pixabay_id": 115177,
+     "start": 3,
+     "move": "out",
+     "text": "The woolly ones",
+     "say": "So they thought the brown ones were another species.",
+     "card": {
+      "big": "Woolly",
+      "small": "an old nickname for these brown birds"
+     }
+    },
+    {
+     "query": "king penguin chick",
+     "pixabay_id": 115177,
+     "start": 2,
+     "move": "right",
+     "text": "Just a baby",
+     "say": "But this is a king penguin chick in its winter coat."
+    },
+    {
+     "query": "king penguin chick",
+     "pixabay_id": 115176,
+     "start": 3,
+     "move": "in",
+     "text": "A year of waiting",
+     "say": "It can take more than a year to raise just one."
+    },
+    {
+     "query": "king penguin chick",
+     "pixabay_id": 115177,
+     "start": 1,
+     "move": "in",
+     "text": "One day",
+     "say": "One day, this fluffy one will be sleek too.",
+     "loop": true
+    }
+   ],
+   "caption": "What is this brown, fluffy bird? It is a king penguin chick, and it once fooled explorers.\n\nEarly visitors to the far southern islands saw sleek black-and-white adults standing beside big brown woolly birds, and thought they were two kinds of penguin. In fact the brown ones were the chicks. That thick down keeps them warm through winter, but it is not waterproof, so they must wait on land for food until their sea feathers grow. Raising one chick takes more than a year.\n\nWould you have been fooled too?\n\n#KingPenguin #PenguinChick #AnimalFacts #BuiltToSurvive",
+   "first_comment": "More surprising baby animals are explained in these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+  },
+  {
+   "code": "R2",
+   "type": "reel",
+   "slot": "07:20",
+   "title": "Built to Survive: Why Woodpeckers Get No Headache",
+   "beats": [
+    {
+     "query": "woodpecker",
+     "pixabay_id": 391,
+     "start": 1,
+     "move": "in",
+     "text": "No headache?",
+     "say": "It hits wood with its face. All day."
+    },
+    {
+     "query": "woodpecker",
+     "pixabay_id": 391,
+     "start": 2,
+     "move": "left",
+     "text": "Fast work",
+     "say": "A woodpecker can strike many times in one second."
+    },
+    {
+     "query": "woodpecker",
+     "pixabay_id": 341429,
+     "start": 1,
+     "move": "out",
+     "text": "The old idea",
+     "say": "People thought its skull worked like a crash helmet."
+    },
+    {
+     "query": "woodpecker",
+     "pixabay_id": 391,
+     "start": 3,
+     "move": "right",
+     "text": "The real answer",
+     "say": "New research says it is stiff, like a good hammer.",
+     "card": {
+      "big": "Hammer",
+      "small": "not a crash helmet"
+     }
+    },
+    {
+     "query": "woodpecker",
+     "pixabay_id": 341429,
+     "start": 2,
+     "move": "out",
+     "text": "Small helps",
+     "say": "Its brain is so small and light that it stays safe."
+    },
+    {
+     "query": "woodpecker",
+     "pixabay_id": 391,
+     "start": 1,
+     "move": "in",
+     "text": "Built for it",
+     "say": "No headache. Just the right tool for the job.",
+     "loop": true
+    }
+   ],
+   "caption": "Why do woodpeckers not get headaches? For years the answer in many books was probably wrong.\n\nPeople believed that a woodpecker's skull soaked up the shock like a crash helmet. In 2022, scientists studied slow-motion film of several species and found the opposite: the head works as a stiff hammer. That makes sense, because a soft hammer would waste energy. The brain stays safe because it is so small and light, and each hit is well below the level that should hurt it.\n\nHave you ever heard a woodpecker at work?\n\n#Woodpecker #BirdFacts #NatureScience #BuiltToSurvive",
+   "first_comment": "Listen for tapping in the trees: several kinds of woodpecker live in Kruger National Park. Affiliate link: safari.com/kruger-national-park?a=GM26"
+  },
+  {
+   "code": "R3",
+   "type": "reel",
+   "slot": "12:10",
+   "title": "Built to Survive: The Piglets in Striped Pyjamas",
+   "beats": [
+    {
+     "query": "wild boar piglets",
+     "pixabay_id": 90661,
+     "start": 1,
+     "move": "in",
+     "text": "Striped pyjamas?",
+     "say": "Why are these piglets wearing stripes?"
+    },
+    {
+     "query": "wild boar piglets",
+     "pixabay_id": 139512,
+     "start": 1,
+     "move": "left",
+     "text": "Mum has none",
+     "say": "A grown wild boar has none at all."
+    },
+    {
+     "query": "wild boar piglets",
+     "pixabay_id": 90661,
+     "start": 2,
+     "move": "out",
+     "text": "Hard to spot",
+     "say": "On a forest floor, stripes break up the piglet's shape.",
+     "card": {
+      "big": "Hidden",
+      "small": "stripes look like light and shadow"
+     }
+    },
+    {
+     "query": "wild boar piglets",
+     "pixabay_id": 90661,
+     "start": 3,
+     "move": "right",
+     "text": "Lying still helps",
+     "say": "When they lie still together, they are hard to see."
+    },
+    {
+     "query": "wild boar piglets",
+     "pixabay_id": 139512,
+     "start": 2,
+     "move": "out",
+     "text": "Then they fade",
+     "say": "After a few months, the stripes slowly fade."
+    },
+    {
+     "query": "wild boar piglets",
+     "pixabay_id": 90661,
+     "start": 1,
+     "move": "in",
+     "text": "Only for the little ones",
+     "say": "So those pyjamas are only for the little ones.",
+     "loop": true
+    }
+   ],
+   "caption": "Why do wild boar piglets have stripes? To help them disappear.\n\nYoung wild boar are born with pale and dark stripes along their bodies. In a forest, where light and shadow fall in lines, that pattern makes a small, still piglet hard to notice. It matters most in the first months, when they cannot yet run fast or defend themselves. Then the stripes fade and a plain, bristly brown coat takes over. If you ever see piglets like these outdoors, back away calmly, because their mother is usually close.\n\nWhat would you call this striped pattern?\n\n#WildBoar #Piglets #Camouflage #BuiltToSurvive",
+   "first_comment": "Africa's best-known wild pig is the warthog, often seen in family groups around Londolozi. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+  },
+  {
+   "code": "R4",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "Built to Survive: The Heron With Its Own Powder",
+   "beats": [
+    {
+     "query": "grey heron",
+     "pixabay_id": 145931,
+     "start": 1,
+     "move": "in",
+     "text": "It is not fishing",
+     "say": "This heron is standing in the river. But not to fish."
+    },
+    {
+     "query": "grey heron",
+     "pixabay_id": 145931,
+     "start": 2,
+     "move": "left",
+     "text": "Time to clean",
+     "say": "Catching fish is messy, and slime sticks to feathers."
+    },
+    {
+     "query": "grey heron",
+     "pixabay_id": 145931,
+     "start": 3,
+     "move": "out",
+     "text": "Built-in powder",
+     "say": "So herons grow special feathers that crumble into powder.",
+     "card": {
+      "big": "Powder",
+      "small": "made by the heron's own feathers"
+     }
+    },
+    {
+     "query": "grey heron",
+     "pixabay_id": 145931,
+     "start": 4,
+     "move": "right",
+     "text": "Comb it through",
+     "say": "The powder soaks up slime. Then the heron combs it out."
+    },
+    {
+     "query": "grey heron",
+     "pixabay_id": 145931,
+     "start": 1,
+     "move": "in",
+     "text": "Ready again",
+     "say": "Clean feathers, dry bird. Now it can fish again.",
+     "loop": true
+    }
+   ],
+   "caption": "What is this heron doing? Not fishing. It is having a powder bath.\n\nEating fish leaves slime and oil on a heron's feathers. Its body has a clever answer: patches of special feathers called powder down, which keep growing and crumble into fine dust. The heron rubs the dust over dirty feathers, lets it soak up the mess and then scratches it out with a claw that has a comb-like edge. Clean feathers keep it warm and dry.\n\nDid you know some birds make their own powder?\n\n#GreyHeron #BirdFacts #RiverLife #BuiltToSurvive",
+   "first_comment": "Herons fish along the edges of the Sand River, where Singita Boulders stands. Affiliate link: safari.com/singita-boulders?a=GM26"
+  },
+  {
+   "code": "R5",
+   "type": "reel",
+   "slot": "21:50",
+   "title": "Built to Survive: The Hedgehog's 5,000 Spines",
+   "beats": [
+    {
+     "query": "hedgehog",
+     "pixabay_id": 4250,
+     "start": 1,
+     "move": "in",
+     "text": "Soft or sharp?",
+     "say": "It looks soft. It is not."
+    },
+    {
+     "query": "hedgehog",
+     "pixabay_id": 4250,
+     "start": 2,
+     "move": "left",
+     "text": "Thousands of spines",
+     "say": "A grown hedgehog carries about five thousand spines.",
+     "card": {
+      "big": "5,000",
+      "small": "spines on a grown hedgehog"
+     }
+    },
+    {
+     "query": "hedgehog",
+     "pixabay_id": 4251,
+     "start": 1,
+     "move": "out",
+     "text": "Only stiff hairs",
+     "say": "Each one is a stiff, hollow hair."
+    },
+    {
+     "query": "hedgehog",
+     "pixabay_id": 4251,
+     "start": 2,
+     "move": "right",
+     "text": "The big trick",
+     "say": "When it is scared, it pulls itself into a ball."
+    },
+    {
+     "query": "hedgehog",
+     "pixabay_id": 4250,
+     "start": 3,
+     "move": "out",
+     "text": "No way in",
+     "say": "Then there is almost no soft place left to bite."
+    },
+    {
+     "query": "hedgehog",
+     "pixabay_id": 4250,
+     "start": 1,
+     "move": "in",
+     "text": "So, soft or sharp?",
+     "say": "So look at that sweet face, but do not touch.",
+     "loop": true
+    }
+   ],
+   "caption": "How does a hedgehog protect itself? With about 5,000 stiff hairs and one very good trick.\n\nA hedgehog's spines are changed hairs, hollow and tough, and unlike a porcupine's quills they do not come out easily. When it feels in danger, a strong band of muscle pulls the skin tight like a drawstring bag, and the animal becomes a prickly ball. It is a gentle visitor to gardens, where it eats beetles, caterpillars and worms. Leave wild ones wild, and offer only shallow water in dry weather.\n\nHave you ever met a hedgehog at night?\n\n#Hedgehog #GardenWildlife #AnimalFacts #BuiltToSurvive",
+   "first_comment": "Many small animals wake up after dark, and night drives in the Sabi Sands are a way to meet some of Africa's own. Affiliate link: safari.com/sabi-sand?a=GM26"
+  }
+ ]
+}
