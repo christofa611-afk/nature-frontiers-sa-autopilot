@@ -9,7 +9,7 @@
       "beats": [
         {
           "query": "kingfisher",
-          "pixabay_id": 148306,
+          "pixabay_id": 145942,
           "start": 1,
           "move": "in",
           "text": "A bird fixed this?",
@@ -17,7 +17,7 @@
         },
         {
           "query": "kingfisher",
-          "pixabay_id": 145942,
+          "pixabay_id": 345244,
           "start": 1,
           "move": "left",
           "text": "A boom problem",
@@ -25,8 +25,8 @@
         },
         {
           "query": "kingfisher",
-          "pixabay_id": 148306,
-          "start": 4,
+          "pixabay_id": 145942,
+          "start": 3,
           "move": "out",
           "text": "Look at that beak",
           "say": "A kingfisher slips from air into water with very little splash.",
@@ -53,7 +53,7 @@
         },
         {
           "query": "kingfisher",
-          "pixabay_id": 148306,
+          "pixabay_id": 145942,
           "start": 1,
           "move": "in",
           "text": "All from a beak",
@@ -212,8 +212,8 @@
           "text": "The great survivor",
           "say": "No other wild meat-eater lives across so much land.",
           "card": {
-            "big": "No.1 range",
-            "small": "of any wild land carnivore"
+            "big": "No. 1",
+            "small": "widest range of any wild land carnivore"
           }
         },
         {
