@@ -1,0 +1,296 @@
+{
+  "date": "2027-01-01",
+  "posts": [
+    {
+      "code": "R1",
+      "type": "reel",
+      "slot": "02:30",
+      "title": "Built to Survive: The Bird That Fixed a Train",
+      "beats": [
+        {
+          "query": "kingfisher",
+          "pixabay_id": 148306,
+          "start": 1,
+          "move": "in",
+          "text": "A bird fixed this?",
+          "say": "This little bird helped fix a bullet train."
+        },
+        {
+          "query": "kingfisher",
+          "pixabay_id": 145942,
+          "start": 1,
+          "move": "left",
+          "text": "A boom problem",
+          "say": "Fast trains in Japan pushed air through tunnels with a boom."
+        },
+        {
+          "query": "kingfisher",
+          "pixabay_id": 148306,
+          "start": 4,
+          "move": "out",
+          "text": "Look at that beak",
+          "say": "A kingfisher slips from air into water with very little splash.",
+          "card": {
+            "big": "Long beak",
+            "small": "shaped to slip into water"
+          }
+        },
+        {
+          "query": "kingfisher",
+          "pixabay_id": 145942,
+          "start": 4,
+          "move": "right",
+          "text": "A birdwatching engineer",
+          "say": "A birdwatching engineer copied that long, pointed shape."
+        },
+        {
+          "query": "kingfisher",
+          "pixabay_id": 345244,
+          "start": 1,
+          "move": "out",
+          "text": "Quieter and faster",
+          "say": "The new train was quieter, faster and used less power."
+        },
+        {
+          "query": "kingfisher",
+          "pixabay_id": 148306,
+          "start": 1,
+          "move": "in",
+          "text": "All from a beak",
+          "say": "All thanks to the beak on this little bird.",
+          "loop": true
+        }
+      ],
+      "caption": "How did a kingfisher help fix a bullet train? With the shape of its beak.\n\nWhen Japan's fast trains rushed into tunnels, they pushed air ahead of them and made a loud boom at the other end. Eiji Nakatsu, an engineer who loved birdwatching, thought of the kingfisher, which dives from air into water with hardly a splash. The nose of the 500 Series train was shaped with that long beak in mind. The train became quieter and used less electricity.\n\nWhich animal would you copy an idea from?\n\n#Kingfisher #Biomimicry #BirdFacts #BuiltToSurvive",
+      "first_comment": "More clever ideas from nature, explained simply, are in these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+    },
+    {
+      "code": "R2",
+      "type": "reel",
+      "slot": "07:20",
+      "title": "Lion Mother: Is She Angry?",
+      "beats": [
+        {
+          "query": "lioness cubs",
+          "pixabay_id": 303916,
+          "start": 1,
+          "move": "in",
+          "text": "Is she angry?",
+          "say": "Teeth out, cubs close. Is this mother angry?"
+        },
+        {
+          "query": "lioness cubs",
+          "pixabay_id": 303916,
+          "start": 2,
+          "move": "left",
+          "text": "Look at the cubs",
+          "say": "Look at the cubs. They have not moved at all."
+        },
+        {
+          "query": "lioness cubs",
+          "pixabay_id": 303916,
+          "start": 1,
+          "move": "out",
+          "text": "Not always a threat",
+          "say": "Lions also open their mouths to yawn, pant and call."
+        },
+        {
+          "query": "lioness cubs",
+          "pixabay_id": 303916,
+          "start": 3,
+          "move": "right",
+          "text": "Shared mothers",
+          "say": "In a pride, mothers often help feed each other's cubs.",
+          "card": {
+            "big": "Shared",
+            "small": "lionesses often nurse each other's cubs"
+          }
+        },
+        {
+          "query": "lioness cubs",
+          "pixabay_id": 303916,
+          "start": 1,
+          "move": "in",
+          "text": "The cubs know",
+          "say": "So is she angry? The cubs do not seem to think so.",
+          "loop": true
+        }
+      ],
+      "caption": "Is this lioness angry? Look at the cubs before you decide.\n\nAn open mouth full of teeth looks like a threat, but lions also yawn, pant in the heat and call to each other. The cubs leaning against her stay relaxed the whole time. In a pride, lionesses often have cubs at around the same time, raise them together and even let each other's cubs drink. That shared care gives more cubs a chance.\n\nWhat do you think she is doing: warning, yawning or calling?\n\n#Lioness #LionCubs #AfricanWildlife #BigCats",
+      "first_comment": "Lion prides with cubs are among the sights people hope for in Kruger National Park. Affiliate link: safari.com/kruger-national-park?a=GM26"
+    },
+    {
+      "code": "R3",
+      "type": "reel",
+      "slot": "12:10",
+      "title": "Built to Survive: The Turtle With a Built-In Map",
+      "beats": [
+        {
+          "query": "sea turtle",
+          "pixabay_id": 35427,
+          "start": 1,
+          "move": "in",
+          "text": "No map, no phone",
+          "say": "No map. No phone. And she never asks directions."
+        },
+        {
+          "query": "sea turtle",
+          "pixabay_id": 244754,
+          "start": 1,
+          "move": "left",
+          "text": "A long way home",
+          "say": "Sea turtles can cross whole oceans."
+        },
+        {
+          "query": "sea turtle",
+          "pixabay_id": 35427,
+          "start": 3,
+          "move": "out",
+          "text": "A magnetic sense",
+          "say": "They can sense the Earth's magnetic field.",
+          "card": {
+            "big": "Magnetic",
+            "small": "turtles sense the Earth's field"
+          }
+        },
+        {
+          "query": "sea turtle",
+          "pixabay_id": 244754,
+          "start": 3,
+          "move": "right",
+          "text": "Back to the beach",
+          "say": "Many females return to the same stretch of coast where they hatched."
+        },
+        {
+          "query": "sea turtle",
+          "pixabay_id": 35427,
+          "start": 1,
+          "move": "in",
+          "text": "South Africa too",
+          "say": "Right now, turtles are nesting on South Africa's east coast."
+        },
+        {
+          "query": "sea turtle",
+          "pixabay_id": 35427,
+          "start": 2,
+          "move": "in",
+          "text": "The map is inside",
+          "say": "No map needed. She carries it inside.",
+          "loop": true
+        }
+      ],
+      "caption": "How do sea turtles find their way across the ocean? They carry a kind of compass inside them.\n\nLoggerhead turtles can sense the Earth's magnetic field and use it to work out where they are. Years after hatching, many females come back to nest on the same stretch of coast where their own lives began. It is happening in South Africa now: loggerhead and leatherback turtles nest on the beaches of northern KwaZulu-Natal from about October to February.\n\nThese clips were filmed elsewhere, but the journey is the same.\n\nHave you ever seen a turtle in the wild?\n\n#SeaTurtle #Loggerhead #OceanLife #BuiltToSurvive",
+      "first_comment": "Planning a South African trip around wildlife? A multi-day safari at Londolozi is a good inland match for the turtle coast. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+    },
+    {
+      "code": "R4",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "Built to Survive: The Fox That Lives Almost Everywhere",
+      "beats": [
+        {
+          "query": "red fox",
+          "pixabay_id": 273307,
+          "start": 1,
+          "move": "in",
+          "text": "Lost? Not at all",
+          "say": "A fox on the road. Is it lost?"
+        },
+        {
+          "query": "red fox",
+          "pixabay_id": 273307,
+          "start": 3,
+          "move": "left",
+          "text": "At home almost anywhere",
+          "say": "Red foxes live in forests, farms, mountains and cities."
+        },
+        {
+          "query": "red fox",
+          "pixabay_id": 273307,
+          "start": 2,
+          "move": "out",
+          "text": "The great survivor",
+          "say": "No other wild meat-eater lives across so much land.",
+          "card": {
+            "big": "No.1 range",
+            "small": "of any wild land carnivore"
+          }
+        },
+        {
+          "query": "red fox",
+          "pixabay_id": 273307,
+          "start": 5,
+          "move": "right",
+          "text": "Not fussy",
+          "say": "They eat mice, birds, insects, fruit and even scraps."
+        },
+        {
+          "query": "red fox",
+          "pixabay_id": 273307,
+          "start": 1,
+          "move": "in",
+          "text": "Always adapting",
+          "say": "So, is it lost? No. It is probably at home.",
+          "loop": true
+        }
+      ],
+      "caption": "Why do foxes live in so many places? Because they are not fussy.\n\nThe red fox has the widest natural range of any wild land carnivore, across much of Europe, Asia and North America and into North Africa. It can live in snowy forest, open farmland or the middle of a city. Its menu changes with the place and the season: mice, birds, insects, berries and leftovers. Please do not feed wild foxes, because it can teach them to approach people and cars.\n\nDo foxes or jackals ever visit your area?\n\n#RedFox #UrbanWildlife #AnimalFacts #BuiltToSurvive",
+      "first_comment": "Africa has its own small, clever foxes: bat-eared foxes hunt termites on the Serengeti plains. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+    },
+    {
+      "code": "R5",
+      "type": "reel",
+      "slot": "21:50",
+      "title": "Tiny Hunter: The Mantis That Wore 3D Glasses",
+      "beats": [
+        {
+          "query": "praying mantis",
+          "pixabay_id": 303275,
+          "start": 1,
+          "move": "in",
+          "text": "Tiny 3D glasses",
+          "say": "Scientists gave a mantis tiny 3D glasses."
+        },
+        {
+          "query": "praying mantis",
+          "pixabay_id": 91706,
+          "start": 1,
+          "move": "left",
+          "text": "Why on earth?",
+          "say": "They wanted to know how it judges distance."
+        },
+        {
+          "query": "praying mantis",
+          "pixabay_id": 303275,
+          "start": 2,
+          "move": "out",
+          "text": "It sees in 3D",
+          "say": "It worked. The mantis struck at a bug on a screen.",
+          "card": {
+            "big": "3D vision",
+            "small": "the first insect shown to have it"
+          }
+        },
+        {
+          "query": "praying mantis",
+          "pixabay_id": 91706,
+          "start": 3,
+          "move": "right",
+          "text": "Big eyes, moving head",
+          "say": "Those big eyes sit on a head that can turn."
+        },
+        {
+          "query": "praying mantis",
+          "pixabay_id": 303275,
+          "start": 1,
+          "move": "in",
+          "text": "Perfect timing",
+          "say": "So when prey is close enough, it knows. And it strikes.",
+          "loop": true
+        }
+      ],
+      "caption": "Can an insect see in 3D? A praying mantis can, and scientists proved it with tiny glasses.\n\nResearchers at Newcastle University in the UK fixed very small 3D glasses to mantises with beeswax, then showed them a film of a moving bug. When the picture looked close enough to catch, the mantises struck at the screen. The glasses were removed afterwards. It was the first clear proof of 3D vision in an insect, and it helps explain how a mantis can wait so still and then strike at just the right moment.\n\nWould you have guessed that?\n\n#PrayingMantis #InsectFacts #TinyHunters #BuiltToSurvive",
+      "first_comment": "A slow walk with a guide in the Sabi Sands is a good way to notice small hunters like mantises. Affiliate link: safari.com/sabi-sand?a=GM26"
+    }
+  ]
+}
