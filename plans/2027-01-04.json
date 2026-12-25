@@ -1,0 +1,194 @@
+{
+ "date": "2027-01-04",
+ "posts": [
+  {
+   "code": "R1",
+   "type": "reel",
+   "slot": "02:30",
+   "title": "Tiny Farmers: These Ants Are Not Collecting Lunch",
+   "beats": [
+    {
+     "query": "leafcutter ants",
+     "pixabay_id": 148178,
+     "start": 4,
+     "move": "in",
+     "text": "Not their lunch",
+     "say": "These ants are not collecting lunch."
+    },
+    {
+     "query": "leafcutter ants",
+     "pixabay_id": 148178,
+     "start": 1,
+     "move": "left",
+     "text": "Cut and carry",
+     "say": "They are leafcutter ants, carrying leaf pieces down into the nest."
+    },
+    {
+     "query": "leafcutter ants",
+     "pixabay_id": 148178,
+     "start": 19,
+     "move": "out",
+     "text": "A farm below",
+     "say": "Underground, they chew the leaves up and feed them to a fungus."
+    },
+    {
+     "query": "leafcutter ants",
+     "pixabay_id": 148178,
+     "start": 10,
+     "move": "right",
+     "text": "The real crop",
+     "say": "That fungus is the crop. The young ants eat it.",
+     "card": {
+      "big": "Fungus",
+      "small": "the food these ants grow"
+     }
+    },
+    {
+     "query": "leafcutter ants",
+     "pixabay_id": 148178,
+     "start": 13,
+     "move": "in",
+     "text": "A very old farm",
+     "say": "Their family was farming fungus long before people planted anything."
+    },
+    {
+     "query": "leafcutter ants",
+     "pixabay_id": 148178,
+     "start": 4,
+     "move": "out",
+     "text": "Farmers, not thieves",
+     "say": "So this is not lunch. It is a delivery to the farm.",
+     "loop": true
+    }
+   ],
+   "caption": "Why do leafcutter ants carry leaves? Not to eat them. They are feeding a farm.\n\nLeafcutter ants live in the Americas, from the southern United States to Argentina. Workers cut fresh leaves and carry the pieces home, often far heavier than themselves. Inside the nest, smaller workers clean and chew them into a soft pulp, and a special fungus grows on it. That fungus feeds the young ants. The ants also weed the garden and keep out mould, much like a farmer would.\n\nWhat job would you want in an ant colony?\n\n#LeafcutterAnts #AntFacts #InsectWorld #TinyFarmers",
+   "first_comment": "Africa has fungus farmers too: some of the termites that build the tall mounds in Kruger National Park. Affiliate link: safari.com/kruger-national-park?a=GM26"
+  },
+  {
+   "code": "R2",
+   "type": "reel",
+   "slot": "07:20",
+   "title": "Built to Survive: The Bird With a Trumpet in Its Chest",
+   "beats": [
+    {
+     "query": "common crane",
+     "pixabay_id": 142044,
+     "start": 6,
+     "move": "in",
+     "text": "Hear them first",
+     "say": "You often hear these birds before you see them."
+    },
+    {
+     "query": "common crane",
+     "pixabay_id": 142044,
+     "start": 1,
+     "move": "left",
+     "text": "Coming in to land",
+     "say": "They are common cranes, dropping in to join the flock."
+    },
+    {
+     "query": "common crane",
+     "pixabay_id": 142044,
+     "start": 11,
+     "move": "out",
+     "text": "Built like a trumpet",
+     "say": "A crane has a very long windpipe, curled up inside its breastbone.",
+     "card": {
+      "big": "Coiled",
+      "small": "a long windpipe tucked in the chest"
+     }
+    },
+    {
+     "query": "common crane",
+     "pixabay_id": 142044,
+     "start": 16,
+     "move": "right",
+     "text": "A call that carries",
+     "say": "It works like a trumpet, so a call can carry for kilometres."
+    },
+    {
+     "query": "common crane",
+     "pixabay_id": 142044,
+     "start": 21,
+     "move": "in",
+     "text": "Staying together",
+     "say": "That helps a flock keep together on its long journeys."
+    },
+    {
+     "query": "common crane",
+     "pixabay_id": 142044,
+     "start": 6,
+     "move": "out",
+     "text": "Now you know why",
+     "say": "So listen up. The trumpet comes first, then the bird.",
+     "loop": true
+    }
+   ],
+   "caption": "Why are cranes so loud? They carry a natural trumpet in their chest.\n\nThese are common cranes, filmed at Lac du Der in France, a famous resting place on their journey between northern Europe and the warmer south. Part of a crane's long windpipe is coiled inside its breastbone, which makes the call deep, rolling and very far-reaching. Families use it to keep in touch while they travel, and pairs also call together.\n\nWhich bird do you always hear before you see it?\n\n#CommonCrane #Cranes #BirdMigration #BuiltToSurvive",
+   "first_comment": "Africa has its own beautiful cranes, and grey crowned cranes can be seen on the Serengeti plains. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+  },
+  {
+   "code": "R5",
+   "type": "reel",
+   "slot": "21:50",
+   "title": "Elephant Family: Why They Walk in Line",
+   "beats": [
+    {
+     "query": "elephant herd river",
+     "pixabay_id": 134765,
+     "start": 4,
+     "move": "in",
+     "text": "Who is in charge?",
+     "say": "Watch this family. Somebody here is in charge."
+    },
+    {
+     "query": "elephant herd river",
+     "pixabay_id": 134765,
+     "start": 1,
+     "move": "left",
+     "text": "Mothers and young",
+     "say": "Elephant families are made up of mothers, sisters and their young."
+    },
+    {
+     "query": "elephant herd river",
+     "pixabay_id": 134765,
+     "start": 6,
+     "move": "out",
+     "text": "Follow Grandma",
+     "say": "The leader is usually one of the oldest females.",
+     "card": {
+      "big": "Grandma",
+      "small": "often leads an elephant family"
+     }
+    },
+    {
+     "query": "elephant herd river",
+     "pixabay_id": 134765,
+     "start": 3,
+     "move": "right",
+     "text": "She remembers",
+     "say": "She has many years of memories of water, food and danger."
+    },
+    {
+     "query": "elephant herd river",
+     "pixabay_id": 134765,
+     "start": 1,
+     "move": "in",
+     "text": "Stay close, little one",
+     "say": "Little ones stay close to the bigger ones, where it is safest."
+    },
+    {
+     "query": "elephant herd river",
+     "pixabay_id": 134765,
+     "start": 5,
+     "move": "out",
+     "text": "So, who leads?",
+     "say": "So who is in charge? Almost always, it is a mother.",
+     "loop": true
+    }
+   ],
+   "caption": "Who leads an elephant family? Usually one of the oldest females, called the matriarch.\n\nThese elephants are walking beside the water in Botswana, with younger ones close to the adults. A family is made up of related females and their calves, while bulls leave as they grow up. Studies in Kenya found that families with older matriarchs were better at judging danger, such as the roar of a male lion. Her memory is one of the best protections the young ones have. If you ever meet a herd on the road, stop far back and let them pass.\n\nWho is the matriarch in your family?\n\n#AfricanElephant #ElephantFamily #Botswana #AfricanWildlife",
+   "first_comment": "Elephant families walk through the Sabi Sands too, often on their way to water. Affiliate link: safari.com/sabi-sand?a=GM26"
+  }
+ ]
+}
