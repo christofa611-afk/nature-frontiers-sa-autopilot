@@ -1,0 +1,43 @@
+name: Add original music
+
+# Runs after new videos are built and puts original background music under the voice.
+# Only touches finished videos in the posts-<date> releases and media/. Safe to delete.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/music.py", "music/only.txt", ".github/workflows/music.yml"]
+  workflow_run:
+    workflows: ["Build daily posts", "Wikimedia Commons footage"]
+    types: [completed]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: music
+  cancel-in-progress: false
+
+jobs:
+  music:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libimage-exiftool-perl
+          pip install -q numpy scipy
+      - name: Add music
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python tools/music.py releases
+      - name: Save the list of finished videos
+        if: always()
+        run: |
+          git config user.name "nf-autopilot"
+          git config user.email "nf-autopilot@users.noreply.github.com"
+          git add music media
+          git diff --cached --quiet || (git commit -q -m "Original music added" && for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q && break || sleep 5; done)
