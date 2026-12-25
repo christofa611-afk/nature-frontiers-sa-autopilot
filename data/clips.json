@@ -267,6 +267,60 @@
         "Reel"
       ],
       "shows": "7 s: elephant standing in water, facing the camera, centred"
+    },
+    "pixabay:267188": {
+      "status": "verified",
+      "animal": "giraffe",
+      "wild": true,
+      "fits": [
+        "Reel"
+      ],
+      "shows": "two giraffes; back views, and in the vertical crop heads sit under the text bar: too weak as an opening"
+    },
+    "pixabay:132828": {
+      "status": "verified",
+      "animal": "wildebeest",
+      "wild": true,
+      "fits": [
+        "Reel"
+      ],
+      "shows": "dense herd walking past: best opening from 4.6 s, when a bearded head fills the left and centre"
+    },
+    "pixabay:233037": {
+      "status": "verified",
+      "animal": "chameleon",
+      "wild": true,
+      "fits": [
+        "Reel"
+      ],
+      "shows": "extreme close-up of the turning eye and scales, clear at 1-10 s, eye turns away about 12 s"
+    },
+    "pixabay:139512": {
+      "status": "verified",
+      "animal": "wild boar",
+      "wild": true,
+      "fits": [
+        "Reel"
+      ],
+      "shows": "big boar lying in mud facing the camera, centred, whole clip"
+    },
+    "pixabay:90661": {
+      "status": "verified",
+      "animal": "wild boar piglets",
+      "wild": true,
+      "fits": [
+        "Reel"
+      ],
+      "shows": "striped piglets in a sleepy pile, centred"
+    },
+    "pixabay:9891": {
+      "status": "verified",
+      "animal": "hermit crab",
+      "wild": true,
+      "fits": [
+        "Reel"
+      ],
+      "shows": "crab coming out of its shell on coarse sand: face clear at 1-4 s, tips over at 8-12 s"
     }
   }
 }

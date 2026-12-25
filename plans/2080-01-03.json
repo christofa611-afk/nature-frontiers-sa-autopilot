@@ -69,65 +69,65 @@
    "code": "R2",
    "type": "reel",
    "slot": "17:00",
-   "title": "Why Lions Think Twice About a Giraffe",
-   "music": "tension",
+   "title": "The Mystery of the Foaming Hedgehog",
+   "music": "playful",
    "beats": [
     {
      "query": "",
-     "pixabay_id": 267188,
+     "pixabay_id": 4251,
      "start": 1,
      "move": "none",
-     "text": "LOOK AT THE FEET",
-     "say": "Even a lion must be careful around these legs."
+     "text": "IT IS NOT SICK",
+     "say": "This sweet face sometimes foams at the mouth."
     },
     {
      "query": "",
-     "pixabay_id": 267188,
-     "start": 5,
+     "pixabay_id": 4251,
+     "start": 2,
      "move": "in",
-     "text": "A LONG, HARD KICK",
-     "say": "A giraffe can kick hard enough to break bones."
+     "text": "WHAT STARTED IT?",
+     "say": "It may have found a strong new smell, and started to chew."
     },
     {
      "query": "",
-     "pixabay_id": 267188,
-     "start": 8,
-     "move": "right",
-     "text": "SEEN FROM FAR AWAY",
-     "say": "And from up there, it often spots the lion first."
-    },
-    {
-     "query": "",
-     "pixabay_id": 180668,
-     "start": 3,
-     "move": "none",
-     "text": "SO WHERE IS THE RISK?",
-     "say": "The young are not so lucky. They are the ones lions look for.",
+     "pixabay_id": 4250,
+     "start": 1,
+     "move": "left",
+     "text": "THEN IT GETS STRANGE",
+     "say": "Then it twists round and licks the foam onto its own spines.",
      "card": {
-      "big": "1 in 2",
-      "small": "calves may not reach their first year"
+      "big": "Foam coat",
+      "small": "spread over the spines with its tongue"
      }
     },
     {
      "query": "",
-     "pixabay_id": 180668,
-     "start": 1,
-     "move": "left",
-     "text": "SHE STANDS GUARD",
-     "say": "A mother may stand over her calf and kick at the hunters."
+     "pixabay_id": 4250,
+     "start": 2,
+     "move": "none",
+     "text": "BUT WHY?",
+     "say": "Nobody is completely sure why hedgehogs do this."
     },
     {
      "query": "",
-     "pixabay_id": 267188,
+     "pixabay_id": 4250,
+     "start": 3,
+     "move": "right",
+     "text": "THE BEST GUESSES",
+     "say": "It may hide their smell, or make the spines nastier to bite."
+    },
+    {
+     "query": "",
+     "pixabay_id": 4251,
      "start": 1,
      "move": "none",
-     "text": "TALL AND READY",
-     "say": "So those long legs are not only for walking.",
+     "text": "STILL A SECRET",
+     "say": "So behind this little face is a real mystery.",
      "loop": true
     }
    ],
-   "caption": "Why do lions think twice about a giraffe? Look down, not up. The answer is in the feet.\n\nAn adult giraffe can kick with great force, and one good hit can badly injure a lion. Its height also helps it notice danger early. Calves have a much harder time. In some places about half of them do not reach their first birthday, and lions are one of the main reasons. That is why a mother may stand right over her calf and kick at anything that comes close.\n\nWho would you trust to stand over you like that?\n\n#Giraffe #Lions #AfricanWildlife #AnimalMothers",
-   "first_comment": "Giraffe families walk the open plains of the Serengeti, where lions are never very far away. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+   "caption": "Why does a hedgehog foam at the mouth? Often it is doing something very strange, called self-anointing.\n\nWhen a hedgehog meets a strong or new smell, it may chew or lick the source until its mouth fills with froth. Then it twists its body and spreads the foam over its spines with its tongue. Scientists have several ideas: it may cover the animal's own smell, or make the spines more unpleasant for an attacker. Nobody has proved the full answer yet. If you see a wild one, just watch and leave it in peace.\n\nWhat do you think it is for?\n\n#Hedgehog #AnimalMysteries #GardenWildlife #NatureFacts",
+   "first_comment": "Southern Africa has its own hedgehog, a small night animal that some lucky visitors see on evening drives. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
   },
   {
    "code": "R3",
@@ -141,7 +141,7 @@
      "pixabay_id": 139512,
      "start": 1,
      "move": "in",
-     "text": "THIS IS NOT DIRT",
+     "text": "MORE THAN DIRT",
      "say": "Without this mud, a wild boar could overheat."
     },
     {
@@ -267,7 +267,7 @@
     {
      "query": "",
      "pixabay_id": 132828,
-     "start": 1,
+     "start": 4.6,
      "move": "in",
      "text": "NO MAP, NO SIGNS",
      "say": "This herd is following a road nobody can see."
@@ -295,7 +295,7 @@
     {
      "query": "",
      "pixabay_id": 132828,
-     "start": 3,
+     "start": 1,
      "move": "right",
      "text": "NOSES DOWN",
      "say": "Those behind can smell which way the others went."
@@ -311,9 +311,9 @@
     {
      "query": "",
      "pixabay_id": 132828,
-     "start": 1,
+     "start": 4.6,
      "move": "left",
-     "text": "JUST FOLLOW THE SMELL",
+     "text": "JUST FOLLOW IT",
      "say": "So the road is real. You just need the right nose.",
      "loop": true
     }
