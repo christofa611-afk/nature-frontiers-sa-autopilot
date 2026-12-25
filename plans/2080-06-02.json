@@ -1,0 +1,296 @@
+{
+ "date": "2080-06-02",
+ "posts": [
+  {
+   "code": "R1",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "Eight Kilometres Away, Someone Is Listening",
+   "beats": [
+    {
+     "query": "",
+     "start": 1,
+     "move": "in",
+     "text": "Not a roar. Yet.",
+     "say": "She is not roaring now. But she can.",
+     "pixabay_id": 303916
+    },
+    {
+     "query": "",
+     "start": 2,
+     "move": "left",
+     "text": "Females roar too",
+     "say": "Both male and female lions roar, mostly at night.",
+     "pixabay_id": 303916
+    },
+    {
+     "query": "",
+     "start": 3,
+     "move": "out",
+     "text": "It travels far",
+     "say": "On a quiet night, the sound can carry for kilometres.",
+     "pixabay_id": 303916,
+     "card": {
+      "big": "8 km",
+      "small": "how far a roar can be heard"
+     }
+    },
+    {
+     "query": "",
+     "start": 1,
+     "move": "right",
+     "text": "Counting voices",
+     "say": "Other lions listen, and can tell one voice from many.",
+     "pixabay_id": 303916
+    },
+    {
+     "query": "",
+     "start": 2,
+     "move": "in",
+     "text": "A warning and a hello",
+     "say": "To strangers it says keep away. To family it says I am here.",
+     "pixabay_id": 303916,
+     "loop": true
+    }
+   ],
+   "caption": "Do female lions roar? Yes, and a whole pride can hear them.\n\nA lion's roar can carry up to about 8 km on a still night. It tells rivals that this land is taken, and it helps members of a pride find each other in the dark. In experiments with recorded roars, lionesses were more careful when they heard three strangers than when they heard one, so it seems they were counting.\n\nHave you ever heard a lion at night?\n\nField note: at 0:00 the lioness holds her mouth open while the youngsters beside her stay lying down.\n\n#Lioness #LionPride #AfricanWildlife #BigCats",
+   "first_comment": "On a stay at Londolozi, guests may hear lions calling after dark. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+  },
+  {
+   "code": "R2",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "Boy or Girl? Ask the Sand",
+   "beats": [
+    {
+     "query": "",
+     "start": 1,
+     "move": "in",
+     "text": "The sand decides",
+     "say": "Warm sand or cool? That decided this turtle's sex.",
+     "pixabay_id": 244754
+    },
+    {
+     "query": "",
+     "start": 3,
+     "move": "left",
+     "text": "Buried and left",
+     "say": "A mother turtle buries her eggs, then goes back to sea.",
+     "pixabay_id": 244754
+    },
+    {
+     "query": "",
+     "start": 1,
+     "move": "out",
+     "text": "The magic number",
+     "say": "Near twenty-nine degrees, it is about half and half.",
+     "pixabay_id": 35427,
+     "card": {
+      "big": "29 °C",
+      "small": "the balance point in the nest"
+     }
+    },
+    {
+     "query": "",
+     "start": 3,
+     "move": "right",
+     "text": "Warmer means girls",
+     "say": "Warmer nests make more females. Cooler ones make more males.",
+     "pixabay_id": 35427
+    },
+    {
+     "query": "",
+     "start": 1,
+     "move": "left",
+     "text": "A shade matters",
+     "say": "So a little shade on a beach can matter a lot.",
+     "pixabay_id": 244754
+    },
+    {
+     "query": "",
+     "start": 1,
+     "move": "in",
+     "text": "One warm secret",
+     "say": "One small secret, buried in warm sand.",
+     "pixabay_id": 35427,
+     "loop": true
+    }
+   ],
+   "caption": "What decides if a baby sea turtle is male or female? The temperature of the sand.\n\nThere are no boy eggs or girl eggs when they are laid. Around 29 °C, a nest gives roughly equal numbers. Warmer sand gives more females and cooler sand gives more males. That is why scientists watch nesting beaches closely as the world warms: on some very warm beaches, almost all the hatchlings are now female.\n\nDid you know this about turtles?\n\nField note: at 0:01 a sea turtle glides low over pale, broken coral.\n\n#SeaTurtle #OceanLife #MarineLife #TurtleFacts",
+   "first_comment": "More of nature's hidden rules, explained simply, are in these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+  },
+  {
+   "code": "R3",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "Finding One Chick Among Thousands",
+   "beats": [
+    {
+     "query": "",
+     "start": 1,
+     "move": "in",
+     "text": "Spot your child",
+     "say": "Imagine finding your child in this crowd.",
+     "pixabay_id": 115176
+    },
+    {
+     "query": "",
+     "start": 3,
+     "move": "left",
+     "text": "No nest, no address",
+     "say": "King penguins build no nest, so there is no address.",
+     "pixabay_id": 115176
+    },
+    {
+     "query": "",
+     "start": 1,
+     "move": "out",
+     "text": "Listen for it",
+     "say": "The parent calls. The right chick calls back.",
+     "pixabay_id": 115177,
+     "card": {
+      "big": "By voice",
+      "small": "how parent and chick find each other"
+     }
+    },
+    {
+     "query": "",
+     "start": 2,
+     "move": "right",
+     "text": "One voice in the noise",
+     "say": "Each penguin's call has its own pattern.",
+     "pixabay_id": 115177
+    },
+    {
+     "query": "",
+     "start": 3,
+     "move": "in",
+     "text": "Dinner is served",
+     "say": "Get the voice right, and dinner is served.",
+     "pixabay_id": 115177,
+     "loop": true
+    }
+   ],
+   "caption": "How does a king penguin find its own chick? It listens.\n\nA colony can hold many thousands of birds, and king penguins do not build nests. When a parent comes back from the sea with food, it walks to the place where it last saw its chick and calls. The chick knows that voice and answers. The adults use two sounds at the same time in each call, which helps make every bird's voice different.\n\nCould you pick out one voice in a full stadium?\n\nField note: at 0:01 neat black, white and orange adults stand shoulder to shoulder in the colony.\n\n#KingPenguin #Penguins #AnimalFamilies #WildlifeFacts",
+   "first_comment": "For a quieter place to watch wild families, Singita Boulders sits beside the Sand River in the Sabi Sands. Affiliate link: safari.com/singita-boulders?a=GM26"
+  },
+  {
+   "code": "R4",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "The Otter With a Pocket and a Favourite Stone",
+   "beats": [
+    {
+     "query": "",
+     "start": 9,
+     "move": "in",
+     "text": "A table that floats",
+     "say": "This otter's belly is also its dinner table.",
+     "pixabay_id": 3342
+    },
+    {
+     "query": "",
+     "start": 4,
+     "move": "left",
+     "text": "Shells are tough",
+     "say": "Its food often comes in a hard shell.",
+     "pixabay_id": 3342
+    },
+    {
+     "query": "",
+     "start": 9.5,
+     "move": "out",
+     "text": "Stone in hand",
+     "say": "So it puts a stone on its chest, and knocks.",
+     "pixabay_id": 3342,
+     "card": {
+      "big": "A tool",
+      "small": "a stone to open shells"
+     }
+    },
+    {
+     "query": "",
+     "start": 9,
+     "move": "right",
+     "text": "Built-in pockets",
+     "say": "Loose skin under each arm works like a pocket.",
+     "pixabay_id": 3342
+    },
+    {
+     "query": "",
+     "start": 4,
+     "move": "in",
+     "text": "Ready for the next one",
+     "say": "Food in the pocket, stone in the pocket. Ready to go.",
+     "pixabay_id": 3342,
+     "loop": true
+    }
+   ],
+   "caption": "How does a sea otter open a clam? With a stone, and its own belly as the table.\n\nSea otters are among the few mammals that use tools. They float on their backs, rest a stone on their chest and strike the shell against it until it opens. Under each front leg there is a loose fold of skin, where they can carry food, and sometimes a stone, back up from the sea floor.\n\nWhat would you keep in a pocket like that?\n\nField note: at 0:00 the otter floats on its back with its belly up, the way it also eats.\n\n#SeaOtter #MarineMammals #AnimalTools #OceanLife",
+   "first_comment": "More clever animal tricks, explained simply, are in these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+  },
+  {
+   "code": "R5",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "Beautiful Bird, Terrible Housekeeper",
+   "beats": [
+    {
+     "query": "",
+     "start": 1,
+     "move": "in",
+     "text": "Such a smart coat",
+     "say": "So beautiful outside. So messy at home.",
+     "pixabay_id": 145942
+    },
+    {
+     "query": "",
+     "start": 1,
+     "move": "left",
+     "text": "Where is home?",
+     "say": "The kingfisher does not build its nest in a tree.",
+     "pixabay_id": 345244
+    },
+    {
+     "query": "",
+     "start": 3,
+     "move": "out",
+     "text": "Into the bank",
+     "say": "It digs a tunnel into the river bank.",
+     "pixabay_id": 145942,
+     "card": {
+      "big": "1.4 metres",
+      "small": "how long the tunnel can be"
+     }
+    },
+    {
+     "query": "",
+     "start": 4,
+     "move": "right",
+     "text": "No room to turn",
+     "say": "The tunnel is so narrow that it must back out.",
+     "pixabay_id": 145942
+    },
+    {
+     "query": "",
+     "start": 1,
+     "move": "in",
+     "text": "A fishy floor",
+     "say": "Inside, the floor slowly fills with old fish bones.",
+     "pixabay_id": 345244
+    },
+    {
+     "query": "",
+     "start": 1,
+     "move": "out",
+     "text": "Freshen up",
+     "say": "No wonder it likes a quick dip after every visit.",
+     "pixabay_id": 145942,
+     "loop": true
+    }
+   ],
+   "caption": "Where does a kingfisher live? At the end of a tunnel, with a floor of fish bones.\n\nA pair of common kingfishers digs a narrow tunnel into a soft river bank, up to about 1.4 metres long, with a small round room at the end. They bring in no grass or feathers. Instead, the floor slowly gathers the bones of the fish they have eaten. The parents often plunge into the water after leaving the nest, which rinses their feathers.\n\nWould you have guessed that from the colours?\n\nField note: at 0:01 the bright orange chest and long dark beak stand out against the green leaves.\n\n#Kingfisher #BirdFacts #RiverLife #BirdLovers",
+   "first_comment": "Africa has many kingfishers of its own, and the rivers of the Sabi Sands are a good place to look. Affiliate link: safari.com/sabi-sand?a=GM26"
+  }
+ ]
+}
