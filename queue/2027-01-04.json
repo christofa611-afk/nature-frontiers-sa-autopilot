@@ -1,0 +1,226 @@
+{
+  "date": "2027-01-04",
+  "posts": [
+    {
+      "code": "R1",
+      "type": "reel",
+      "slot": "02:30",
+      "title": "Standoff #6: Two Bears, One Spot",
+      "beats": [
+        {
+          "pixabay_id": 199372,
+          "start": 11,
+          "move": "none",
+          "text": "Who backs down?",
+          "say": "Two brown bears, one feeding spot. Who backs down?"
+        },
+        {
+          "pixabay_id": 199372,
+          "start": 4,
+          "move": "in",
+          "text": "Heads down, eating",
+          "say": "For now, both keep their heads low and keep eating."
+        },
+        {
+          "pixabay_id": 199372,
+          "start": 12,
+          "move": "none",
+          "text": "Body language wins",
+          "say": "Most bear meetings end with body language, not a fight.",
+          "card": {
+            "big": "No fight",
+            "small": "Most bear meetings are settled by size and body language"
+          }
+        },
+        {
+          "pixabay_id": 199372,
+          "start": 9,
+          "move": "right",
+          "text": "A calm signal",
+          "say": "One bear settles low, a calm way of saying no challenge."
+        },
+        {
+          "pixabay_id": 199372,
+          "start": 14,
+          "move": "out",
+          "text": "Peace at the table",
+          "say": "So nobody backs down. They simply share, and the meal goes on.",
+          "loop": true
+        }
+      ],
+      "caption": "Two brown bears, one feeding spot: who backs down?\n\nStandoff #6. These two brown bears feed side by side in a forest. Bears are big and strong, so most meetings between them are settled by size, posture and calm signals rather than a fight. Watch one bear lift its head for a moment, then go back to eating.\n\nHave you ever seen two big animals share one spot peacefully?\n\n#BrownBear #BearBehavior #WildlifeStandoff",
+      "first_comment": "Bears do not live in Africa, but you can learn to read big animals up close on a multi-day tracking safari. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+    },
+    {
+      "code": "R2",
+      "type": "reel",
+      "slot": "07:20",
+      "title": "Built to Survive: The Chamois Stare",
+      "beats": [
+        {
+          "pixabay_id": 188861,
+          "start": 2,
+          "move": "none",
+          "text": "Why the stare?",
+          "say": "Why is this chamois staring straight at us?"
+        },
+        {
+          "pixabay_id": 188861,
+          "start": 5,
+          "move": "in",
+          "text": "Danger check",
+          "say": "Chamois spend a lot of time just watching for danger."
+        },
+        {
+          "pixabay_id": 188861,
+          "start": 11,
+          "move": "none",
+          "text": "A whistle warning",
+          "say": "When worried, a chamois gives a sharp, hissing whistle.",
+          "card": {
+            "big": "Alarm",
+            "small": "When worried, a chamois gives a sharp, hissing whistle"
+          }
+        },
+        {
+          "pixabay_id": 188861,
+          "start": 16,
+          "move": "right",
+          "text": "That striped face",
+          "say": "Its face has bold dark stripes, easy to spot from far away."
+        },
+        {
+          "pixabay_id": 188861,
+          "start": 22,
+          "move": "out",
+          "text": "Mountain grazer",
+          "say": "It lives on steep mountain slopes, but meadows mean easy grass."
+        },
+        {
+          "pixabay_id": 188861,
+          "start": 26,
+          "move": "left",
+          "text": "Eat a little, look a lot",
+          "say": "So the stare is a safety check. Eat a little, look a lot.",
+          "loop": true
+        }
+      ],
+      "caption": "Why do chamois stare? It is how they check for danger.\n\nThis chamois stands at the edge of an autumn meadow and keeps turning back to look. Chamois live in the mountains of Europe and spend much of their time watching for predators. When one is alarmed it can give a sharp, hissing whistle that warns others nearby.\n\nHave you ever been stared down by a wild animal?\n\n#Chamois #AlpineWildlife #AnimalBehavior #BuiltToSurvive",
+      "first_comment": "Africa's open plains have their own watchful grazers, from gazelles to topi, on the Serengeti. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+    },
+    {
+      "code": "R3",
+      "type": "reel",
+      "slot": "12:10",
+      "title": "Built to Survive: The Kangaroo on Watch",
+      "beats": [
+        {
+          "pixabay_id": 288094,
+          "start": 0,
+          "move": "in",
+          "text": "Why so still?",
+          "say": "Why does this kangaroo stand so still?"
+        },
+        {
+          "pixabay_id": 288094,
+          "start": 4,
+          "move": "none",
+          "text": "Ears on the job",
+          "say": "Those tall ears can swivel, each one on its own."
+        },
+        {
+          "pixabay_id": 288094,
+          "start": 8,
+          "move": "none",
+          "text": "A tail like a leg",
+          "say": "That thick tail works like a fifth leg when it moves slowly.",
+          "card": {
+            "big": "Fifth leg",
+            "small": "Its strong tail props it up and pushes when it moves slowly"
+          }
+        },
+        {
+          "pixabay_id": 288094,
+          "start": 13,
+          "move": "left",
+          "text": "A quick bite",
+          "say": "It dips down for a bite, then looks up again."
+        },
+        {
+          "pixabay_id": 288094,
+          "start": 16,
+          "move": "out",
+          "text": "Still means hidden",
+          "say": "Standing still helps it blend in while it checks for danger."
+        },
+        {
+          "pixabay_id": 288094,
+          "start": 19,
+          "move": "right",
+          "text": "Always on watch",
+          "say": "So it is not lazy. It is on watch, every second.",
+          "loop": true
+        }
+      ],
+      "caption": "Why do kangaroos stand so still?\n\nThis kangaroo in Australian bushland stops, stands tall and turns its head. Kangaroos rely on sharp hearing and big ears that can swivel, and a body that does not move is harder for a predator to spot. That thick tail is strong enough to prop the body like a fifth leg.\n\nWhat do you think it heard?\n\n#Kangaroo #AustralianWildlife #AnimalFacts #BuiltToSurvive",
+      "first_comment": "More clever animal survival tricks, explained simply, are in these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+    },
+    {
+      "code": "R5",
+      "type": "reel",
+      "slot": "21:50",
+      "title": "Built to Survive: A Wall of Elephants",
+      "beats": [
+        {
+          "pixabay_id": 126215,
+          "start": 1,
+          "move": "none",
+          "text": "Where are the babies?",
+          "say": "Where does an elephant herd keep its babies?"
+        },
+        {
+          "pixabay_id": 126215,
+          "start": 4,
+          "move": "in",
+          "text": "Right in the middle",
+          "say": "Right in the middle, with big bodies on every side."
+        },
+        {
+          "pixabay_id": 126212,
+          "start": 8,
+          "move": "none",
+          "text": "The matriarch leads",
+          "say": "An older female, the matriarch, leads them and remembers the water.",
+          "card": {
+            "big": "Matriarch",
+            "small": "An older female leads the family and remembers where water is"
+          }
+        },
+        {
+          "pixabay_id": 126212,
+          "start": 3,
+          "move": "right",
+          "text": "Drinking together",
+          "say": "At the waterhole, adults drink while the calves stay close."
+        },
+        {
+          "pixabay_id": 134765,
+          "start": 2,
+          "move": "left",
+          "text": "Little ones inside",
+          "say": "On the move, the calves walk tucked between the grown-ups."
+        },
+        {
+          "pixabay_id": 134765,
+          "start": 6,
+          "move": "out",
+          "text": "Safety in numbers",
+          "say": "So the babies are hidden in plain sight, inside a wall of family.",
+          "loop": true
+        }
+      ],
+      "caption": "Where does an elephant herd keep its babies? Usually right in the middle.\n\nElephant families are led by an older female, the matriarch, who remembers where to find water. When the herd walks or drinks, calves usually stay close to their mothers and aunts, often between the big adults, where few predators would try their luck.\n\nHave you ever watched an elephant family at a waterhole?\n\n#Elephant #ElephantFamily #AfricanWildlife #Safari\n\nFollow Nature Frontiers SA for daily wildlife survival stories.",
+      "first_comment": "Watching elephant families up close is a highlight of a Kruger safari. Affiliate link: safari.com/kruger-national-park?a=GM26"
+    }
+  ]
+}
