@@ -204,6 +204,24 @@
       "animal": "honey badger and hyena",
       "ai_generated": true,
       "shows": "AI generated (labelled on its Pixabay page): honey badger facing two hyenas; never use as real footage"
+    },
+    "pixabay:384520": {
+      "status": "rejected",
+      "animal": "lion",
+      "ai_generated": true,
+      "shows": "roaring lion on a rock: AI generated (labelled on its Pixabay page); never use as real footage"
+    },
+    "pixabay:260755": {
+      "status": "rejected",
+      "animal": "lion",
+      "ai_generated": true,
+      "shows": "lion standing on a plain: AI generated (labelled on its Pixabay page); never use as real footage"
+    },
+    "pixabay:339753": {
+      "status": "verified",
+      "animal": "mongoose",
+      "wild": true,
+      "shows": "mongoose moving and checking around in green grass; page read 2026-12-25, not labelled AI"
     }
   }
 }

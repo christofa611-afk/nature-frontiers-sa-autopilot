@@ -1,0 +1,325 @@
+{
+ "date": "2080-08-01",
+ "posts": [
+  {
+   "code": "R1",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "One Hour to Learn to Run",
+   "music": "warm",
+   "beats": [
+    {
+     "query": "",
+     "pixabay_id": 210876,
+     "start": 1.5,
+     "move": "in",
+     "text": "WATCH THE BACK FEET",
+     "say": "This baby is practising a move it may need."
+    },
+    {
+     "query": "",
+     "pixabay_id": 210876,
+     "start": 12,
+     "move": "left",
+     "text": "NO SLOW START",
+     "say": "The youngest are the easiest to catch, so zebras learn fast."
+    },
+    {
+     "query": "",
+     "pixabay_id": 210876,
+     "start": 20,
+     "move": "out",
+     "text": "UP AND AWAY",
+     "say": "A foal can stand within minutes and run within about an hour.",
+     "card": {
+      "big": "1 hour",
+      "small": "or less, from birth to running"
+     }
+    },
+    {
+     "query": "",
+     "pixabay_id": 210876,
+     "start": 22,
+     "move": "right",
+     "text": "BUILT LIKE MUM",
+     "say": "Its legs are already almost as long as its mother's."
+    },
+    {
+     "query": "",
+     "pixabay_id": 210876,
+     "start": 8,
+     "move": "in",
+     "text": "WHO IS MUM?",
+     "say": "At first she keeps others away, so the foal learns who she is."
+    },
+    {
+     "query": "",
+     "pixabay_id": 210876,
+     "start": 1.5,
+     "move": "left",
+     "text": "NOT JUST PLAY",
+     "say": "So this is not only play. It is training.",
+     "loop": true
+    }
+   ],
+   "caption": "How soon can a zebra foal run? Within about an hour of being born.\n\nA newborn zebra has no time for a slow start, because the youngest animals are the easiest to catch. It stands within minutes on legs that are already almost as long as its mother's. For the first days she keeps other zebras away, so that the foal learns her stripes, her voice and her smell. All that bucking and kicking looks like fun, and it also builds the strength it will need.\n\nWhat did you learn to do first: run or climb?\n\nField note: at 0:01 the foal throws its back legs up on the stony ground.\n\n#Zebra #ZebraFoal #AfricanWildlife #AnimalBabies",
+   "first_comment": "Zebra families with foals move across the Serengeti plains with the great herds. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+  },
+  {
+   "code": "R2",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "The Most Dangerous Drink of His Day",
+   "music": "tension",
+   "beats": [
+    {
+     "query": "",
+     "pixabay_id": 210875,
+     "start": 1,
+     "move": "in",
+     "text": "HEAD DOWN",
+     "say": "This could be the riskiest drink of his day."
+    },
+    {
+     "query": "",
+     "pixabay_id": 210875,
+     "start": 3,
+     "move": "left",
+     "text": "A BLIND MOMENT",
+     "say": "With his head down, he sees less and needs longer to run."
+    },
+    {
+     "query": "",
+     "pixabay_id": 210875,
+     "start": 6,
+     "move": "out",
+     "text": "THE ESCAPE PLAN",
+     "say": "But he has an answer. An impala can leap about three metres high.",
+     "card": {
+      "big": "3 metres",
+      "small": "high, in a single leap"
+     }
+    },
+    {
+     "query": "",
+     "pixabay_id": 210875,
+     "start": 9,
+     "move": "right",
+     "text": "AND VERY FAR",
+     "say": "And it can cover around ten metres in one jump."
+    },
+    {
+     "query": "",
+     "pixabay_id": 210875,
+     "start": 10,
+     "move": "in",
+     "text": "TOO MANY TARGETS",
+     "say": "When a herd scatters, a hunter struggles to pick just one."
+    },
+    {
+     "query": "",
+     "pixabay_id": 210875,
+     "start": 1,
+     "move": "left",
+     "text": "DRINK AND GO",
+     "say": "So he drinks quickly, and stays ready to go.",
+     "loop": true
+    }
+   ],
+   "caption": "Why is a drink of water so risky for an impala? Because his head is down and he cannot see much.\n\nA waterhole is where hunters like to wait. An impala ram has to lower his head and trust the ears and eyes of the others around him. If something moves, he has a famous answer: a leap of about three metres high and around ten metres long. When a whole herd jumps in different directions at once, it is hard for a hunter to choose one animal and follow it.\n\nWould you dare to close your eyes here?\n\nField note: at 0:00 the ram has his muzzle in the water, with his long curved horns against the blue.\n\n#Impala #Waterhole #AfricanWildlife #SurvivalSkills",
+   "first_comment": "Waterholes and river banks are where patient visitors see impala in Kruger National Park. Affiliate link: safari.com/kruger-national-park?a=GM26"
+  },
+  {
+   "code": "R3",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "Mongoose Files: Why Face a Cobra?",
+   "music": "tension",
+   "beats": [
+    {
+     "query": "",
+     "pixabay_id": 339753,
+     "start": 21,
+     "move": "in",
+     "text": "SMALL BUT BOLD",
+     "say": "Why would anything this small face a cobra?"
+    },
+    {
+     "query": "",
+     "pixabay_id": 339753,
+     "start": 1,
+     "move": "left",
+     "text": "SPEED COMES FIRST",
+     "say": "Some mongooses do, and speed is their best protection."
+    },
+    {
+     "query": "",
+     "pixabay_id": 339753,
+     "start": 22,
+     "move": "out",
+     "text": "HELP FROM INSIDE",
+     "say": "Their bodies resist part of the venom, but they are not fully immune.",
+     "card": {
+      "big": "Resistant",
+      "small": "but not fully immune"
+     }
+    },
+    {
+     "query": "",
+     "pixabay_id": 339753,
+     "start": 32,
+     "move": "right",
+     "text": "FUR LIKE ARMOUR",
+     "say": "Thick, raised fur makes it harder for the fangs to reach skin."
+    },
+    {
+     "query": "",
+     "pixabay_id": 339753,
+     "start": 28,
+     "move": "in",
+     "text": "A NORMAL DAY",
+     "say": "Most days are quieter: insects, mice, eggs and fruit."
+    },
+    {
+     "query": "",
+     "pixabay_id": 339753,
+     "start": 21,
+     "move": "left",
+     "text": "CAREFUL FIRST",
+     "say": "So yes, it is brave. But it is careful first.",
+     "loop": true
+    }
+   ],
+   "caption": "Mongoose vs cobra: why would such a small animal take the risk? Speed, thick fur and a little help from its own body.\n\nSome mongooses do take on venomous snakes. They dart in and out so quickly that a strike often misses, and their raised, bushy fur makes it harder for fangs to reach the skin. Their nerve cells also resist part of a cobra's venom, but they are not fully immune, so a bad bite is still dangerous. Most days are far less dramatic: insects, mice, eggs and fruit.\n\nBrave or careful: which word fits better?\n\nField note: at 0:01 the mongoose stands in the green grass and checks around it.\n\n#Mongoose #MongooseVsCobra #WildlifeFacts #AnimalBehaviour",
+   "first_comment": "Several kinds of mongoose live in the Sabi Sands, and most are busy looking for insects. Affiliate link: safari.com/sabi-sand?a=GM26"
+  },
+  {
+   "code": "R4",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "Read the Ears Before You Move",
+   "music": "wonder",
+   "beats": [
+    {
+     "query": "",
+     "pixabay_id": 134761,
+     "start": 13,
+     "move": "in",
+     "text": "BIG EARS, BIG MESSAGE",
+     "say": "When an elephant spreads its ears, pay attention."
+    },
+    {
+     "query": "",
+     "pixabay_id": 134761,
+     "start": 14.5,
+     "move": "left",
+     "text": "I AM BIGGER",
+     "say": "It can be a warning: I am big, so stay back."
+    },
+    {
+     "query": "",
+     "pixabay_id": 81760,
+     "start": 1,
+     "move": "out",
+     "text": "A SECOND JOB",
+     "say": "But those ears do something else. They work like radiators."
+    },
+    {
+     "query": "",
+     "pixabay_id": 81760,
+     "start": 3,
+     "move": "right",
+     "text": "HEAT ESCAPES HERE",
+     "say": "Warm blood runs through thin skin, and flapping helps it cool.",
+     "card": {
+      "big": "Thin skin",
+      "small": "full of blood vessels"
+     }
+    },
+    {
+     "query": "",
+     "pixabay_id": 134761,
+     "start": 2,
+     "move": "in",
+     "text": "CALM SIGNS",
+     "say": "Slow flapping while it eats is usually calm. Still keep your distance."
+    },
+    {
+     "query": "",
+     "pixabay_id": 134761,
+     "start": 13,
+     "move": "left",
+     "text": "WIDE AND FACING YOU?",
+     "say": "Ears wide and facing you? Give it more room.",
+     "loop": true
+    }
+   ],
+   "caption": "What does it mean when an elephant spreads its ears? Sometimes a warning, and sometimes it is simply hot.\n\nAn elephant that faces you with its ears held wide is making itself look even bigger, and that is a sign to give it more room. The same ears also work like radiators: the skin is thin and full of blood vessels, so gentle flapping lets heat escape. The difference is in the rest of the body. Slow flapping while eating or drinking is usually calm. Even then, a wild elephant always needs plenty of space.\n\nDid you know both meanings?\n\nField note: at 0:01 a young elephant stands at the water with both ears spread out.\n\n#Elephant #ElephantBehaviour #AfricanWildlife #SafariTips",
+   "first_comment": "Guides at Londolozi read an elephant's ears, head and trunk before they go any closer. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+  },
+  {
+   "code": "R5",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "Tiny Hunter: Faster Than a Blink",
+   "music": "tension",
+   "beats": [
+    {
+     "query": "",
+     "pixabay_id": 303275,
+     "start": 1,
+     "move": "in",
+     "text": "DO NOT BLINK",
+     "say": "This hunter can strike faster than you blink."
+    },
+    {
+     "query": "",
+     "pixabay_id": 303275,
+     "start": 3,
+     "move": "left",
+     "text": "JUST A LEAF?",
+     "say": "First it goes still, and may sway like a leaf in the wind."
+    },
+    {
+     "query": "",
+     "pixabay_id": 303275,
+     "start": 5,
+     "move": "out",
+     "text": "THEN IT STRIKES",
+     "say": "The front legs shoot out in about a tenth of a second.",
+     "card": {
+      "big": "0.1 second",
+      "small": "or less for one strike"
+     }
+    },
+    {
+     "query": "",
+     "pixabay_id": 91706,
+     "start": 1,
+     "move": "right",
+     "text": "SPINES THAT HOLD",
+     "say": "Rows of spines on those legs keep the meal in place."
+    },
+    {
+     "query": "",
+     "pixabay_id": 91706,
+     "start": 3,
+     "move": "in",
+     "text": "A HEAD THAT TURNS",
+     "say": "It can also turn its head to look behind, which few insects can."
+    },
+    {
+     "query": "",
+     "pixabay_id": 303275,
+     "start": 1,
+     "move": "left",
+     "text": "IT SAW YOU FIRST",
+     "say": "So the next still leaf may be looking back.",
+     "loop": true
+    }
+   ],
+   "caption": "How fast is a praying mantis? Its strike can be over in about a tenth of a second.\n\nA mantis does not chase. It waits, very still, and may sway a little like a leaf in the wind. When an insect comes close enough, the folded front legs shoot out and rows of spines hold the meal in place. A mantis can also turn its head a long way round to look for danger, which very few insects can do.\n\nHave you ever noticed one in your garden?\n\nField note: at 0:00 the mantis faces us with its big eyes and folded front legs.\n\n#PrayingMantis #TinyHunter #InsectFacts #GardenWildlife",
+   "first_comment": "More surprising small animals, explained simply, are in these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+  }
+ ]
+}
