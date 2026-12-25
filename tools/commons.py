@@ -37,6 +37,27 @@ def api(**p):
     raise RuntimeError("Commons is busy")
 
 
+def find(q, want=500):
+    """Up to `want` search hits, 50 at a time (the API gives video details for 50 files a call)."""
+    pages = {}
+    for off in range(0, want, 50):
+        got = api(generator="search", gsrsearch=f"{q} filetype:video", gsrnamespace=6, gsrlimit=50, gsroffset=off)
+        for p in got:
+            pages.setdefault(p["title"], p)
+        if len(got) < 50:
+            break
+        time.sleep(1)
+    return list(pages.values())
+
+
+ANIMAL = re.compile(r"\b(bears?|cubs?|wol(f|ves)|bison|elk|moose|caribou|deer|pronghorn|sheep|goats?|eagles?|hawks?|falcons?|osprey|owls?|owlets?|condors?|"
+                    r"cranes?|herons?|egrets?|pelicans?|puffins?|albatross(es)?|penguins?|terns?|plovers?|ducks?|geese|swans?|hummingbirds?|"
+                    r"otters?|beavers?|bobcats?|lynx|cougars?|panthers?|fox(es)?|coyotes?|badgers?|bats?|ferrets?|weasels?|porcupines?|"
+                    r"whales?|orcas?|dolphins?|porpoises?|seals?|sea lions?|walrus(es)?|manatees?|sharks?|rays?|octopus(es)?|squids?|cuttlefish|jell(y|ies)(fish)?|"
+                    r"turtles?|tortoises?|alligators?|crocodiles?|snakes?|rattlesnakes?|lizards?|iguanas?|frogs?|toads?|salamanders?|salmon|crabs?|"
+                    r"bees?|butterfl(y|ies)|monarchs?|spiders?|mantis(es)?|lions?|leopards?|cheetahs?|elephants?|giraffes?|zebras?|rhino(ceros)?s?|hippo(potamus)?s?|gorillas?|monkeys?|squirrels?|marmots?|pikas?)\b", re.I)
+
+
 def text(m, k):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", str((m.get(k) or {}).get("value", ""))))).strip()
 
@@ -101,7 +122,7 @@ def search():
         for q in spec["queries"]:
             pages = []
             try:
-                pages = api(generator="search", gsrsearch=f"{q} filetype:video haslicense:unrestricted", gsrnamespace=6, gsrlimit=50)
+                pages = find(q, int(spec.get("depth", 200)))
             except Exception as e:
                 rejected[f"search {q}"] = str(e)[:150]
             took = 0
@@ -111,6 +132,8 @@ def search():
                 d, why, url = describe(p)
                 if d["title"] in seen:
                     continue
+                if not why and spec.get("animals_only") and not ANIMAL.search(d["title"] + " " + d["description"]):
+                    why = "no animal named"
                 if why:
                     rejected[why] = rejected.get(why, 0) + 1
                     continue
