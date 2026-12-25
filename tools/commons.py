@@ -20,7 +20,7 @@ UA = {"User-Agent": "NatureFrontiersSA/1.0 (https://github.com/christofa611-afk/
 OK = re.compile(r"^(public domain|pd\b|cc0|cc-zero)", re.I)
 # Never used, whatever the licence: captivity, people, graphic scenes, AI or animation, doubtful licences.
 BAD = re.compile(r"\bzoo|aquarium|captiv|circus|taxiderm|trophy|carcass|slaughter|necropsy|dissect|autopsy|\bai[- ]generated|"
-                 r"midjourney|animation|animated|cartoon|video game|deletion request|license review needed|"
+                 r"midjourney|\bmarines?\b(?! (life|mammal|sanctuar|iguana|turtle|biolog))|\barmy\b|\bsoldier|\bairmen|\bsgt\b|squadron|helicopter|aircraft|\bcctv\b|\bcrash|hunter|hunting season|euthan|animation|animated|cartoon|video game|deletion request|license review needed|"
                  r"licen[cs]e review failed|no permission|copyright violation", re.I)
 
 
@@ -84,7 +84,7 @@ def sheet(path, seconds, dest):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-t", f"{span:.1f}", "-i", str(path), "-vf",
                     f"fps=20/{span:.2f},scale=320:180:force_original_aspect_ratio=decrease,pad=320:180:(ow-iw)/2:(oh-ih)/2,"
                     "drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='%{pts\\:flt}':x=5:y=5:fontsize=18:fontcolor=yellow:box=1:boxcolor=black,tile=5x4",
-                    "-frames:v", "1", "-q:v", "6", str(dest)], check=True, timeout=600)
+                    "-frames:v", "1", "-q:v", "6", str(dest)], check=True, timeout=600, stderr=subprocess.PIPE)
 
 
 def search():
@@ -101,7 +101,7 @@ def search():
         for q in spec["queries"]:
             pages = []
             try:
-                pages = api(generator="search", gsrsearch=f"{q} filetype:video", gsrnamespace=6, gsrlimit=50)
+                pages = api(generator="search", gsrsearch=f"{q} filetype:video haslicense:unrestricted", gsrnamespace=6, gsrlimit=50)
             except Exception as e:
                 rejected[f"search {q}"] = str(e)[:150]
             took = 0
@@ -121,7 +121,7 @@ def search():
                         save(url, f)
                         sheet(f, d["seconds"], shd / name)
                     except Exception as e:
-                        rejected[d["title"]] = str(e)[:150]
+                        rejected[d["title"]] = ((getattr(e, "stderr", b"") or b"").decode()[-160:] or str(e)[:150])
                         continue
                 d.update(query=q, sheet=f"wm/sheets/{name}")
                 clips.append(d)
