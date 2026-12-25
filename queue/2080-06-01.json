@@ -1,0 +1,296 @@
+{
+  "date": "2080-06-01",
+  "posts": [
+    {
+      "code": "R1",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "Half a Million Babies, All at Once",
+      "beats": [
+        {
+          "query": "",
+          "start": 1,
+          "move": "in",
+          "text": "All at once",
+          "say": "Half a million babies. Almost all at once.",
+          "pixabay_id": 132828
+        },
+        {
+          "query": "",
+          "start": 0,
+          "move": "left",
+          "text": "Back to the short grass",
+          "say": "Around February, wildebeest gather on the southern Serengeti plains.",
+          "pixabay_id": 290523
+        },
+        {
+          "query": "",
+          "start": 3,
+          "move": "out",
+          "text": "Every single day",
+          "say": "At the peak, thousands of calves are born in one day.",
+          "pixabay_id": 132828,
+          "card": {
+            "big": "8,000",
+            "small": "calves in a day at the peak"
+          }
+        },
+        {
+          "query": "",
+          "start": 1,
+          "move": "right",
+          "text": "Too many to catch",
+          "say": "Predators cannot catch them all. So most calves get a chance.",
+          "pixabay_id": 132828
+        },
+        {
+          "query": "",
+          "start": 4,
+          "move": "in",
+          "text": "Up in minutes",
+          "say": "A calf can stand within minutes, and soon it runs.",
+          "pixabay_id": 290523
+        },
+        {
+          "query": "",
+          "start": 0,
+          "move": "out",
+          "text": "Then they move on",
+          "say": "A few weeks later, the whole herd moves on together.",
+          "pixabay_id": 127475,
+          "loop": true
+        }
+      ],
+      "caption": "Why do so many wildebeest calves arrive at the same time? Because a crowd of babies is safer than a few.\n\nEach year, mostly in February, wildebeest mothers on the southern Serengeti plains give birth within a few short weeks. Around 8,000 calves can arrive in a single day. Lions, hyenas and cheetahs are waiting, but there are far more calves than they can catch. A newborn can stand within minutes and is soon able to run with its mother.\n\nWhat surprises you more, the number of calves or how fast they stand?\n\nField note: at 0:01 the herd stands packed so tightly that it is hard to see where one animal ends.\n\n#Wildebeest #Serengeti #GreatMigration #AfricanWildlife",
+      "first_comment": "The southern Serengeti is where this calving season happens. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+    },
+    {
+      "code": "R2",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "The Giraffe's Blood Pressure Problem",
+      "beats": [
+        {
+          "query": "",
+          "start": 4,
+          "move": "in",
+          "text": "A long way up",
+          "say": "The brain is up there. The heart is not.",
+          "pixabay_id": 267188
+        },
+        {
+          "query": "",
+          "start": 0,
+          "move": "left",
+          "text": "Two metres of neck",
+          "say": "Blood has to climb about two metres of neck.",
+          "pixabay_id": 267188
+        },
+        {
+          "query": "",
+          "start": 8,
+          "move": "out",
+          "text": "Pushing uphill",
+          "say": "So a giraffe has about twice your blood pressure.",
+          "pixabay_id": 267188,
+          "card": {
+            "big": "2 times",
+            "small": "your normal blood pressure"
+          }
+        },
+        {
+          "query": "",
+          "start": 3,
+          "move": "right",
+          "text": "Tight skin, strong legs",
+          "say": "Tight skin on its legs stops blood from pooling there.",
+          "pixabay_id": 180668
+        },
+        {
+          "query": "",
+          "start": 6,
+          "move": "in",
+          "text": "Heads down safely",
+          "say": "Special blood vessels protect the brain when the head goes down.",
+          "pixabay_id": 267188,
+          "loop": true
+        }
+      ],
+      "caption": "How does blood reach a giraffe's brain? With a very strong push.\n\nA giraffe's heart sits deep in its chest, and its brain can be about two metres higher. To get blood up there, a giraffe needs roughly double the blood pressure of a person. In the legs, thick, tight skin works a little like a support stocking. When the animal bends down to drink, valves and a web of small vessels help protect the brain from a sudden rush.\n\nDid you ever wonder how they drink without getting dizzy?\n\nField note: at 0:00 two giraffes stand on the open plain with their heads high above their bodies.\n\n#Giraffe #AfricanWildlife #AnimalFacts #Safari",
+      "first_comment": "Kruger National Park is a good place to see giraffes for yourself. Affiliate link: safari.com/kruger-national-park?a=GM26"
+    },
+    {
+      "code": "R3",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "Stripes Against Flies",
+      "beats": [
+        {
+          "query": "",
+          "start": 3,
+          "move": "in",
+          "text": "Look at the back row",
+          "say": "Forget the lions. Zebra stripes may be for flies.",
+          "pixabay_id": 249461
+        },
+        {
+          "query": "",
+          "start": 0,
+          "move": "left",
+          "text": "Small but serious",
+          "say": "Biting flies carry diseases that can make a zebra very ill.",
+          "pixabay_id": 249461
+        },
+        {
+          "query": "",
+          "start": 4,
+          "move": "right",
+          "text": "Dressing up horses",
+          "say": "So scientists dressed horses in striped coats, and watched.",
+          "pixabay_id": 249461
+        },
+        {
+          "query": "",
+          "start": 1,
+          "move": "out",
+          "text": "Bad landings",
+          "say": "Flies came close, but far fewer managed to land.",
+          "pixabay_id": 249461,
+          "card": {
+            "big": "Under 25%",
+            "small": "of the landings seen on horses"
+          }
+        },
+        {
+          "query": "",
+          "start": 3,
+          "move": "in",
+          "text": "Impala do without",
+          "say": "The impala in front must simply flick them away.",
+          "pixabay_id": 249461,
+          "loop": true
+        }
+      ],
+      "caption": "Why do zebras have stripes? One of the best answers so far is flies.\n\nIn a 2019 study in Britain, researchers watched horseflies around zebras and horses. The flies came near both, but landed on zebras less than a quarter as often. When horses wore striped coats, flies landed less on the striped parts too. The stripes seem to upset a fly's landing at the last moment. Scientists are still working out exactly how.\n\nWhat did you think the stripes were for?\n\nField note: at 0:00 impala rams feed in front while the striped backs of the zebras fill the row behind.\n\n#Zebra #Impala #AfricanWildlife #ScienceFacts",
+      "first_comment": "Zebra and impala often feed near each other in the Sabi Sands. Affiliate link: safari.com/sabi-sand?a=GM26"
+    },
+    {
+      "code": "R4",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "No Bones About It: Inside an Elephant's Trunk",
+      "beats": [
+        {
+          "query": "",
+          "start": 3,
+          "move": "in",
+          "text": "Not one bone",
+          "say": "There is not one bone inside this trunk.",
+          "pixabay_id": 81786
+        },
+        {
+          "query": "",
+          "start": 0,
+          "move": "out",
+          "text": "Pure muscle",
+          "say": "It is a nose and a lip, joined into one long muscle.",
+          "pixabay_id": 81786,
+          "card": {
+            "big": "0 bones",
+            "small": "only muscle, skin, nerves and fat"
+          }
+        },
+        {
+          "query": "",
+          "start": 4,
+          "move": "left",
+          "text": "Strong and gentle",
+          "say": "It can lift a heavy branch, or pick up one leaf.",
+          "pixabay_id": 81786
+        },
+        {
+          "query": "",
+          "start": 2,
+          "move": "right",
+          "text": "A drinking trick",
+          "say": "It sucks up water, then sprays it into the mouth.",
+          "pixabay_id": 81786
+        },
+        {
+          "query": "",
+          "start": 0,
+          "move": "left",
+          "text": "And a shower",
+          "say": "And on a hot day, it makes a very good shower.",
+          "pixabay_id": 81786
+        },
+        {
+          "query": "",
+          "start": 3,
+          "move": "in",
+          "text": "All from a nose",
+          "say": "So many jobs. Not a single bone.",
+          "pixabay_id": 81786,
+          "loop": true
+        }
+      ],
+      "caption": "How does an elephant's trunk bend in every direction? It has no bones to stop it.\n\nThe trunk is a nose and upper lip grown together, and it is made of many thousands of tiny bundles of muscle. That lets it twist, stretch, squeeze and curl. The same trunk can pull down a branch or pick up something small. It is also used to smell, to drink, to touch a friend and to throw water over a hot back.\n\nIf you had a trunk for one day, what would you use it for?\n\nField note: at 0:00 an elephant throws up a big splash as it bathes close to the river bank.\n\n#Elephant #ElephantFacts #Wildlife #AnimalFacts",
+      "first_comment": "Elephants come down to drink and bathe at the rivers in Kruger National Park. Affiliate link: safari.com/kruger-national-park?a=GM26"
+    },
+    {
+      "code": "R5",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "Two Toes and Seventy Kilometres an Hour",
+      "beats": [
+        {
+          "query": "",
+          "start": 0,
+          "move": "in",
+          "text": "Count the toes",
+          "say": "This is the only bird with two toes.",
+          "pixabay_id": 307786
+        },
+        {
+          "query": "",
+          "start": 3,
+          "move": "left",
+          "text": "Less is more",
+          "say": "Most birds have three or four. Fewer toes suit a runner.",
+          "pixabay_id": 307786
+        },
+        {
+          "query": "",
+          "start": 6,
+          "move": "out",
+          "text": "Fast on land",
+          "say": "It cannot fly, but it can reach about seventy.",
+          "pixabay_id": 307786,
+          "card": {
+            "big": "70 km/h",
+            "small": "the fastest bird on land"
+          }
+        },
+        {
+          "query": "",
+          "start": 0,
+          "move": "right",
+          "text": "Wings still help",
+          "say": "Its wings help it balance when it turns at speed.",
+          "pixabay_id": 80296
+        },
+        {
+          "query": "",
+          "start": 3,
+          "move": "in",
+          "text": "Until then, lunch",
+          "say": "Until something chases it, there is time for lunch.",
+          "pixabay_id": 80296,
+          "loop": true
+        }
+      ],
+      "caption": "Which bird has only two toes? The ostrich, and it uses them well.\n\nMost birds have three or four toes on each foot. The ostrich has two, and the bigger one carries most of the weight, a little like a hoof. Add long legs and springy tendons and you get the fastest runner of all birds, at around 70 km/h. The wings are too small for flying, but they help it steer and balance.\n\nCould you outrun one on a bicycle?\n\nField note: at 0:00 a black and white male walks across stony ground, so you can follow each step.\n\n#Ostrich #AfricanWildlife #BirdFacts #SafariLife",
+      "first_comment": "Ostriches share the open country of the Serengeti with the big herds. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+    }
+  ]
+}
