@@ -100,8 +100,8 @@
     },
     {
      "query": "",
-     "drive_id": "wm:File:Black-footed albatross feeding (55329262558).webm",
-     "start": 0,
+     "drive_id": "wm:File:Schwarzfußalbatros (Phoebastria nigripes), Paarungstanz (Balz) im Midway Atoll National Wildlife Refuge.webm",
+     "start": 14,
      "move": "right",
      "text": "Finding the one",
      "say": "The right partner can be a partner for life."
@@ -262,7 +262,7 @@
     {
      "query": "",
      "drive_id": "wm:File:Porcupine caribou (Rangifer tarandus granti) in Alaska.ogv",
-     "start": 6,
+     "start": 9.5,
      "move": "in",
      "text": "Males only?",
      "say": "Antlers are only for males. Right?"
@@ -270,7 +270,7 @@
     {
      "query": "",
      "drive_id": "wm:File:Porcupine caribou (Rangifer tarandus granti) in Alaska.ogv",
-     "start": 9,
+     "start": 11.5,
      "move": "left",
      "text": "Not here",
      "say": "Not for caribou. Most of their females grow them too."
@@ -290,7 +290,7 @@
     {
      "query": "",
      "drive_id": "wm:File:Porcupine caribou (Rangifer tarandus granti) in Alaska.ogv",
-     "start": 18,
+     "start": 20,
      "move": "right",
      "text": "Holding on longer",
      "say": "Pregnant females often keep theirs through the winter."
@@ -298,7 +298,7 @@
     {
      "query": "",
      "drive_id": "wm:File:Porcupine caribou (Rangifer tarandus granti) in Alaska.ogv",
-     "start": 20,
+     "start": 22,
      "move": "left",
      "text": "Guarding the food",
      "say": "That helps them guard food they dig out of the snow."
@@ -306,7 +306,7 @@
     {
      "query": "",
      "drive_id": "wm:File:Porcupine caribou (Rangifer tarandus granti) in Alaska.ogv",
-     "start": 6,
+     "start": 9.5,
      "move": "in",
      "text": "So, males only?",
      "say": "So, only for males? Ask a caribou mother.",
