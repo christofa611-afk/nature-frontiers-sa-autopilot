@@ -1,0 +1,68 @@
+name: Wikimedia Commons footage
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["wm/requests/**", "plans_wm/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: commons
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install tools (ffmpeg, Pillow, Kokoro voice, Piper fallback)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core libimage-exiftool-perl espeak-ng
+          pip install -q pillow requests gdown pillow-heif
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch kokoro soundfile numpy || echo 'kokoro install failed, Piper fallback'
+          pip uninstall -y -q spacy-curated-transformers curated-transformers || true
+          curl -sSL -o piper.tgz https://github.com/rhasspy/piper/releases/download/2023.11.14-2/piper_linux_x86_64.tar.gz
+          tar -xzf piper.tgz
+          mkdir -p voices
+          curl -sSL -o voices/en_US-ljspeech-high.onnx https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/en/en_US/ljspeech/high/en_US-ljspeech-high.onnx
+          curl -sSL -o voices/en_US-ljspeech-high.onnx.json https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/en/en_US/ljspeech/high/en_US-ljspeech-high.onnx.json
+
+      - name: Build posts
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: |
+          python tools/commons.py search
+          python tools/commons.py build
+
+      - name: Publish built media as releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          shopt -s nullglob
+          for d in out/*/; do
+            date=$(basename "$d")
+            tag="posts-$date"
+            if gh release view "$tag" >/dev/null 2>&1; then
+              gh release upload "$tag" "$d"* --clobber
+            else
+              gh release create "$tag" "$d"* --title "Posts for $date" --notes "Built automatically from queue/$date.json"
+            fi
+          done
+
+      - name: Save build state
+        run: |
+          git config user.name "nf-autopilot"
+          git config user.email "nf-autopilot@users.noreply.github.com"
+          git add built wm
+          for f in data/used_media_wm.json data/usage_wm.json queue_wm; do if [ -e $f ]; then git add $f; fi; done
+          git diff --cached --quiet || (git commit -m "Commons footage results and built videos" && git pull --rebase -q origin main && git push)
