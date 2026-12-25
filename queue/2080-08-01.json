@@ -133,65 +133,65 @@
       "code": "R3",
       "type": "reel",
       "slot": "17:00",
-      "title": "Mongoose Files: Why Face a Cobra?",
+      "title": "Never Get Between These Two",
       "music": "tension",
       "beats": [
         {
           "query": "",
-          "pixabay_id": 339753,
-          "start": 21,
-          "move": "in",
-          "text": "SMALL BUT BOLD",
-          "say": "Why would anything this small face a cobra?"
-        },
-        {
-          "query": "",
-          "pixabay_id": 339753,
+          "pixabay_id": 139512,
           "start": 1,
-          "move": "left",
-          "text": "SPEED COMES FIRST",
-          "say": "Some mongooses do, and speed is their best protection."
+          "move": "in",
+          "text": "DO NOT STEP CLOSER",
+          "say": "Never stand between this face and those piglets."
         },
         {
           "query": "",
-          "pixabay_id": 339753,
-          "start": 22,
+          "pixabay_id": 90661,
+          "start": 3,
+          "move": "left",
+          "text": "THE REASON WHY",
+          "say": "Here is the reason. Small, striped and sleepy, and she guards them well."
+        },
+        {
+          "query": "",
+          "pixabay_id": 139512,
+          "start": 2,
           "move": "out",
-          "text": "HELP FROM INSIDE",
-          "say": "Their bodies resist part of the venom, but they are not fully immune.",
+          "text": "SHE WILL NOT WAIT",
+          "say": "A wild boar mother may rush at anything that comes too near.",
           "card": {
-            "big": "Resistant",
-            "small": "but not fully immune"
+            "big": "Protective",
+            "small": "one of the boldest forest mothers"
           }
         },
         {
           "query": "",
-          "pixabay_id": 339753,
-          "start": 32,
+          "pixabay_id": 139512,
+          "start": 1,
           "move": "right",
-          "text": "FUR LIKE ARMOUR",
-          "say": "Thick, raised fur makes it harder for the fangs to reach skin."
+          "text": "FIRST THE SIGNS",
+          "say": "She may huff first, and the hair along her back stands up."
         },
         {
           "query": "",
-          "pixabay_id": 339753,
-          "start": 28,
+          "pixabay_id": 90661,
+          "start": 1,
           "move": "in",
-          "text": "A NORMAL DAY",
-          "say": "Most days are quieter: insects, mice, eggs and fruit."
+          "text": "RAISED TOGETHER",
+          "say": "Mothers often live in groups and watch over the little ones together."
         },
         {
           "query": "",
-          "pixabay_id": 339753,
-          "start": 21,
+          "pixabay_id": 139512,
+          "start": 1,
           "move": "left",
-          "text": "CAREFUL FIRST",
-          "say": "So yes, it is brave. But it is careful first.",
+          "text": "LEAVE THE WAY OPEN",
+          "say": "So stop, step back slowly, and leave her a clear way out.",
           "loop": true
         }
       ],
-      "caption": "Mongoose vs cobra: why would such a small animal take the risk? Speed, thick fur and a little help from its own body.\n\nSome mongooses do take on venomous snakes. They dart in and out so quickly that a strike often misses, and their raised, bushy fur makes it harder for fangs to reach the skin. Their nerve cells also resist part of a cobra's venom, but they are not fully immune, so a bad bite is still dangerous. Most days are far less dramatic: insects, mice, eggs and fruit.\n\nBrave or careful: which word fits better?\n\nField note: at 0:01 the mongoose stands in the green grass and checks around it.\n\n#Mongoose #MongooseVsCobra #WildlifeFacts #AnimalBehaviour",
-      "first_comment": "Several kinds of mongoose live in the Sabi Sands, and most are busy looking for insects. Affiliate link: safari.com/sabi-sand?a=GM26"
+      "caption": "Why should you never walk between a wild boar mother and her piglets? Because she will not wait to find out what you want.\n\nA wild boar sow is one of the most protective mothers in the forest. If she thinks her piglets are in danger, she may huff, raise her bristles and rush forward. Mothers in a group, called a sounder, often keep their young together and watch over them side by side. If you ever meet a family like this, stop, leave the way open and move back slowly.\n\nWho was the most protective person in your family?\n\nField note: at 0:01 the big boar lies in the dark mud and faces straight into the camera.\n\n#WildBoar #AnimalMothers #ForestWildlife #WildlifeSafety",
+      "first_comment": "Africa's wild pigs guard their young too: warthog mothers raise their piglets in burrows in the Sabi Sands. Affiliate link: safari.com/sabi-sand?a=GM26"
     },
     {
       "code": "R4",
@@ -239,7 +239,7 @@
         {
           "query": "",
           "pixabay_id": 134761,
-          "start": 2,
+          "start": 0,
           "move": "in",
           "text": "CALM SIGNS",
           "say": "Slow flapping while it eats is usually calm. Still keep your distance."
