@@ -16,7 +16,7 @@
         },
         {
           "pixabay_id": 199372,
-          "start": 4,
+          "start": 14,
           "move": "in",
           "text": "Heads down, eating",
           "say": "For now, both keep their heads low and keep eating."
@@ -36,77 +36,20 @@
           "pixabay_id": 199372,
           "start": 9,
           "move": "right",
-          "text": "A calm signal",
-          "say": "One bear settles low, a calm way of saying no challenge."
+          "text": "A quick check",
+          "say": "One bear looks up, checks on its neighbour, and stays calm."
         },
         {
           "pixabay_id": 199372,
-          "start": 14,
+          "start": 13,
           "move": "out",
           "text": "Peace at the table",
-          "say": "So nobody backs down. They simply share, and the meal goes on.",
+          "say": "So nobody backs down. They share the spot and keep eating.",
           "loop": true
         }
       ],
       "caption": "Two brown bears, one feeding spot: who backs down?\n\nStandoff #6. These two brown bears feed side by side in a forest. Bears are big and strong, so most meetings between them are settled by size, posture and calm signals rather than a fight. Watch one bear lift its head for a moment, then go back to eating.\n\nHave you ever seen two big animals share one spot peacefully?\n\n#BrownBear #BearBehavior #WildlifeStandoff",
       "first_comment": "Bears do not live in Africa, but you can learn to read big animals up close on a multi-day tracking safari. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
-    },
-    {
-      "code": "R2",
-      "type": "reel",
-      "slot": "07:20",
-      "title": "Built to Survive: The Chamois Stare",
-      "beats": [
-        {
-          "pixabay_id": 188861,
-          "start": 2,
-          "move": "none",
-          "text": "Why the stare?",
-          "say": "Why is this chamois staring straight at us?"
-        },
-        {
-          "pixabay_id": 188861,
-          "start": 5,
-          "move": "in",
-          "text": "Danger check",
-          "say": "Chamois spend a lot of time just watching for danger."
-        },
-        {
-          "pixabay_id": 188861,
-          "start": 11,
-          "move": "none",
-          "text": "A whistle warning",
-          "say": "When worried, a chamois gives a sharp, hissing whistle.",
-          "card": {
-            "big": "Alarm",
-            "small": "When worried, a chamois gives a sharp, hissing whistle"
-          }
-        },
-        {
-          "pixabay_id": 188861,
-          "start": 16,
-          "move": "right",
-          "text": "That striped face",
-          "say": "Its face has bold dark stripes, easy to spot from far away."
-        },
-        {
-          "pixabay_id": 188861,
-          "start": 22,
-          "move": "out",
-          "text": "Mountain grazer",
-          "say": "It lives on steep mountain slopes, but meadows mean easy grass."
-        },
-        {
-          "pixabay_id": 188861,
-          "start": 26,
-          "move": "left",
-          "text": "Eat a little, look a lot",
-          "say": "So the stare is a safety check. Eat a little, look a lot.",
-          "loop": true
-        }
-      ],
-      "caption": "Why do chamois stare? It is how they check for danger.\n\nThis chamois stands at the edge of an autumn meadow and keeps turning back to look. Chamois live in the mountains of Europe and spend much of their time watching for predators. When one is alarmed it can give a sharp, hissing whistle that warns others nearby.\n\nHave you ever been stared down by a wild animal?\n\n#Chamois #AlpineWildlife #AnimalBehavior #BuiltToSurvive",
-      "first_comment": "Africa's open plains have their own watchful grazers, from gazelles to topi, on the Serengeti. Affiliate link: safari.com/destinations/serengeti?a=GM26"
     },
     {
       "code": "R3",
@@ -201,21 +144,21 @@
           "start": 3,
           "move": "right",
           "text": "Drinking together",
-          "say": "At the waterhole, adults drink while the calves stay close."
+          "say": "At the waterhole, big adults stand close together as they drink."
         },
         {
           "pixabay_id": 134765,
           "start": 2,
           "move": "left",
-          "text": "Little ones inside",
-          "say": "On the move, the calves walk tucked between the grown-ups."
+          "text": "Little ones walking",
+          "say": "Along the river, the young ones walk with the family."
         },
         {
           "pixabay_id": 134765,
           "start": 6,
           "move": "out",
-          "text": "Safety in numbers",
-          "say": "So the babies are hidden in plain sight, inside a wall of family.",
+          "text": "Never alone",
+          "say": "Never alone, never far: that is how a herd keeps babies safe.",
           "loop": true
         }
       ],
