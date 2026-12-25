@@ -1,0 +1,320 @@
+{
+  "date": "2080-01-01",
+  "posts": [
+    {
+      "code": "R1",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "Standoff: What Are a Hippo's Tusks Really For?",
+      "beats": [
+        {
+          "query": "hippo yawn river",
+          "pixabay_id": 388016,
+          "start": 3,
+          "move": "in",
+          "text": "Not for eating",
+          "say": "These huge tusks are not for eating."
+        },
+        {
+          "query": "hippo yawn river",
+          "pixabay_id": 82210,
+          "start": 8,
+          "move": "left",
+          "text": "A quiet grazer",
+          "say": "A hippo eats grass, and it cuts it with its wide lips."
+        },
+        {
+          "query": "hippo yawn river",
+          "pixabay_id": 82210,
+          "start": 12,
+          "move": "out",
+          "text": "A big appetite",
+          "say": "In one night it can eat about forty kilograms.",
+          "card": {
+            "big": "40 kg",
+            "small": "of grass in one night, roughly"
+          }
+        },
+        {
+          "query": "hippo yawn river",
+          "pixabay_id": 388016,
+          "start": 1,
+          "move": "right",
+          "text": "So why the tusks?",
+          "say": "So why carry teeth like these at all?"
+        },
+        {
+          "query": "hippo yawn river",
+          "pixabay_id": 388016,
+          "start": 3,
+          "move": "in",
+          "text": "A clear message",
+          "say": "They are for rivals. This wide gape says: stay out of my water."
+        },
+        {
+          "query": "hippo yawn river",
+          "pixabay_id": 388016,
+          "start": 2,
+          "move": "out",
+          "text": "Give it room",
+          "say": "If you ever see this, you are too close. Back away.",
+          "loop": true
+        }
+      ],
+      "caption": "What are a hippo's tusks for? Not for eating grass. They are for other hippos.\n\nA hippo leaves the water at night and grazes with its wide, tough lips. The long lower tusks keep growing through its life and are used in contests between bulls. Often no contact is needed: a bull opens his mouth very wide to show his size, and the smaller one moves off. Hippos can be very dangerous to people, so never walk between a hippo and the water, and keep well away from river banks at dusk and after dark.\n\nWould you have guessed that it only wanted grass?\n\n#Hippo #AfricanWildlife #Standoff #AnimalFacts",
+      "first_comment": "Hippos live in the Sand River, right beside Singita Boulders. Affiliate link: safari.com/singita-boulders?a=GM26"
+    },
+    {
+      "code": "R2",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "Wild Rivals: Two Springbok and a Bored Zebra",
+      "beats": [
+        {
+          "query": "springbok fight",
+          "pixabay_id": 81467,
+          "start": 1,
+          "move": "in",
+          "text": "Heads down, horns locked",
+          "say": "Two springbok rams. One argument. No room for both."
+        },
+        {
+          "query": "springbok fight",
+          "pixabay_id": 81467,
+          "start": 3,
+          "move": "left",
+          "text": "Horns that hook",
+          "say": "Their horns curve inwards at the tips, so they hook together."
+        },
+        {
+          "query": "springbok fight",
+          "pixabay_id": 81467,
+          "start": 2,
+          "move": "out",
+          "text": "Rings for grip",
+          "say": "The thick rings help them grip, like the tread on a tyre.",
+          "card": {
+            "big": "Rings",
+            "small": "ridges that stop horns slipping"
+          }
+        },
+        {
+          "query": "springbok fight",
+          "pixabay_id": 81467,
+          "start": 5,
+          "move": "right",
+          "text": "A pushing match",
+          "say": "Now it is mostly pushing. The stronger ram wins the ground."
+        },
+        {
+          "query": "springbok fight",
+          "pixabay_id": 81467,
+          "start": 1,
+          "move": "in",
+          "text": "Why bother?",
+          "say": "A ram with good ground has a better chance with the ewes."
+        },
+        {
+          "query": "springbok fight",
+          "pixabay_id": 81467,
+          "start": 3,
+          "move": "out",
+          "text": "The audience is unmoved",
+          "say": "And the zebras behind them? Not interested at all.",
+          "loop": true
+        }
+      ],
+      "caption": "Why do springbok rams fight? For ground, and the ewes that come to graze on it.\n\nSpringbok are South Africa's national animal, and both rams and ewes carry horns, but the ram's are thicker with deep rings. When two rams of similar size meet, they lower their heads, lock horns and push in the dust. Most contests end when one ram has had enough and runs. A fight costs energy and takes attention away from predators, so keeping it short is a good plan for both.\n\nWho do you think will give way, the left ram or the right one?\n\n#Springbok #WildRivals #SouthAfrica #AfricanWildlife",
+      "first_comment": "Out on the open plains of the Serengeti, gazelle rams have shoving matches much like this one. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+    },
+    {
+      "code": "R3",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "Wild Rivals: The Stag Who Forgets to Eat",
+      "beats": [
+        {
+          "query": "red deer stag",
+          "pixabay_id": 133684,
+          "start": 4,
+          "move": "in",
+          "text": "Too busy for food",
+          "say": "This stag is too busy to eat."
+        },
+        {
+          "query": "red deer stag",
+          "pixabay_id": 133684,
+          "start": 8,
+          "move": "left",
+          "text": "His group",
+          "say": "These hinds are his group, but only while he can keep them."
+        },
+        {
+          "query": "red deer stag",
+          "pixabay_id": 133684,
+          "start": 5,
+          "move": "out",
+          "text": "All day, all night",
+          "say": "He roars, walks and chases off rivals, by day and by night."
+        },
+        {
+          "query": "red deer stag",
+          "pixabay_id": 133684,
+          "start": 10,
+          "move": "right",
+          "text": "It costs him",
+          "say": "By the end he may lose a fifth of his weight.",
+          "card": {
+            "big": "1 fifth",
+            "small": "of his weight can go in one season"
+          }
+        },
+        {
+          "query": "red deer stag",
+          "pixabay_id": 133684,
+          "start": 12,
+          "move": "in",
+          "text": "Then come the others",
+          "say": "Then a fresher stag may arrive, and take over."
+        },
+        {
+          "query": "red deer stag",
+          "pixabay_id": 133684,
+          "start": 4,
+          "move": "out",
+          "text": "A short reign",
+          "say": "So look at him now. This crown is hard to keep.",
+          "loop": true
+        }
+      ],
+      "caption": "What happens to a red deer stag in the rut? He almost stops eating.\n\nEvery autumn, strong stags gather a group of females, called hinds, and try to keep every other stag away. Roaring, parading and chasing take up so much time that a stag hardly feeds and can lose up to about a fifth of his body weight. That is why few stags hold a group for the whole season. When it ends, he must eat well before the cold months, already tired and thin.\n\nIs it worth it, do you think?\n\n#RedDeer #Stag #WildRivals #AnimalBehaviour",
+      "first_comment": "Africa has a noisy rut of its own: impala rams roar and snort through autumn in Kruger National Park. Affiliate link: safari.com/kruger-national-park?a=GM26"
+    },
+    {
+      "code": "R4",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "Wild Rivals: Why Boxing Kangaroos Look Away",
+      "beats": [
+        {
+          "query": "kangaroos boxing",
+          "pixabay_id": 277212,
+          "start": 8,
+          "move": "in",
+          "text": "Look at the heads",
+          "say": "They are fighting. So why look away?"
+        },
+        {
+          "query": "kangaroos boxing",
+          "pixabay_id": 277212,
+          "start": 14,
+          "move": "left",
+          "text": "Strong arms, sharp claws",
+          "say": "Kangaroos box with their arms, and those paws have sharp claws."
+        },
+        {
+          "query": "kangaroos boxing",
+          "pixabay_id": 277212,
+          "start": 10,
+          "move": "out",
+          "text": "Protect the face",
+          "say": "So each one leans its head back, away from the scratches.",
+          "card": {
+            "big": "Head back",
+            "small": "to keep eyes away from claws"
+          }
+        },
+        {
+          "query": "kangaroos boxing",
+          "pixabay_id": 277212,
+          "start": 16,
+          "move": "right",
+          "text": "Hold and push",
+          "say": "They grab, hold and push, trying to throw the other off balance."
+        },
+        {
+          "query": "kangaroos boxing",
+          "pixabay_id": 277212,
+          "start": 2,
+          "move": "in",
+          "text": "Often just practice",
+          "say": "Many bouts like this are only sparring, and nobody gets hurt."
+        },
+        {
+          "query": "kangaroos boxing",
+          "pixabay_id": 277212,
+          "start": 8,
+          "move": "out",
+          "text": "Eyes safe, arms busy",
+          "say": "So they are not being rude. They are saving their eyes.",
+          "loop": true
+        }
+      ],
+      "caption": "Why do boxing kangaroos lean their heads back? To keep their eyes away from the other one's claws.\n\nMale kangaroos wrestle with their arms to find out who is stronger. Their front paws carry sharp claws, so both animals tip their heads back and up while they grab and push. Young males often spar like this as practice, and it can end as calmly as it began. In serious contests they can lean on their strong tails and kick with both back feet, which is why people should always give kangaroos plenty of room.\n\nWho has the longer reach here?\n\n#Kangaroo #WildRivals #AustralianWildlife #AnimalBehaviour",
+      "first_comment": "More clever animal behaviour, explained simply, is in these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+    },
+    {
+      "code": "R5",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "Standoff: Small Bird, Very Strange Feet",
+      "beats": [
+        {
+          "query": "coot heron",
+          "pixabay_id": 142043,
+          "start": 6,
+          "move": "in",
+          "text": "Who is the boss?",
+          "say": "The small black bird is not backing down."
+        },
+        {
+          "query": "coot heron",
+          "pixabay_id": 142043,
+          "start": 1,
+          "move": "left",
+          "text": "A giant neighbour",
+          "say": "This grey heron has just landed beside a coot."
+        },
+        {
+          "query": "coot heron",
+          "pixabay_id": 142043,
+          "start": 4,
+          "move": "out",
+          "text": "Far bigger",
+          "say": "It is taller, with longer legs and a long, sharp bill."
+        },
+        {
+          "query": "coot heron",
+          "pixabay_id": 142043,
+          "start": 7,
+          "move": "right",
+          "text": "Wings up, voice up",
+          "say": "But a coot will splash, flap and shout to hold its place."
+        },
+        {
+          "query": "coot heron",
+          "pixabay_id": 142043,
+          "start": 9,
+          "move": "in",
+          "text": "Look at those feet",
+          "say": "Its secret is the feet: each toe has wide flaps, like paddles.",
+          "card": {
+            "big": "Paddles",
+            "small": "flaps of skin along every toe"
+          }
+        },
+        {
+          "query": "coot heron",
+          "pixabay_id": 142043,
+          "start": 6,
+          "move": "out",
+          "text": "Small but certain",
+          "say": "They push hard in water. And so does this small bird.",
+          "loop": true
+        }
+      ],
+      "caption": "Can a coot stand up to a heron? This one does, with a lot of noise and very unusual feet.\n\nThe Eurasian coot is a small black water bird with a white shield on its forehead. It is famous for having a big temper around its patch of water. Its toes are not webbed like a duck's. Each one has broad flaps of skin that open to push against the water and fold back on the return stroke. They also help it walk on soft mud and run across the water when it needs to take off.\n\nWhich bird would you not want as a neighbour?\n\n#Coot #GreyHeron #Standoff #WaterBirds",
+      "first_comment": "Herons and other water birds hunt along quiet pools in the Sabi Sands as well. Affiliate link: safari.com/sabi-sand?a=GM26"
+    }
+  ]
+}
