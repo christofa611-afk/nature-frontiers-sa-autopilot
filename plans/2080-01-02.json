@@ -5,65 +5,65 @@
    "code": "R1",
    "type": "reel",
    "slot": "17:00",
-   "title": "Why Cobra Venom Struggles With This Animal",
-   "music": "tension",
+   "title": "Dinner Goes Down With a Blink",
+   "music": "wonder",
    "beats": [
     {
      "query": "",
-     "pixabay_id": 339753,
+     "pixabay_id": 113403,
      "start": 1,
      "move": "in",
-     "text": "AND IT KNOWS SNAKES",
-     "say": "Cobra venom has a hard time with this animal."
+     "text": "WATCH THOSE EYES",
+     "say": "This animal swallows its food with its eyes."
     },
     {
      "query": "",
-     "pixabay_id": 339753,
-     "start": 3,
+     "pixabay_id": 113403,
+     "start": 2,
      "move": "none",
-     "text": "WHAT IS THE SECRET?",
-     "say": "So what is inside a mongoose that we do not have?"
+     "text": "YES, THE EYES",
+     "say": "How? Its eyes can sink down into its head."
     },
     {
      "query": "",
-     "pixabay_id": 339753,
-     "start": 21,
-     "move": "none",
-     "text": "THINK OF A LOCK",
-     "say": "Cobra venom works like a key. It locks onto muscles and stops them.",
+     "pixabay_id": 113403,
+     "start": 1,
+     "move": "left",
+     "text": "A GENTLE PUSH",
+     "say": "There they press on the food and help it down the throat.",
      "card": {
-      "big": "Lock + key",
-      "small": "how cobra nerve venom works"
+      "big": "Eye push",
+      "small": "a frog's strange way to swallow"
      }
     },
     {
      "query": "",
-     "pixabay_id": 339753,
-     "start": 27,
-     "move": "in",
-     "text": "THE KEY DOES NOT FIT",
-     "say": "In a mongoose the lock has a slightly different shape."
-    },
-    {
-     "query": "",
-     "pixabay_id": 339753,
-     "start": 31,
+     "pixabay_id": 113403,
+     "start": 3,
      "move": "none",
-     "text": "NOT A SUPERHERO",
-     "say": "That helps a lot. It does not make a mongoose safe from everything."
+     "text": "NO TIME TO CHEW",
+     "say": "Frogs do not chew. They mostly swallow a meal whole."
     },
     {
      "query": "",
-     "pixabay_id": 339753,
+     "pixabay_id": 113403,
+     "start": 2,
+     "move": "right",
+     "text": "SO WHY THE BLINK?",
+     "say": "So when a frog blinks at dinner, it is hard at work."
+    },
+    {
+     "query": "",
+     "pixabay_id": 113403,
      "start": 1,
      "move": "in",
-     "text": "SMALL, NOT HELPLESS",
-     "say": "Look again: small body, very unusual lock.",
+     "text": "LOOK AGAIN",
+     "say": "Next time you see those big eyes, remember their second job.",
      "loop": true
     }
    ],
-   "caption": "Why does cobra venom struggle with a mongoose? The answer is a lock and a key.\n\nThe nerve venom of a cobra works by locking onto the places where nerves talk to muscles. In a mongoose, those places are built a little differently, so the venom cannot hold on well. Scientists found this by comparing the tiny receptors on its muscles with those of other animals. It is a big help, but not magic: a mongoose still depends on speed and good timing, and a bite can still hurt it.\n\nWhich small animal do you respect the most?\n\n#Mongoose #SnakeFacts #WildlifeFacts #SurvivalSkills",
-   "first_comment": "Several kinds of mongoose live in the Sabi Sands, often seen hunting for insects in daylight. Affiliate link: safari.com/sabi-sand?a=GM26"
+   "caption": "Can a frog really swallow with its eyes? Yes, the eyes help to push the food down.\n\nA frog cannot chew its food into small pieces, so it swallows most meals whole. As it swallows, its eyes sink down into its head and press against the roof of the mouth. Scientists filmed this with X-rays and saw the eyes helping to move food towards the throat. That is why a frog often seems to blink hard while it is eating.\n\nWhich animal has the strangest table manners?\n\n#TreeFrog #FrogFacts #Amphibians #StrangeNature",
+   "first_comment": "More of nature's strangest tricks, explained simply, are in these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
   },
   {
    "code": "R2",
@@ -197,65 +197,65 @@
    "code": "R4",
    "type": "reel",
    "slot": "17:00",
-   "title": "It Can See You in the Dark",
+   "title": "Do Not Stare Back at This Face",
    "music": "tension",
    "beats": [
     {
      "query": "",
-     "pixabay_id": 379274,
+     "pixabay_id": 167329,
      "start": 1,
      "move": "none",
-     "text": "EVEN AT NIGHT",
-     "say": "This snake can sense the heat of your body."
+     "text": "LOOK AWAY FIRST",
+     "say": "Never stare into the eyes of a wild monkey."
     },
     {
      "query": "",
-     "pixabay_id": 379274,
-     "start": 4,
+     "pixabay_id": 167329,
+     "start": 1,
      "move": "in",
-     "text": "LOOK AT THE FACE",
-     "say": "Between each eye and nostril sits a small, deep pit."
+     "text": "IT READS YOUR FACE",
+     "say": "To you it is only a look. To many monkeys it is a threat."
     },
     {
      "query": "",
-     "pixabay_id": 379273,
-     "start": 2,
+     "pixabay_id": 167329,
+     "start": 1,
      "move": "none",
-     "text": "A HEAT SENSOR",
-     "say": "It feels tiny changes in warmth, without touching anything.",
+     "text": "AND YOUR SMILE?",
+     "say": "A big smile shows your teeth, and that can be misread too.",
      "card": {
-      "big": "Heat pits",
-      "small": "two sensors on a rattlesnake's face"
+      "big": "No staring",
+      "small": "it can look like a challenge"
      }
     },
     {
      "query": "",
-     "pixabay_id": 379274,
-     "start": 7,
+     "pixabay_id": 167329,
+     "start": 1,
      "move": "left",
-     "text": "TWO PICTURES IN ONE",
-     "say": "The brain joins the heat picture with what the eyes see."
+     "text": "WHAT TO DO",
+     "say": "So look to the side, stay calm, and move back slowly."
     },
     {
      "query": "",
-     "pixabay_id": 379273,
-     "start": 4,
-     "move": "in",
-     "text": "WAITING IN THE LEAVES",
-     "say": "So it can wait for a warm mouse in complete darkness."
-    },
-    {
-     "query": "",
-     "pixabay_id": 379274,
+     "pixabay_id": 167329,
      "start": 1,
      "move": "none",
-     "text": "IT KNOWS YOU ARE THERE",
-     "say": "You may not see it. Stop, and give it space.",
+     "text": "KEEP FOOD HIDDEN",
+     "say": "Never feed one, and keep your snacks closed and out of sight."
+    },
+    {
+     "query": "",
+     "pixabay_id": 167329,
+     "start": 1,
+     "move": "in",
+     "text": "NOW LOOK AWAY",
+     "say": "So who looked away first? With a monkey, let it be you.",
      "loop": true
     }
    ],
-   "caption": "How does a rattlesnake find its food in the dark? It can sense heat.\n\nRattlesnakes belong to a group called pit vipers. Between each eye and nostril is a small pit with a very thin skin inside, and that skin reacts to tiny changes in warmth. The brain puts this heat picture together with the picture from the eyes. A warm mouse stands out, even when there is no light. If you ever see any snake, stop, keep well back and let it move away on its own.\n\nDid you spot it among the leaves straight away?\n\n#Rattlesnake #PitViper #SnakeFacts #AnimalSenses",
-   "first_comment": "Animals sense the world in ways we cannot, and these quick visual guides explain more of them. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+   "caption": "Why should you never stare at a wild monkey? Because a long look can feel like a challenge.\n\nThis is a Japanese macaque, but the advice is useful in South Africa too, where baboons and vervet monkeys live close to people. Many monkeys use a hard stare to warn each other, and showing teeth can be misunderstood. Look to the side, keep calm, move back slowly and always leave it a way out. Never feed wild monkeys: they learn quickly to come back for more, and that ends badly for them.\n\nHave you ever had a monkey look at your lunch?\n\n#JapaneseMacaque #MonkeyBehaviour #WildlifeSafety #AnimalFacts",
+   "first_comment": "Baboons and vervet monkeys are a common sight along the Sand River near Singita Boulders, best enjoyed from a distance. Affiliate link: safari.com/singita-boulders?a=GM26"
   },
   {
    "code": "R5",
