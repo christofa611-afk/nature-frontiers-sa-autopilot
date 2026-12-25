@@ -1,0 +1,320 @@
+{
+  "date": "2081-01-01",
+  "posts": [
+    {
+      "code": "R1",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "Built to Survive: The Calf That Must Keep Up",
+      "beats": [
+        {
+          "query": "",
+          "drive_id": "wm:File:Moose calf walking.webm",
+          "start": 0,
+          "move": "in",
+          "text": "All legs",
+          "say": "This calf seems to be all legs."
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Bull moose on Seedskadee National Wildlife Refuge (37881467065).webm",
+          "start": 2,
+          "move": "left",
+          "text": "A very tall family",
+          "say": "It belongs to the tallest deer on Earth, the moose."
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Bull moose on Seedskadee National Wildlife Refuge (37881467065).webm",
+          "start": 10,
+          "move": "out",
+          "text": "Taller than a man",
+          "say": "At the shoulder, a big bull can stand two metres tall.",
+          "card": {
+            "big": "2 metres",
+            "small": "tall at a big bull's shoulder"
+          }
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Moose calf walking.webm",
+          "start": 0,
+          "move": "right",
+          "text": "No time to waste",
+          "say": "Within days, a calf can run beside its mother."
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Moose at Seedskadee National Wildlife Refuge (44827612214).webm",
+          "start": 3,
+          "move": "left",
+          "text": "Wolves and bears",
+          "say": "It has to. Wolves and bears share the same forests."
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Moose calf walking.webm",
+          "start": 0,
+          "move": "in",
+          "text": "Legs first",
+          "say": "So the legs come first. The rest can catch up.",
+          "loop": true
+        }
+      ],
+      "caption": "Why do moose calves have such long legs? Because they need them almost at once.\n\nThe moose is the largest member of the deer family, and a big bull can stand about 2 metres tall at the shoulder. A calf starts life on long, wobbly legs, but within days it can run beside its mother. That matters in country with wolves and bears. For most of its first year it stays close to her, and she will defend it fiercely, so anyone who meets a calf should back away and give the mother lots of room.\n\nWould you say cute or clumsy?\n\nField note: at 0:00 the calf walks straight towards the camera on its long front legs.\n\n#Moose #MooseCalf #AnimalFacts #BuiltToSurvive",
+      "first_comment": "Africa's largest antelope, the eland, is another gentle giant, and it lives on the Serengeti plains. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+    },
+    {
+      "code": "R2",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "The Bird That Learns to Dance",
+      "beats": [
+        {
+          "query": "",
+          "drive_id": "wm:File:Schwarzfu\u00dfalbatros (Phoebastria nigripes), Paarungstanz (Balz) im Midway Atoll National Wildlife Refuge.webm",
+          "start": 0,
+          "move": "in",
+          "text": "Not a fight",
+          "say": "These two birds are not fighting. They are dancing."
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Schwarzfu\u00dfalbatros (Phoebastria nigripes), Paarungstanz (Balz) im Midway Atoll National Wildlife Refuge.webm",
+          "start": 4,
+          "move": "left",
+          "text": "Every move counts",
+          "say": "They bow, clap their beaks and point at the sky."
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Schwarzfu\u00dfalbatros (Phoebastria nigripes), Paarungstanz (Balz) im Midway Atoll National Wildlife Refuge.webm",
+          "start": 12,
+          "move": "out",
+          "text": "Practice for years",
+          "say": "Young albatrosses can practise these moves for years.",
+          "card": {
+            "big": "For years",
+            "small": "young birds practise the dance"
+          }
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Black-footed albatross feeding (55329262558).webm",
+          "start": 0,
+          "move": "right",
+          "text": "Finding the one",
+          "say": "The right partner can be a partner for life."
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Black-footed albatross feeding (55329262558).webm",
+          "start": 12,
+          "move": "out",
+          "text": "One chick",
+          "say": "Together, they raise just one chick at a time."
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Schwarzfu\u00dfalbatros (Phoebastria nigripes), Paarungstanz (Balz) im Midway Atoll National Wildlife Refuge.webm",
+          "start": 8,
+          "move": "in",
+          "text": "Worth the wait",
+          "say": "So it pays to choose your dance partner well.",
+          "loop": true
+        }
+      ],
+      "caption": "Why do albatrosses dance? To choose a partner they may keep for life.\n\nThese are black-footed albatrosses, seabirds of the North Pacific. Courting birds bow, clap their beaks, tuck their heads under a wing and point at the sky. Young birds may practise for several years before they settle with a mate. A pair raises only one chick at a time, and both parents fly far out to sea to find its food, so good teamwork matters.\n\nWho is the better dancer here, left or right?\n\nField note: at 0:02 the two birds stand face to face, with other albatrosses resting behind them.\n\n#Albatross #SeaBirds #AnimalBehaviour #BirdFacts",
+      "first_comment": "More surprising animal behaviour, explained simply, is in these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+    },
+    {
+      "code": "R3",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "Built to Survive: The Nest That Weighed Two Tonnes",
+      "beats": [
+        {
+          "query": "",
+          "drive_id": "wm:File:Bald Eagles (18731656064).webm",
+          "start": 4,
+          "move": "in",
+          "text": "Look at this nest",
+          "say": "This may be the biggest nest you ever see."
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Bald Eagles (18731656064).webm",
+          "start": 0,
+          "move": "left",
+          "text": "Built by eagles",
+          "say": "It belongs to a bald eagle."
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Bald Eagles (18731656064).webm",
+          "start": 7,
+          "move": "out",
+          "text": "Bigger every year",
+          "say": "Pairs often come back and add more sticks each year."
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Bald Eagles (18731656064).webm",
+          "start": 8,
+          "move": "right",
+          "text": "Two tonnes",
+          "say": "One old nest in Florida weighed more than two tonnes.",
+          "card": {
+            "big": "2 tonnes",
+            "small": "the biggest eagle nest on record"
+          }
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Bald Eagles (18731656064).webm",
+          "start": 14,
+          "move": "left",
+          "text": "Strong trees only",
+          "say": "So they need a strong tree with a clear view."
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Bald Eagles (18731656064).webm",
+          "start": 4,
+          "move": "in",
+          "text": "A family home",
+          "say": "Not just a nest. A family home for years.",
+          "loop": true
+        }
+      ],
+      "caption": "How big can a bird's nest get? One bald eagle nest in Florida was recorded at more than two tonnes.\n\nBald eagle pairs often return to the same nest and add fresh sticks every year, so it keeps growing. That record nest was almost 3 metres wide and about 6 metres deep. Most are smaller, but they still need a strong tree, usually near water where the eagles can catch fish. In the end, some nests grow so heavy that the branch or the tree gives way.\n\nHow long do you think this one took to build?\n\nField note: at 0:00 the eagle's white head shows just above the edge of the stick nest.\n\n#BaldEagle #BirdsOfPrey #EagleNest #BuiltToSurvive",
+      "first_comment": "Africa's fish eagles build big stick nests near water too, and Kruger National Park is a good place to look. Affiliate link: safari.com/kruger-national-park?a=GM26"
+    },
+    {
+      "code": "R4",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "The Comeback: Fewer Than 70 Swans",
+      "beats": [
+        {
+          "query": "",
+          "drive_id": "wm:File:Trumpeter swan family group on Seedskadee National Wildlife Refuge (26473603169).webm",
+          "start": 0,
+          "move": "in",
+          "text": "Almost gone",
+          "say": "These swans were almost gone."
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Trumpeter swan family group on Seedskadee National Wildlife Refuge (26473603169).webm",
+          "start": 6,
+          "move": "left",
+          "text": "Hunted for feathers",
+          "say": "People hunted them for their feathers and skins."
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Trumpeter swan family group on Seedskadee National Wildlife Refuge (26473603169).webm",
+          "start": 12,
+          "move": "out",
+          "text": "Fewer than seventy",
+          "say": "By the 1930s, fewer than seventy were known south of Canada.",
+          "card": {
+            "big": "Under 70",
+            "small": "known south of Canada in the 1930s"
+          }
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Trumpeter swan family group on Seedskadee National Wildlife Refuge (26473603169).webm",
+          "start": 18,
+          "move": "right",
+          "text": "Protected at last",
+          "say": "Then hunting stopped, and wetlands were protected."
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Trumpeter swan family group on Seedskadee National Wildlife Refuge (26473603169).webm",
+          "start": 22,
+          "move": "left",
+          "text": "A family again",
+          "say": "Now there are thousands again, raising grey young ones."
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Trumpeter swan family group on Seedskadee National Wildlife Refuge (26473603169).webm",
+          "start": 0,
+          "move": "in",
+          "text": "Still here",
+          "say": "Almost gone. But not quite.",
+          "loop": true
+        }
+      ],
+      "caption": "Can a species come back from almost nothing? The trumpeter swan did.\n\nThis is the heaviest wild waterbird native to North America. It was hunted so heavily for its feathers and skins that by the 1930s fewer than 70 were known south of Canada. Protection, safe wetlands and careful work to bring the birds back gave them a second chance, and there are tens of thousands today. The greyish birds in this group are the young ones, still growing their white feathers.\n\nWhich animal's comeback would you most like to see?\n\nField note: at 0:02 a white adult is preening in front while greyish young swans rest behind it.\n\n#TrumpeterSwan #Conservation #WildlifeComeback #BirdFacts",
+      "first_comment": "Southern Africa has comeback stories of its own, like the white rhinos that guests may see around Londolozi. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+    },
+    {
+      "code": "R5",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "Built to Survive: The Deer Where Mothers Wear Antlers",
+      "beats": [
+        {
+          "query": "",
+          "drive_id": "wm:File:Porcupine caribou (Rangifer tarandus granti) in Alaska.ogv",
+          "start": 6,
+          "move": "in",
+          "text": "Males only?",
+          "say": "Antlers are only for males. Right?"
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Porcupine caribou (Rangifer tarandus granti) in Alaska.ogv",
+          "start": 9,
+          "move": "left",
+          "text": "Not here",
+          "say": "Not for caribou. Most of their females grow them too."
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Porcupine caribou (Rangifer tarandus granti) in Alaska.ogv",
+          "start": 14,
+          "move": "out",
+          "text": "One of a kind",
+          "say": "No other kind of deer does this.",
+          "card": {
+            "big": "Only one",
+            "small": "deer where most females have antlers"
+          }
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Porcupine caribou (Rangifer tarandus granti) in Alaska.ogv",
+          "start": 18,
+          "move": "right",
+          "text": "Holding on longer",
+          "say": "Pregnant females often keep theirs through the winter."
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Porcupine caribou (Rangifer tarandus granti) in Alaska.ogv",
+          "start": 20,
+          "move": "left",
+          "text": "Guarding the food",
+          "say": "That helps them guard food they dig out of the snow."
+        },
+        {
+          "query": "",
+          "drive_id": "wm:File:Porcupine caribou (Rangifer tarandus granti) in Alaska.ogv",
+          "start": 6,
+          "move": "in",
+          "text": "So, males only?",
+          "say": "So, only for males? Ask a caribou mother.",
+          "loop": true
+        }
+      ],
+      "caption": "Do female deer have antlers? In most species, no. In caribou, most of them do.\n\nCaribou, which are called reindeer in Europe, are the only deer where females regularly grow antlers. Big bulls drop theirs after the autumn mating season, but many pregnant females keep theirs until spring. That can help them defend the patches of food they dig out of the snow, just when they are feeding for two. The animals in this clip are big-antlered caribou in Alaska.\n\nDid you know this about reindeer?\n\nField note: at 0:02 a caribou with very wide antlers stands on the rocky slope and looks round.\n\n#Caribou #Reindeer #AnimalFacts #BuiltToSurvive",
+      "first_comment": "In Africa's buffalo herds the females carry horns too, and you can see them in the Sabi Sands. Affiliate link: safari.com/sabi-sand?a=GM26"
+    }
+  ]
+}
