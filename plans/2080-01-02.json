@@ -1,0 +1,325 @@
+{
+ "date": "2080-01-02",
+ "posts": [
+  {
+   "code": "R1",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "Why Cobra Venom Struggles With This Animal",
+   "music": "tension",
+   "beats": [
+    {
+     "query": "",
+     "pixabay_id": 339753,
+     "start": 1,
+     "move": "in",
+     "text": "AND IT KNOWS SNAKES",
+     "say": "Cobra venom has a hard time with this animal."
+    },
+    {
+     "query": "",
+     "pixabay_id": 339753,
+     "start": 3,
+     "move": "none",
+     "text": "WHAT IS THE SECRET?",
+     "say": "So what is inside a mongoose that we do not have?"
+    },
+    {
+     "query": "",
+     "pixabay_id": 339753,
+     "start": 21,
+     "move": "none",
+     "text": "THINK OF A LOCK",
+     "say": "Cobra venom works like a key. It locks onto muscles and stops them.",
+     "card": {
+      "big": "Lock + key",
+      "small": "how cobra nerve venom works"
+     }
+    },
+    {
+     "query": "",
+     "pixabay_id": 339753,
+     "start": 27,
+     "move": "in",
+     "text": "THE KEY DOES NOT FIT",
+     "say": "In a mongoose the lock has a slightly different shape."
+    },
+    {
+     "query": "",
+     "pixabay_id": 339753,
+     "start": 31,
+     "move": "none",
+     "text": "NOT A SUPERHERO",
+     "say": "That helps a lot. It does not make a mongoose safe from everything."
+    },
+    {
+     "query": "",
+     "pixabay_id": 339753,
+     "start": 1,
+     "move": "in",
+     "text": "SMALL, NOT HELPLESS",
+     "say": "Look again: small body, very unusual lock.",
+     "loop": true
+    }
+   ],
+   "caption": "Why does cobra venom struggle with a mongoose? The answer is a lock and a key.\n\nThe nerve venom of a cobra works by locking onto the places where nerves talk to muscles. In a mongoose, those places are built a little differently, so the venom cannot hold on well. Scientists found this by comparing the tiny receptors on its muscles with those of other animals. It is a big help, but not magic: a mongoose still depends on speed and good timing, and a bite can still hurt it.\n\nWhich small animal do you respect the most?\n\n#Mongoose #SnakeFacts #WildlifeFacts #SurvivalSkills",
+   "first_comment": "Several kinds of mongoose live in the Sabi Sands, often seen hunting for insects in daylight. Affiliate link: safari.com/sabi-sand?a=GM26"
+  },
+  {
+   "code": "R2",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "The Gentle Antelope That Roars",
+   "music": "tension",
+   "beats": [
+    {
+     "query": "",
+     "pixabay_id": 210875,
+     "start": 1,
+     "move": "in",
+     "text": "WAIT FOR AUTUMN",
+     "say": "You would never guess this animal can roar."
+    },
+    {
+     "query": "",
+     "pixabay_id": 210875,
+     "start": 4,
+     "move": "none",
+     "text": "NOT A LION",
+     "say": "Visitors hear it at night and think a big cat is near."
+    },
+    {
+     "query": "",
+     "pixabay_id": 210875,
+     "start": 6,
+     "move": "out",
+     "text": "IT IS HIM",
+     "say": "It is an impala ram, telling every rival to keep out.",
+     "card": {
+      "big": "The rut",
+      "small": "when impala rams roar and clash"
+     }
+    },
+    {
+     "query": "",
+     "pixabay_id": 210875,
+     "start": 9,
+     "move": "right",
+     "text": "A TIRING JOB",
+     "say": "He chases, roars and guards, with little time left to eat."
+    },
+    {
+     "query": "",
+     "pixabay_id": 210875,
+     "start": 11,
+     "move": "in",
+     "text": "WHAT THE HORNS DO",
+     "say": "If noise is not enough, two rams lock those curved horns."
+    },
+    {
+     "query": "",
+     "pixabay_id": 210875,
+     "start": 1,
+     "move": "left",
+     "text": "QUIET FOR NOW",
+     "say": "So remember this quiet drink. In autumn, he gets loud.",
+     "loop": true
+    }
+   ],
+   "caption": "Can an impala really roar? Yes, and it surprises almost everyone who hears it for the first time.\n\nFor most of the year impala rams are quiet. In the southern African autumn the rut begins, and rams start to snort, grunt and roar to warn rivals and gather ewes. The sound is so deep that some visitors think a big cat is walking past. The work is tiring too, because a ram that is always chasing and calling has little time to feed.\n\nWhat animal sound has surprised you most?\n\n#Impala #ImpalaRut #AfricanWildlife #BushSounds",
+   "first_comment": "Autumn evenings in Kruger National Park are a good time to listen for roaring impala rams. Affiliate link: safari.com/kruger-national-park?a=GM26"
+  },
+  {
+   "code": "R3",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "The Teeth That Never Stop Growing",
+   "music": "playful",
+   "beats": [
+    {
+     "query": "",
+     "pixabay_id": 3904,
+     "start": 1,
+     "move": "in",
+     "text": "LOOK AT THE TEETH",
+     "say": "If it stops chewing, this animal is in trouble."
+    },
+    {
+     "query": "",
+     "pixabay_id": 3904,
+     "start": 3,
+     "move": "left",
+     "text": "HERE IS WHY",
+     "say": "Its front teeth never stop growing. Not for one day."
+    },
+    {
+     "query": "",
+     "pixabay_id": 3904,
+     "start": 4,
+     "move": "out",
+     "text": "ALL ITS LIFE",
+     "say": "Every nut and every bit of bark grinds them down again.",
+     "card": {
+      "big": "Non-stop",
+      "small": "front teeth that grow for life"
+     }
+    },
+    {
+     "query": "",
+     "pixabay_id": 3904,
+     "start": 2,
+     "move": "right",
+     "text": "SHARP BY DESIGN",
+     "say": "The front is hard and the back is softer, so they stay sharp."
+    },
+    {
+     "query": "",
+     "pixabay_id": 3904,
+     "start": 3,
+     "move": "in",
+     "text": "TOO LONG IS BAD",
+     "say": "If teeth do not meet well, they grow too long to eat with."
+    },
+    {
+     "query": "",
+     "pixabay_id": 3904,
+     "start": 1,
+     "move": "left",
+     "text": "BACK TO WORK",
+     "say": "So this is not just lunch. It is also the dentist.",
+     "loop": true
+    }
+   ],
+   "caption": "Why do squirrels chew all the time? Because their front teeth never stop growing.\n\nLike all rodents, a red squirrel has four front teeth that keep growing for its whole life. Nuts, cones and bark wear them down at about the same speed. The front of each tooth is very hard and the back is softer, so the back wears away first and leaves an edge like a chisel. If the teeth do not meet properly, they can grow too long, and then eating becomes very difficult.\n\nWould you like teeth that sharpen themselves?\n\n#RedSquirrel #AnimalTeeth #ForestWildlife #NatureFacts",
+   "first_comment": "Africa's rodents, from tree squirrels to porcupines, have front teeth that grow for life as well. More simple animal guides are here. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+  },
+  {
+   "code": "R4",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "It Can See You in the Dark",
+   "music": "tension",
+   "beats": [
+    {
+     "query": "",
+     "pixabay_id": 379274,
+     "start": 1,
+     "move": "none",
+     "text": "EVEN AT NIGHT",
+     "say": "This snake can sense the heat of your body."
+    },
+    {
+     "query": "",
+     "pixabay_id": 379274,
+     "start": 4,
+     "move": "in",
+     "text": "LOOK AT THE FACE",
+     "say": "Between each eye and nostril sits a small, deep pit."
+    },
+    {
+     "query": "",
+     "pixabay_id": 379273,
+     "start": 2,
+     "move": "none",
+     "text": "A HEAT SENSOR",
+     "say": "It feels tiny changes in warmth, without touching anything.",
+     "card": {
+      "big": "Heat pits",
+      "small": "two sensors on a rattlesnake's face"
+     }
+    },
+    {
+     "query": "",
+     "pixabay_id": 379274,
+     "start": 7,
+     "move": "left",
+     "text": "TWO PICTURES IN ONE",
+     "say": "The brain joins the heat picture with what the eyes see."
+    },
+    {
+     "query": "",
+     "pixabay_id": 379273,
+     "start": 4,
+     "move": "in",
+     "text": "WAITING IN THE LEAVES",
+     "say": "So it can wait for a warm mouse in complete darkness."
+    },
+    {
+     "query": "",
+     "pixabay_id": 379274,
+     "start": 1,
+     "move": "none",
+     "text": "IT KNOWS YOU ARE THERE",
+     "say": "You may not see it. Stop, and give it space.",
+     "loop": true
+    }
+   ],
+   "caption": "How does a rattlesnake find its food in the dark? It can sense heat.\n\nRattlesnakes belong to a group called pit vipers. Between each eye and nostril is a small pit with a very thin skin inside, and that skin reacts to tiny changes in warmth. The brain puts this heat picture together with the picture from the eyes. A warm mouse stands out, even when there is no light. If you ever see any snake, stop, keep well back and let it move away on its own.\n\nDid you spot it among the leaves straight away?\n\n#Rattlesnake #PitViper #SnakeFacts #AnimalSenses",
+   "first_comment": "Animals sense the world in ways we cannot, and these quick visual guides explain more of them. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+  },
+  {
+   "code": "R5",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "The Tiny Sound That Moves a Giant",
+   "music": "wonder",
+   "beats": [
+    {
+     "query": "",
+     "pixabay_id": 134761,
+     "start": 22,
+     "move": "in",
+     "text": "SOMETHING VERY SMALL",
+     "say": "A tiny sound can make this giant run."
+    },
+    {
+     "query": "",
+     "pixabay_id": 134761,
+     "start": 14,
+     "move": "none",
+     "text": "NOT A LION",
+     "say": "It is not a roar. It is the buzz of angry bees."
+    },
+    {
+     "query": "",
+     "pixabay_id": 81760,
+     "start": 1,
+     "move": "left",
+     "text": "THICK SKIN, SOFT SPOTS",
+     "say": "Bees can sting around the eyes and inside the trunk."
+    },
+    {
+     "query": "",
+     "pixabay_id": 134761,
+     "start": 1,
+     "move": "right",
+     "text": "THE LIVING FENCE",
+     "say": "So some farmers hang beehives on a fence around their crops.",
+     "card": {
+      "big": "Up to 86%",
+      "small": "of elephants kept away at peak times"
+     }
+    },
+    {
+     "query": "",
+     "pixabay_id": 134761,
+     "start": 19,
+     "move": "in",
+     "text": "GOOD FOR BOTH",
+     "say": "The crops are safer, the elephants are safer, and there is honey."
+    },
+    {
+     "query": "",
+     "pixabay_id": 134761,
+     "start": 22,
+     "move": "left",
+     "text": "A GIANT WHO LISTENS",
+     "say": "That is a giant with very good ears, and good sense.",
+     "loop": true
+    }
+   ],
+   "caption": "Are elephants really afraid of bees? Yes, and that fear is helping both elephants and farmers.\n\nWhen researchers in Kenya played the sound of disturbed bees, elephant families moved away quickly. Bees can sting the soft skin around the eyes and inside the trunk. Farmers now hang beehives along their fences. If an elephant bumps the wire, the hives swing and the bees come out. In a long study, these fences kept away up to 86 percent of elephants in the main crop seasons.\n\nDid you expect something so small to do that?\n\n#Elephants #Bees #AfricanWildlife #Conservation",
+   "first_comment": "Patient guests at Londolozi often watch elephant families come down to drink. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+  }
+ ]
+}
