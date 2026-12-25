@@ -214,7 +214,7 @@
           "start": 1,
           "move": "in",
           "text": "IT READS YOUR FACE",
-          "say": "To you it is only a look. To many monkeys it is a threat."
+          "say": "Many monkeys see a long stare as a threat."
         },
         {
           "query": "",
@@ -222,7 +222,7 @@
           "start": 1,
           "move": "none",
           "text": "AND YOUR SMILE?",
-          "say": "A big smile shows your teeth, and that can be misread too.",
+          "say": "A smile shows your teeth. That can be misread.",
           "card": {
             "big": "No staring",
             "small": "it can look like a challenge"
@@ -234,7 +234,7 @@
           "start": 1,
           "move": "left",
           "text": "WHAT TO DO",
-          "say": "So look to the side, stay calm, and move back slowly."
+          "say": "Look to the side and move back slowly."
         },
         {
           "query": "",
@@ -242,7 +242,7 @@
           "start": 1,
           "move": "none",
           "text": "KEEP FOOD HIDDEN",
-          "say": "Never feed one, and keep your snacks closed and out of sight."
+          "say": "Never feed one, and keep snacks out of sight."
         },
         {
           "query": "",
@@ -250,7 +250,7 @@
           "start": 1,
           "move": "in",
           "text": "NOW LOOK AWAY",
-          "say": "So who looked away first? With a monkey, let it be you.",
+          "say": "With a monkey, always look away first.",
           "loop": true
         }
       ],
