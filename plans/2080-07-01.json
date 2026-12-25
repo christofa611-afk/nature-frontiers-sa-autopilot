@@ -1,0 +1,309 @@
+{
+ "date": "2080-07-01",
+ "posts": [
+  {
+   "code": "E1",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "Frontier Sunday #1: Seven Warnings Worth Knowing",
+   "target_seconds": 180,
+   "beats": [
+    {
+     "pixabay_id": 388016,
+     "start": 3.4,
+     "text": "DO NOT GO CLOSER",
+     "say": "This is not a yawn. It is a warning.",
+     "move": "in",
+     "query": ""
+    },
+    {
+     "pixabay_id": 388016,
+     "start": 2.2,
+     "text": "SEVEN SIGNALS",
+     "say": "Wild animals often warn you first. Here are seven signals worth knowing.",
+     "query": "",
+     "move": "left"
+    },
+    {
+     "pixabay_id": 388016,
+     "start": 0.3,
+     "text": "NUMBER ONE: OPEN WIDE",
+     "say": "Number one. A hippo opens its mouth to show its long lower tusks.",
+     "query": "",
+     "move": "out"
+    },
+    {
+     "pixabay_id": 82210,
+     "start": 1,
+     "text": "IT LOOKS SLEEPY",
+     "say": "On land it looks slow and sleepy, like a big barrel in the grass.",
+     "query": "",
+     "move": "right"
+    },
+    {
+     "pixabay_id": 82210,
+     "start": 4,
+     "text": "FASTER THAN YOU",
+     "say": "But it can run at about thirty kilometres an hour, faster than most people.",
+     "card": {
+      "big": "30 km/h",
+      "small": "roughly, over a short distance"
+     },
+     "query": "",
+     "move": "in"
+    },
+    {
+     "pixabay_id": 82210,
+     "start": 8,
+     "text": "NEVER BLOCK THE WATER",
+     "say": "So never stand between a hippo and the water. That is its safe place.",
+     "query": "",
+     "move": "left"
+    },
+    {
+     "pixabay_id": 142043,
+     "start": 6.5,
+     "text": "NUMBER TWO: GET BIGGER",
+     "say": "Number two. Get bigger. This little coot lifts its wings at a giant heron.",
+     "query": "",
+     "move": "out"
+    },
+    {
+     "pixabay_id": 142043,
+     "start": 1,
+     "text": "A TALL NEIGHBOUR",
+     "say": "The heron is far taller, and its long beak is made for grabbing fish.",
+     "query": "",
+     "move": "right"
+    },
+    {
+     "pixabay_id": 142043,
+     "start": 4,
+     "text": "STANDING ITS GROUND",
+     "say": "The coot does not leave. It splashes, flaps and makes itself look large.",
+     "query": "",
+     "move": "in"
+    },
+    {
+     "pixabay_id": 142043,
+     "start": 9,
+     "text": "BOLD NEAR HOME",
+     "say": "Coots can be very bold when something big comes near their own patch.",
+     "query": "",
+     "move": "left"
+    },
+    {
+     "pixabay_id": 133684,
+     "start": 7,
+     "text": "NUMBER THREE: THE ROAR",
+     "say": "Number three. Use your voice. A red deer stag roars to tell rivals he is strong.",
+     "query": "",
+     "move": "out"
+    },
+    {
+     "pixabay_id": 133684,
+     "start": 4,
+     "text": "THE OTHERS LISTEN",
+     "say": "Other stags listen carefully. A deep roar usually comes from a bigger body.",
+     "query": "",
+     "move": "right"
+    },
+    {
+     "pixabay_id": 133684,
+     "start": 9,
+     "text": "NOISE BEFORE CONTACT",
+     "say": "Many contests end right there, with a lot of noise and no contact.",
+     "card": {
+      "big": "Roar first",
+      "small": "fight only if you must"
+     },
+     "query": "",
+     "move": "in"
+    },
+    {
+     "pixabay_id": 81467,
+     "start": 1,
+     "text": "NUMBER FOUR: HORNS DOWN",
+     "say": "Number four. Lower your head and show your horns. These springbok went one step further.",
+     "query": "",
+     "move": "left"
+    },
+    {
+     "pixabay_id": 81467,
+     "start": 3,
+     "text": "A TEST OF STRENGTH",
+     "say": "They lock horns and push, until one of them has had enough and runs.",
+     "query": "",
+     "move": "out"
+    },
+    {
+     "pixabay_id": 81467,
+     "start": 2,
+     "text": "KEEP IT SHORT",
+     "say": "Short is best, because a tired antelope is easier for a predator to catch.",
+     "card": {
+      "big": "Keep short",
+      "small": "tired animals are easier to catch"
+     },
+     "query": "",
+     "move": "right"
+    },
+    {
+     "pixabay_id": 210876,
+     "start": 12,
+     "text": "ZEBRAS DO IT TOO",
+     "say": "Zebras have signals of their own. Flat ears mean: back off.",
+     "query": "",
+     "move": "in"
+    },
+    {
+     "pixabay_id": 210876,
+     "start": 1.2,
+     "text": "THEN COMES THE KICK",
+     "say": "If ears are not enough, there are the back feet. Even a foal practises early.",
+     "query": "",
+     "move": "left"
+    },
+    {
+     "pixabay_id": 277212,
+     "start": 4,
+     "text": "NUMBER FIVE: STAND TALL",
+     "say": "Number five. Stand tall. Male kangaroos rise up to show their height and strong arms.",
+     "query": "",
+     "move": "out"
+    },
+    {
+     "pixabay_id": 277212,
+     "start": 10,
+     "text": "HEADS BACK",
+     "say": "When they hold each other, they lean back to keep their eyes away from claws.",
+     "query": "",
+     "move": "right"
+    },
+    {
+     "pixabay_id": 277212,
+     "start": 14,
+     "text": "GIVE THEM ROOM",
+     "say": "It can look like a game. Up close, those claws and legs are serious.",
+     "query": "",
+     "move": "in"
+    },
+    {
+     "pixabay_id": 379274,
+     "start": 1,
+     "text": "NUMBER SIX: THE RATTLE",
+     "say": "Number six. A sound you never forget. A rattlesnake shakes the end of its tail.",
+     "query": "",
+     "move": "left"
+    },
+    {
+     "pixabay_id": 379274,
+     "start": 6,
+     "text": "FASTER THAN YOU CAN SEE",
+     "say": "The tail can shake more than fifty times in a single second.",
+     "card": {
+      "big": "50 times",
+      "small": "a second, or even more"
+     },
+     "query": "",
+     "move": "out"
+    },
+    {
+     "pixabay_id": 379273,
+     "start": 1,
+     "text": "HARD TO SPOT",
+     "say": "That sound helps, because this snake almost disappears among the leaves.",
+     "query": "",
+     "move": "right"
+    },
+    {
+     "pixabay_id": 379273,
+     "start": 4,
+     "text": "MANY GIVE NO WARNING",
+     "say": "But many snakes give no warning at all. With any snake, stop and move away.",
+     "query": "",
+     "move": "in"
+    },
+    {
+     "pixabay_id": 303916,
+     "start": 1,
+     "text": "NUMBER SEVEN: THE FACE",
+     "say": "Number seven. Read the whole face, and then the whole scene.",
+     "query": "",
+     "move": "left"
+    },
+    {
+     "pixabay_id": 303916,
+     "start": 5,
+     "text": "LOOK AT THE CUBS",
+     "say": "This lioness shows her teeth, but the young lions beside her stay calm.",
+     "query": "",
+     "move": "out"
+    },
+    {
+     "pixabay_id": 303916,
+     "start": 3,
+     "text": "ONE SIGN CAN FOOL YOU",
+     "say": "So she may be yawning, or calling. One signal alone can fool you.",
+     "query": "",
+     "move": "right"
+    },
+    {
+     "pixabay_id": 303916,
+     "start": 7,
+     "text": "NOT SURE?",
+     "say": "When you are not sure, the answer is always the same. Keep more distance.",
+     "card": {
+      "big": "Distance",
+      "small": "the safest answer every time"
+     },
+     "query": "",
+     "move": "in"
+    },
+    {
+     "pixabay_id": 388016,
+     "start": 0.3,
+     "text": "LOOK AGAIN",
+     "say": "Now look at the hippo again. You know what is coming.",
+     "query": "",
+     "move": "left"
+    },
+    {
+     "pixabay_id": 388016,
+     "start": 2.2,
+     "text": "MESSAGE RECEIVED",
+     "say": "The mouth is open, the tusks are out, and the message is clear.",
+     "query": "",
+     "move": "out"
+    },
+    {
+     "pixabay_id": 133684,
+     "start": 10,
+     "text": "A WARNING IS GOOD NEWS",
+     "say": "A warning is good news. It means the animal would rather not fight.",
+     "query": "",
+     "move": "right"
+    },
+    {
+     "pixabay_id": 82210,
+     "start": 11,
+     "text": "READ IT, RESPECT IT",
+     "say": "See it, respect it, and both of you can walk away.",
+     "query": "",
+     "move": "in"
+    },
+    {
+     "pixabay_id": 388016,
+     "start": 3.4,
+     "text": "WHICH ONE DID YOU KNOW?",
+     "say": "Which of these seven did you already know?",
+     "loop": true,
+     "query": "",
+     "move": "left"
+    }
+   ],
+   "caption": "How do wild animals warn you? Often with a signal, long before any contact.\n\nFrontier Sunday #1: Seven Warnings Worth Knowing. A hippo opens wide, a small coot makes itself big, a stag roars, springbok lower their horns, kangaroos stand tall and a rattlesnake shakes its tail. The seventh is the trickiest: a lioness with her mouth open, and young lions beside her who do not seem worried at all. One signal can fool you, so look at the whole scene and always keep a safe distance.\n\nWhich of these seven did you already know?\n\nField note: at 0:01 the hippo's long lower tusks come into full view.\n\n#AnimalBehaviour #AfricanWildlife #Hippo #FrontierSunday",
+   "first_comment": "Watching wild animals from a safe distance is what a guide is for, and Kruger National Park is a fine place to start. Affiliate link: safari.com/kruger-national-park?a=GM26"
+  }
+ ]
+}
