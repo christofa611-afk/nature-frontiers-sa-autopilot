@@ -1,0 +1,41 @@
+{
+ "clips": [
+  {
+   "title": "File:Lions in the wild.webm",
+   "licence": "CC0",
+   "author": "Video: unknown. Possibly Noam Hod, Goldmann & Sons, Daniel Binsted, Tom Goldwasser, Audrey Simper, Mauricio Osaki, Matth",
+   "credit": "Original: The King at the Wayback Machine Reupload: Lions At The Wild at the Wayback Machine Most recent value: https://coverr.co/videos/lion-roaming-the-field-tqcrggcejs",
+   "description": "A male lion walks toward two female lions in the savanna",
+   "categories": "CC-Zero|2016-09-19|Files from external sources with reviewed licenses|Files from Pexels|Videos of 2016|Videos of Panthera leo",
+   "date": "Published on 19 September 2016 [ 1 ] 27 ",
+   "seconds": 13.5,
+   "width": 1920,
+   "height": 1080,
+   "page": "https://commons.wikimedia.org/wiki/File:Lions_in_the_wild.webm",
+   "query": "deepcat:\"Videos of Panthera leo\"",
+   "sheet": "wm/sheets/87369a00f2ef.jpg"
+  },
+  {
+   "title": "File:Sunrise high tide on the Oregon Coast (38715168302).webm",
+   "licence": "Public domain",
+   "author": "BLM Oregon & Washington",
+   "credit": "Sunrise high tide on the Oregon Coast",
+   "description": "Morning high tide rolls in with the sunrise at Yaquina Head on the Oregon Coast – 🌊 video: Jeremy Scroggins Tide forecasts for the Oregon Coast, via National Weather Service: www.wrh.noaa.gov/pqr/tides.php 📍 How to visit Yaquina Head Outstanding Natural Area: www.blm.gov/learn/interpretive-centers/yaquina Photo, video library for Yaquina Head ONA: https://www.flickr.com/photos/blmoregon/albums/721",
+   "categories": "PD US BLM|Coasts of Oregon|Flickr images missing SDC creator|Uploaded with video2commons|Files from the Bureau of Land Management Oregon and Washington Flickr stream|Video display resolution 1920 x 1080|Videos of 2017 from the United States|Flickr videos reviewed by trusted users|Videos taken on 201",
+   "date": "Taken on 30 November 2017, 08:54:50",
+   "seconds": 27.2,
+   "width": 1920,
+   "height": 1080,
+   "page": "https://commons.wikimedia.org/wiki/File:Sunrise_high_tide_on_the_Oregon_Coast_(38715168302).webm",
+   "query": "whale NOAA",
+   "sheet": "wm/sheets/67dc828c4034.jpg"
+  }
+ ],
+ "rejected": {
+  "too small or too short": 1,
+  "unsuitable word marine": 1,
+  "unsuitable word license review needed": 1,
+  "unsuitable word zoo": 1,
+  "File:Great Horned Owl Nest- Owlets Branching (26279761472).webm": "x55fece249c40] Error opening input: No such file or directory\nError opening input file /tmp/tmp3j_w62uo/v.\nError opening input files: No such file or directory\n"
+ }
+}
