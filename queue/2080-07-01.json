@@ -1,5 +1,6 @@
 {
   "date": "2080-07-01",
+  "_note": "Length guide for other three-minute videos: this script has 420 words. A 445-word version ran 188 s and the build refused it, so keep to about 400 to 415 words.",
   "posts": [
     {
       "code": "E1",
@@ -67,14 +68,6 @@
           "say": "Number two. Get bigger. This little coot lifts its wings at a giant heron.",
           "query": "",
           "move": "out"
-        },
-        {
-          "pixabay_id": 142043,
-          "start": 1,
-          "text": "A TALL NEIGHBOUR",
-          "say": "The heron is far taller, and its long beak is made for grabbing fish.",
-          "query": "",
-          "move": "right"
         },
         {
           "pixabay_id": 142043,
@@ -259,14 +252,6 @@
           },
           "query": "",
           "move": "in"
-        },
-        {
-          "pixabay_id": 388016,
-          "start": 0.3,
-          "text": "LOOK AGAIN",
-          "say": "Now look at the hippo again. You know what is coming.",
-          "query": "",
-          "move": "left"
         },
         {
           "pixabay_id": 388016,
