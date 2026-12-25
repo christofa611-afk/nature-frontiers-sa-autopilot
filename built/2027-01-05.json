@@ -1,0 +1,41 @@
+{
+  "date": "2027-01-05",
+  "posts": [
+    {
+      "code": "R1",
+      "type": "reel",
+      "slot": "02:30",
+      "title": "Built to Survive: The Eye That Can Look Behind",
+      "caption": "Can a chameleon see behind itself? Almost. Its eyes can turn in different directions and cover nearly a full circle.\n\nLook closely at the scaly cone. Those are the chameleon's eyelids, joined together with only a small opening in the middle. The cone turns with the eye, one side scanning ahead while the other checks behind. When a chameleon finds an insect, it points both eyes at it to judge the distance before the long tongue shoots out.\n\nWhat would you do with eyes like these?\n\n#Chameleon #ReptileFacts #AnimalEyes #BuiltToSurvive",
+      "first_comment": "On night drives in the Sabi Sands, guides sometimes spot a sleeping chameleon, pale in the torchlight. Affiliate link: safari.com/sabi-sand?a=GM26",
+      "file": "R1.mp4",
+      "credits": [
+        {
+          "id": "x233037",
+          "by": "xBriantcx",
+          "url": "https://pixabay.com/videos/id-233037/",
+          "site": "Pixabay"
+        }
+      ],
+      "ok": true
+    },
+    {
+      "code": "R2",
+      "type": "reel",
+      "slot": "07:20",
+      "title": "House Hunting: The Crab That Queues for a Home",
+      "caption": "Why do hermit crabs change shells? Because they keep growing and their borrowed home does not.\n\nA hermit crab has hard claws and legs, but a soft back end that needs cover. It moves into an empty sea snail shell and carries it everywhere. When a bigger shell washes up, some hermit crabs do something remarkable: they gather, line up roughly by size, and each one moves into the shell the next crab has just left. Scientists call it a vacancy chain. That is one good reason to leave empty shells on the beach.\n\nHave you ever seen a shell get up and walk?\n\n#HermitCrab #BeachLife #OceanAnimals #AnimalBehaviour",
+      "first_comment": "More surprising animal behaviour, explained simply, is in these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854",
+      "file": "R2.mp4",
+      "credits": [
+        {
+          "id": "x9891",
+          "by": "scym",
+          "url": "https://pixabay.com/videos/id-9891/",
+          "site": "Pixabay"
+        }
+      ],
+      "ok": true
+    }
+  ]
+}
