@@ -1,0 +1,288 @@
+{
+ "date": "2080-06-03",
+ "posts": [
+  {
+   "code": "R1",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "How Fifty Vultures Hear About One Meal",
+   "beats": [
+    {
+     "query": "",
+     "start": 0,
+     "move": "in",
+     "text": "No nose for it",
+     "say": "It cannot smell lunch. So how does it know?",
+     "pixabay_id": 80027
+    },
+    {
+     "query": "",
+     "start": 3,
+     "move": "left",
+     "text": "All eyes",
+     "say": "African vultures search from high up, mostly by eye.",
+     "pixabay_id": 80027
+    },
+    {
+     "query": "",
+     "start": 6,
+     "move": "out",
+     "text": "Watching each other",
+     "say": "They also watch each other, across a huge stretch of sky.",
+     "pixabay_id": 80027,
+     "card": {
+      "big": "Spies",
+      "small": "each bird watches its neighbours"
+     }
+    },
+    {
+     "query": "",
+     "start": 2,
+     "move": "right",
+     "text": "One goes down",
+     "say": "When one drops, the next one sees it and follows.",
+     "pixabay_id": 80027
+    },
+    {
+     "query": "",
+     "start": 5,
+     "move": "left",
+     "text": "The news travels",
+     "say": "Soon birds are coming in from far away.",
+     "pixabay_id": 80027
+    },
+    {
+     "query": "",
+     "start": 0,
+     "move": "in",
+     "text": "No phone needed",
+     "say": "No phone, no message. Just very good eyes.",
+     "pixabay_id": 80027,
+     "loop": true
+    }
+   ],
+   "caption": "How do so many vultures arrive at the same meal? They watch each other.\n\nAfrican vultures look for food mainly with their eyes, not their noses. They spread out across the sky, and each bird keeps an eye on the ground and on the others. When one goes down, its neighbours notice and turn towards it, and then their neighbours do the same. It works only while there are enough vultures in the sky, and several African species are now in serious trouble.\n\nHave you ever seen a sky full of vultures?\n\nField note: at 0:00 the vulture sits in a thorn tree and turns its head to look around.\n\n#Vulture #AfricanWildlife #Conservation #BirdFacts",
+   "first_comment": "Guides in the Sabi Sands often look up too, because circling vultures can lead them to a sighting. Affiliate link: safari.com/sabi-sand?a=GM26"
+  },
+  {
+   "code": "R2",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "The Fox With a Compass in Its Pounce",
+   "beats": [
+    {
+     "query": "",
+     "start": 1,
+     "move": "in",
+     "text": "A strange habit",
+     "say": "When this fox pounces, direction seems to matter.",
+     "pixabay_id": 273307
+    },
+    {
+     "query": "",
+     "start": 2,
+     "move": "left",
+     "text": "Food under the snow",
+     "say": "It can hear a mouse moving under deep snow.",
+     "pixabay_id": 273307
+    },
+    {
+     "query": "",
+     "start": 3,
+     "move": "right",
+     "text": "Up and over",
+     "say": "Then it leaps high and comes down on top.",
+     "pixabay_id": 273307
+    },
+    {
+     "query": "",
+     "start": 1,
+     "move": "out",
+     "text": "Mostly north-east",
+     "say": "In one study, jumps to the north-east worked best.",
+     "pixabay_id": 273307,
+     "card": {
+      "big": "73%",
+      "small": "of north-east jumps on hidden prey worked"
+     }
+    },
+    {
+     "query": "",
+     "start": 5,
+     "move": "in",
+     "text": "A hidden compass?",
+     "say": "Maybe foxes can sense the Earth's magnetic field.",
+     "pixabay_id": 273307,
+     "loop": true
+    }
+   ],
+   "caption": "Do foxes use a compass to hunt? Some scientists think they might.\n\nResearchers in the Czech Republic recorded almost 600 pounces by wild red foxes. When the prey was hidden under snow or tall plants, jumps towards the north-east succeeded about 73% of the time. In most other directions it was only about 18%. One idea is that foxes sense the Earth's magnetic field and use it to judge the distance. It is not proven yet, which makes it even more interesting.\n\nWhat do you think is going on?\n\nField note: at 0:00 a red fox walks straight towards the camera along the edge of a road.\n\n#RedFox #AnimalSenses #ScienceFacts #WildlifeFacts",
+   "first_comment": "More of nature's hidden senses, explained simply, are in these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+  },
+  {
+   "code": "R3",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "She Dances the Directions",
+   "beats": [
+    {
+     "query": "",
+     "start": 1,
+     "move": "in",
+     "text": "A secret worth telling",
+     "say": "This bee found something good. Who does she tell?",
+     "pixabay_id": 178826
+    },
+    {
+     "query": "",
+     "start": 2,
+     "move": "left",
+     "text": "Back to the hive",
+     "say": "Back home, in the dark hive, she starts to dance.",
+     "pixabay_id": 178826
+    },
+    {
+     "query": "",
+     "start": 3,
+     "move": "out",
+     "text": "Read the waggle",
+     "say": "The angle shows the way. The length shows how far.",
+     "pixabay_id": 178826,
+     "card": {
+      "big": "A map",
+      "small": "danced for the other bees"
+     }
+    },
+    {
+     "query": "",
+     "start": 4,
+     "move": "right",
+     "text": "Off they go",
+     "say": "Her sisters follow the dance, then fly out to look.",
+     "pixabay_id": 178826
+    },
+    {
+     "query": "",
+     "start": 1,
+     "move": "in",
+     "text": "No words needed",
+     "say": "A whole map, without one word.",
+     "pixabay_id": 178826,
+     "loop": true
+    }
+   ],
+   "caption": "How do honeybees tell each other where the flowers are? With a dance.\n\nIt is called the waggle dance. Inside the dark hive, a bee that has found good flowers runs forward, shaking her body, then circles back and does it again. The angle of her run shows the direction compared with the sun, and a longer waggle means a longer flight. Other bees crowd round, feel the movements and then set off. Karl von Frisch shared a Nobel Prize in 1973 for work that included this discovery.\n\nHow good are you at giving directions?\n\nField note: at 0:01 the bee works her way around the yellow centre of a pink flower.\n\n#Honeybee #Bees #Pollinators #NatureFacts",
+   "first_comment": "Bees keep Africa's wild places flowering too, from the smallest herbs to the tall trees around Londolozi. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+  },
+  {
+   "code": "R4",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "The Neck That Works Like a Spring",
+   "beats": [
+    {
+     "query": "",
+     "start": 3,
+     "move": "in",
+     "text": "Slow, slow, fast",
+     "say": "Almost nothing happens. Then everything happens at once.",
+     "pixabay_id": 145931
+    },
+    {
+     "query": "",
+     "start": 1,
+     "move": "left",
+     "text": "A folded neck",
+     "say": "A heron's neck folds into the shape of an S.",
+     "pixabay_id": 145931
+    },
+    {
+     "query": "",
+     "start": 2,
+     "move": "out",
+     "text": "The special joint",
+     "say": "One long bone in the middle makes a sharp bend.",
+     "pixabay_id": 145931,
+     "card": {
+      "big": "S shape",
+      "small": "ready to shoot forward"
+     }
+    },
+    {
+     "query": "",
+     "start": 4,
+     "move": "right",
+     "text": "Straight as a spear",
+     "say": "When a fish comes close, the neck shoots out straight.",
+     "pixabay_id": 145931
+    },
+    {
+     "query": "",
+     "start": 1,
+     "move": "in",
+     "text": "Back to waiting",
+     "say": "Then it folds up again, and waits.",
+     "pixabay_id": 145931,
+     "loop": true
+    }
+   ],
+   "caption": "How can such a slow bird catch such a fast fish? The secret is folded up in its neck.\n\nHerons stand still or walk very slowly, so the fish do not notice them. Their neck bones are different lengths, and one long bone near the middle makes the sharp bend you see when a heron rests or flies. When a fish swims close enough, strong muscles straighten the neck in a moment and the beak shoots into the water. In between, this one still finds time to tidy its feathers.\n\nWould you have the patience?\n\nField note: at 0:01 the heron stands in the shallow river with its long neck and beak easy to see.\n\n#GreyHeron #RiverLife #BirdWatching #BirdFacts",
+   "first_comment": "Grey herons also fish along Africa's rivers, including the Sand River near Singita Boulders. Affiliate link: safari.com/singita-boulders?a=GM26"
+  },
+  {
+   "code": "R5",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "Following a Trail That No One Can See",
+   "beats": [
+    {
+     "query": "",
+     "start": 1,
+     "move": "in",
+     "text": "More than cute",
+     "say": "Look past the big eyes. Look at the whiskers.",
+     "pixabay_id": 205259
+    },
+    {
+     "query": "",
+     "start": 2,
+     "move": "left",
+     "text": "Dark, cloudy water",
+     "say": "Under water it can be too dark to see a fish.",
+     "pixabay_id": 205259
+    },
+    {
+     "query": "",
+     "start": 0,
+     "move": "right",
+     "text": "Fish leave trails",
+     "say": "But every swimming fish leaves a trail of tiny swirls.",
+     "pixabay_id": 289882
+    },
+    {
+     "query": "",
+     "start": 3,
+     "move": "out",
+     "text": "Whiskers that feel",
+     "say": "A harbour seal can feel that trail and follow it.",
+     "pixabay_id": 289882,
+     "card": {
+      "big": "Whiskers",
+      "small": "they feel swirls left by a fish"
+     }
+    },
+    {
+     "query": "",
+     "start": 1,
+     "move": "in",
+     "text": "A quiet expert",
+     "say": "So this sleepy face belongs to an expert tracker.",
+     "pixabay_id": 205259,
+     "loop": true
+    }
+   ],
+   "caption": "How does a seal find a fish in dark water? It feels the trail the fish left behind.\n\nA swimming fish leaves small swirls in the water. A harbour seal pushes its whiskers forward and can follow those swirls, even when it cannot see or hear the fish. In experiments, seals wearing eye covers could still follow a trail left many seconds earlier. The whiskers are not smooth: their wavy shape helps them stay steady while the seal swims.\n\nWhich animal sense would you like to have?\n\nField note: at 0:01 the young seal faces the camera, with its whiskers showing on both sides of its nose.\n\n#HarbourSeal #OceanLife #AnimalSenses #MarineMammals",
+   "first_comment": "More amazing animal senses, explained simply, are in these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+  }
+ ]
+}
