@@ -45,7 +45,7 @@ def one(at, ctx):
         print("\n".join("- " + x for x in log) + "\n", flush=True)
         if not post:
             continue
-        video = OUT / f"{at:%Y-%m-%d-%H%M}.mp4"
+        video = OUT / f"{at:%Y-%m-%d-%H%M}-{D.datetime.now(P.SAST):%d%H%M%S}.mp4"      # a new name every time, so no link ever changes
         shots = OUT / video.stem
         shots.mkdir(parents=True, exist_ok=True)
         try:
