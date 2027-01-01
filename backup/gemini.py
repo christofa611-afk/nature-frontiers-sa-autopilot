@@ -18,7 +18,7 @@ class Unavailable(Exception):
     """Gemini gave no usable answer. The backup then leaves the post out."""
 
 
-def call(path, body=None, key=None, timeout=180):
+def call(path, body=None, key=None, timeout=75):
     key = (key or os.environ.get("GEMINI_API_KEY") or "").strip()
     if not key:
         raise Unavailable("no key saved")
@@ -64,9 +64,11 @@ def ask(prompt, images=(), as_json=True, temperature=0.9):
         cfg["responseMimeType"] = "application/json"
     if not _line:
         _line.extend(models())
-    why = "no model"
+    why, began = "no model", time.time()
     for turn in range(2):
         for name in list(_line):
+            if time.time() - began > 300:
+                raise Unavailable(f"no answer in 5 minutes ({why})")
             try:
                 r = call(f"models/{name}:generateContent",
                          {"contents": [{"role": "user", "parts": parts}], "generationConfig": cfg})

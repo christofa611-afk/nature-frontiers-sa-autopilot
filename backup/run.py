@@ -97,7 +97,11 @@ def main():
            "history": W.old_posts() + [r["post"] for r in log]}
     OUT.mkdir(exist_ok=True)
     failed = 0
+    began = D.datetime.now(P.SAST)
     for at in gaps:
+        if D.datetime.now(P.SAST) - began > D.timedelta(minutes=55):
+            print("\nTime is up for this run. The next run goes on.")
+            break
         row = one(at, ctx)
         if not row:
             failed += 1
