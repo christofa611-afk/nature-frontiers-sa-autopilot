@@ -67,6 +67,8 @@ def facts_brief(clip, source, used):
 A wildlife page has this footage: {clip['shows']}.
 Choose ONE surprising idea from the SOURCE that suits this footage, would make a friend say "really?", and is not about hunting by people,
 disease, mating, blood, wounds or captivity. Plain size or colour is not surprising unless it solves a puzzle. Then list 6 to 8 facts that together explain that one idea.
+The idea must be about what people can SEE in this footage: this animal's visible body, or what it is doing there. Leave out every
+fact about a scene that is not shown (if it only eats or stands, nothing about fights, chases, charges, hunts, births or journeys).
 Ideas already used, do not choose them again: {json.dumps(used)}
 Return JSON: {{"idea": "one sentence", "facts": [{{"fact": "in very simple English, not stronger than the source",
 "quote": "the exact words from the SOURCE that say so, copied character for character, 6 to 40 words"}}]}}"""
@@ -146,6 +148,7 @@ Return JSON:
  "caption": "...", "hashtags": ["two hashtags about the animal"], "comment": "..."}}
 
 - Part 1 "say": 4 to 9 words. Parts 2 to 5: 7 to 13 words each. Count them.
+- Words and picture must match. Never describe an action scene that the video does not show, not even as a general fact.
 - "text": 2 to 4 words about the same thing the voice says in that part, adding a second thought, not repeating it.
 - "caption": the first line is a question people search for, then its answer. Then 2 or 3 short sentences from the facts.
   The last sentence is one easy question about the viewer's own experience or opinion, such as "Have you ever heard one?".
@@ -178,8 +181,9 @@ If a claim joins two facts, join the two copied pieces with ' ... '"}}],
   "look at this", are not claims. "about": "video" is only for what is seen in the footage; judge those by what the video shows.
 - A claim stronger than the source ("always" where the source says "often", or "weighs" where the source says "can weigh"), or a reason the source does not give, is "false".
   If the source does not say it, "unsure".
-- picture_problems: only lines that tell the viewer something is happening in this video when it is not. A general fact about
-  the animal, told while other footage plays, is not a problem. An empty list if there is none.
+- picture_problems: lines that tell the viewer something is happening in this video when it is not, and lines that describe an
+  action scene (a fight, a charge, a chase, a birth, a journey) that the video does not show, because people would expect to see it.
+  A fact about the animal's body, senses, food or habits is not a problem. An empty list if there is none.
 - tone_problems: only cruel, graphic, clearly misleading, or unsafe advice about wild animals. An empty list if there is none."""
 
 

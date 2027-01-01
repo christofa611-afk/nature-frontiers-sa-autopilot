@@ -41,15 +41,7 @@ def one(at, ctx):
     for key in W.choices(at, P.library(), P.clip_dates(ctx["booked"]), ctx["booked"], s):
         clip = ctx["clips"][key]
         print(f"\n## {at:%a %d %b %H:%M}: {clip['animal']} ({key})\n")
-        ready = P.ROOT / "backup/ready_script.json"
-        if ctx["mode"] == "draft" and ready.exists():             # a script Claude corrected by hand
-            d = json.loads(ready.read_text())
-            key, post = d["clip"], d["post"]
-            clip = ctx["clips"][key]
-            bad = W.judge(post, clip, key, W.wiki(clip["wiki"]), s["affiliate_links"], ctx["history"], links)
-            post, log = (None if bad else post), ["ready script: " + ("; ".join(bad) or "passed every check")]
-        else:
-            post, log = W.attempt(at, key, clip, ctx["history"], s["affiliate_links"], links)
+        post, log = W.attempt(at, key, clip, ctx["history"], s["affiliate_links"], links)
         print("\n".join("- " + x for x in log) + "\n", flush=True)
         if not post:
             continue

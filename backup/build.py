@@ -111,7 +111,8 @@ Return JSON: {{"frames": [{{"second": number, "animal_visible": true or false, "
 "opening_clear": true if the animal is clearly visible in the frames at 0, 1 and 2 seconds,
 "problems": [only real problems: another species; the animal gone or cut off so that it cannot be recognised; the very body part
 that the words on screen name is hidden; words cut off or unreadable; a logo or watermark; a person's face; a cage or fence;
-anything graphic; pictures that look AI-made; a line that says something happens in the picture that does not]}}""",
+anything graphic; pictures that look AI-made; a line that describes an action scene, such as a fight or a chase, that the pictures
+do not show. Name the line or the second. A fact about the body, senses, food or habits is not a problem]}}""",
                    images=[f.read_bytes() for _, f in shots], temperature=0)
     bad = [str(x) for x in d["problems"]]
     if len(d["frames"]) < len(shots) - 1:
