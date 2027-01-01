@@ -1,0 +1,25 @@
+name: Check Facebook key
+
+# Runs only when the owner presses "Run workflow". It reads, never posts, and never shows the key.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check the key
+        env:
+          NF_PAGE_TOKEN: ${{ secrets.NF_PAGE_TOKEN }}
+        run: |
+          set -o pipefail
+          python3 backup/facebook_key.py | tee -a "$GITHUB_STEP_SUMMARY"
