@@ -29,6 +29,29 @@ def words(t):
     return len((t or "").split())
 
 
+ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+TENS = "zero ten twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+
+def spoken(n):
+    """42 -> 'forty two', so that a number on a card can be found in the voice."""
+    if n < 20:
+        return ONES[n]
+    if n < 100:
+        return TENS[n // 10] + (" " + ONES[n % 10] if n % 10 else "")
+    if n < 1000:
+        return ONES[n // 100] + " hundred" + (" " + spoken(n % 100) if n % 100 else "")
+    return spoken(n // 1000) + " thousand" + (" " + spoken(n % 1000) if n % 1000 else "") if n < 1000000 else str(n)
+
+
+def card_numbers_missing(beat):
+    """Numbers on the fact card that the voice does not say in the same part."""
+    voice = re.sub(r"[-,]| and ", " ", " " + beat.get("say", "").lower().replace(",", "") + " ")
+    voice = re.sub(r"\s+", " ", voice)
+    found = re.findall(r"\d+", str(beat["card"].get("big", "")).replace(",", ""))
+    return [n for n in found if f" {n}" not in voice and spoken(int(n)) not in voice]
+
+
 def script(post):
     return " ".join(b.get("say", "") for b in post.get("beats", []))
 
@@ -87,6 +110,10 @@ def check(post, message, clips, clip_key, links, history=(), same_day_links=()):
     cards = [b["card"] for b in beats if b.get("card")]
     if len(cards) != 1 or len(str(cards[0].get("big", ""))) > 10:
         say("needs exactly one fact card, 10 characters or fewer")
+
+    for i, b in enumerate(beats, 1):
+        if b.get("card") and card_numbers_missing(b):
+            say(f"part {i}: the card shows {b['card']['big']}, but the voice does not say that number in this part")
 
     tags = re.findall(r"#\w+", message)
     if not 3 <= len(tags) <= 4:

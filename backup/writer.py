@@ -147,6 +147,7 @@ Return JSON:
  "card": {{"part": 3 or 4, "big": "a number or word, at most 10 characters", "small": "at most 8 words"}},
  "caption": "...", "hashtags": ["two hashtags about the animal"], "comment": "..."}}
 
+- The card shows the same fact that the voice tells in that same part, never another one.
 - Part 1 "say": 4 to 9 words. Parts 2 to 5: 7 to 13 words each. Count them.
 - Words and picture must match. Never describe an action scene that the video does not show, not even as a general fact.
 - "text": 2 to 4 words about the same thing the voice says in that part, adding a second thought, not repeating it.
@@ -160,7 +161,8 @@ Return JSON:
 
 
 def fact_brief(post, clip, source):
-    lines = [b["say"] for b in post["beats"]] + [f"{b['card']['big']} {b['card']['small']}" for b in post["beats"] if b.get("card")]
+    lines = [f"part {i}: {b['say']}" + (f" [CARD: {b['card']['big']} / {b['card']['small']}]" if b.get("card") else "")
+             for i, b in enumerate(post["beats"], 1)]
     return f"""You are a strict fact checker for a wildlife page. Trust nothing.
 
 SOURCE:
@@ -184,6 +186,7 @@ If a claim joins two facts, join the two copied pieces with ' ... '"}}],
 - picture_problems: lines that tell the viewer something is happening in this video when it is not, and lines that describe an
   action scene (a fight, a charge, a chase, a birth, a journey) that the video does not show, because people would expect to see it.
   A fact about the animal's body, senses, food or habits is not a problem. An empty list if there is none.
+- picture_problems also gets the card, if the card tells another fact than the voice of the same part: "card does not match part N".
 - tone_problems: only cruel, graphic, clearly misleading, or unsafe advice about wild animals. An empty list if there is none."""
 
 

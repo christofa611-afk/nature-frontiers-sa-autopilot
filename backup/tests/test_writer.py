@@ -15,7 +15,7 @@ CLIP = {"animal": "springbok", "starts": [1, 2, 3, 4], "shows": "two rams pushin
 ANSWER = {"title": GOOD["title"], "series": "Standoff", "music": "tension", "comment": "Springbok live on the dry open plains of southern Africa.",
           "caption": GOOD["caption"].split("\n\n#")[0], "hashtags": ["#Springbok", "African Wildlife"],
           "parts": [{k: b[k] for k in ("say", "text", "start")} for b in GOOD["beats"]],
-          "card": {"part": 3, "big": "1 ram", "small": "holds each patch of ground"}}
+          "card": {"part": 3, "big": "GROUND", "small": "holds each patch of ground"}}
 QUOTE = "Rams with good territories attract more females"
 IDEA = {"idea": "x", "facts": [{"fact": "x", "quote": QUOTE}] * 4}
 CLAIM = {"claim": "x", "about": "animal", "verdict": "true", "quote": QUOTE}

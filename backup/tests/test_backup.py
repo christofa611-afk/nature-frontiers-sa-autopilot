@@ -90,7 +90,7 @@ GOOD = {
         {"text": "Horns are locked", "say": "Neither of these rams wants to leave.", "pixabay_id": 81467, "start": 1},
         {"text": "Why push so hard?", "say": "So what makes this patch of dust worth a fight?", "pixabay_id": 81467, "start": 2},
         {"text": "A place to breed", "say": "A ram with good ground is visited by more females.", "pixabay_id": 81467, "start": 3,
-         "card": {"big": "1 ram", "small": "holds each patch of ground"}},
+         "card": {"big": "GROUND", "small": "holds each patch of ground"}},
         {"text": "Strength, not stabbing", "say": "The curved horns catch each other, so most of it is pushing.", "pixabay_id": 81467, "start": 4},
         {"text": "One will walk away", "say": "Sooner or later, the weaker ram simply turns and goes.", "pixabay_id": 81467, "start": 1, "loop": True}],
     "caption": "Why do springbok rams lock horns? Often it is about ground, not anger.\n\nA ram that holds a good patch of veld "
@@ -113,6 +113,10 @@ class Rules(unittest.TestCase):
     def test_good_post_passes(self):
         self.assertEqual(self.problems(), [])
 
+    def test_card_number_may_be_said_in_words(self):
+        for big, said in (("14 kg", "up to fourteen kilograms"), ("1,300", "one thousand three hundred"), ("70 km/h", "70 kilometres"), ("250", "two hundred and fifty")):
+            self.assertEqual(R.card_numbers_missing({"card": {"big": big}, "say": said}), [], big)
+
     def test_bad_posts_are_refused(self):
         def put(field, text):
             return lambda p: p.update({field: p[field] + text})
@@ -130,6 +134,7 @@ class Rules(unittest.TestCase):
         self.refused("affiliate", put("first_comment", ".evil"))
         self.refused("already used that day", same_day_links=["selar.com/m/kehinde-ajiboye3108854"])
         self.refused("title already used", history=[{"title": GOOD["title"]}])
+        self.refused("card shows", beat(2, card={"big": "30 pounds", "small": "x"}))
         self.refused("too close", history=[dict(GOOD, title="Other")])
 
 
