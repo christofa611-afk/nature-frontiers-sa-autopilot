@@ -1,326 +1,615 @@
 {
-  "_about": "Clip library for Nature Frontiers SA. One entry per media file that someone has looked at frame by frame. status: verified (usable for what 'shows' says) or rejected (never use for what its title claims). The daily task adds entries after checking clip-scout contact sheets or Drive files. Dates a file was posted are NOT kept here: the builder writes them to data/usage.json automatically. Keys: pixabay:<id>, pexels:<id>, pixabay-photo:<id>, pexels-photo:<id>, drive:<Drive file id>.",
-  "clips": {
-    "pixabay:388016": {
-      "status": "verified",
-      "animal": "hippo",
-      "wild": true,
-      "length_s": 7,
-      "fits": [
-        "Standoff"
-      ],
-      "shows": "wild hippo rising from a river at dawn: mouth closed 0-3 s, wide gape with canines 3.5-7 s, head centred"
-    },
-    "pixabay:82210": {
-      "status": "verified",
-      "animal": "hippo",
-      "wild": true,
-      "fits": [
-        "Built to Survive"
-      ],
-      "shows": "two hippos grazing in long grass on a river bank, lower half of frame"
-    },
-    "pixabay:133684": {
-      "status": "verified",
-      "animal": "red deer",
-      "wild": true,
-      "length_s": 16,
-      "fits": [
-        "Standoff"
-      ],
-      "shows": "stag with full antlers among hinds in autumn colours: hinds only 0-4 s, stag in view 4-16 s near centre, roaring head raised about 7.5-11 s, turns head 9-11 s, walks off 14-16 s"
-    },
-    "pixabay:277212": {
-      "status": "verified",
-      "animal": "kangaroo",
-      "wild": true,
-      "fits": [
-        "Wild Rivals"
-      ],
-      "shows": "two kangaroos sparring in daylight beside a building, pawing and grappling the whole clip, centre of frame"
-    },
-    "pixabay:142043": {
-      "status": "verified",
-      "animal": "grey heron and coot",
-      "wild": true,
-      "length_s": 14,
-      "fits": [
-        "Standoff"
-      ],
-      "shows": "heron lands wings spread over a coot on its mound 0-7 s, coot rears up flapping beak open at heron about 7.5-9 s, heron flies off, coots squabble 9-14 s"
-    },
-    "pixabay:81467": {
-      "status": "verified",
-      "animal": "springbok",
-      "wild": true,
-      "length_s": 8,
-      "fits": [
-        "Wild Rivals"
-      ],
-      "shows": "two springbok rams with horns locked, shoving in dust, zebras grazing behind, whole clip"
-    },
-    "pixabay:379273": {
-      "status": "verified",
-      "animal": "rattlesnake",
-      "wild": true,
-      "length_s": 9,
-      "fits": [
-        "Built to Survive"
-      ],
-      "shows": "timber-type rattlesnake moving under a fern on a forest floor (2026-12-25: in the vertical crop the head is hidden by the text bar or out of frame; do not use for a line about the face)"
-    },
-    "pixabay:379274": {
-      "status": "verified",
-      "animal": "rattlesnake",
-      "wild": true,
-      "length_s": 12,
-      "fits": [
-        "Built to Survive"
-      ],
-      "shows": "same snake close up in dead leaves (2026-12-25: in the vertical crop the head is hidden by the text bar or out of frame; do not use for a line about the face)"
-    },
-    "pixabay:210876": {
-      "status": "verified",
-      "animal": "plains zebra",
-      "wild": true,
-      "length_s": 28,
-      "fits": [
-        "Built to Survive"
-      ],
-      "shows": "foals and adults on stony ground: foal bucks and kicks 2-4 s, adults with foals 12-17 s, single foal standing 20-28 s; no real fight"
-    },
-    "pixabay:210875": {
-      "status": "verified",
-      "animal": "impala",
-      "wild": true,
-      "length_s": 15,
-      "fits": [
-        "Built to Survive"
-      ],
-      "shows": "impala ram with long horns drinking at a waterhole, static"
-    },
-    "pixabay:27044": {
-      "status": "verified",
-      "animal": "bighorn sheep",
-      "wild": true,
-      "length_s": 25,
-      "fits": [
-        "Built to Survive"
-      ],
-      "shows": "bighorn ram grazing, close-up of curled horns, no contest"
-    },
-    "pixabay:264387": {
-      "status": "unchecked",
-      "animal": "bison",
-      "fits": [
-        "Standoff"
-      ],
-      "shows": "bison bull standing its ground (used in Standoff #4 plan; confirm frames before reuse)"
-    },
-    "pixabay-photo:4551687": {
-      "status": "verified",
-      "animal": "red deer",
-      "shows": "stag roaring with antlers"
-    },
-    "pixabay-photo:4479486": {
-      "status": "verified",
-      "animal": "impala",
-      "shows": "impala ram with long horns drinking"
-    },
-    "pixabay:98392": {
-      "status": "rejected",
-      "shows": "no antler clash"
-    },
-    "pixabay:240271": {
-      "status": "rejected",
-      "shows": "calm kangaroos, no fight"
-    },
-    "pixabay:88010": {
-      "status": "rejected",
-      "shows": "brown bears play-fighting in an enclosure"
-    },
-    "pixabay:117747": {
-      "status": "rejected",
-      "shows": "brown bears play-fighting in an enclosure"
-    },
-    "pixabay:83425": {
-      "status": "rejected",
-      "shows": "sea lions in a zoo pool"
-    },
-    "pixabay:16122": {
-      "status": "rejected",
-      "shows": "elephants in a zoo"
-    },
-    "pixabay:93234": {
-      "status": "rejected",
-      "shows": "zoo deer with a farm goat"
-    },
-    "pixabay:148327": {
-      "status": "rejected",
-      "shows": "farm goats"
-    },
-    "pixabay:120283": {
-      "status": "rejected",
-      "shows": "zebras only grazing"
-    },
-    "pixabay:81465": {
-      "status": "rejected",
-      "shows": "zebras only standing"
-    },
-    "pixabay:201034": {
-      "status": "rejected",
-      "shows": "cormorants on a post, no fight"
-    },
-    "pixabay:70864": {
-      "status": "rejected",
-      "shows": "giraffes far away, no necking"
-    },
-    "pixabay:362146": {
-      "status": "rejected",
-      "shows": "tule elk bull only grazing, no bugle"
-    },
-    "pixabay:329290": {
-      "status": "rejected",
-      "shows": "elk walking in snow"
-    },
-    "pixabay:361063": {
-      "status": "rejected",
-      "shows": "bighorn walking or climbing, no clash"
-    },
-    "pixabay:357413": {
-      "status": "rejected",
-      "shows": "bighorn walking or climbing, no clash"
-    },
-    "pixabay:58459": {
-      "status": "rejected",
-      "shows": "mouflon standing"
-    },
-    "pixabay:348083": {
-      "status": "rejected",
-      "shows": "wild boar tiny in the distance"
-    },
-    "pixabay:342942": {
-      "status": "rejected",
-      "animal": "honey badger and hyena",
-      "ai_generated": true,
-      "shows": "AI generated (labelled on its Pixabay page): honey badger facing two hyenas; never use as real footage"
-    },
-    "pixabay:384520": {
-      "status": "rejected",
-      "animal": "lion",
-      "ai_generated": true,
-      "shows": "roaring lion on a rock: AI generated (labelled on its Pixabay page); never use as real footage"
-    },
-    "pixabay:260755": {
-      "status": "rejected",
-      "animal": "lion",
-      "ai_generated": true,
-      "shows": "lion standing on a plain: AI generated (labelled on its Pixabay page); never use as real footage"
-    },
-    "pixabay:339753": {
-      "status": "verified",
-      "animal": "mongoose",
-      "wild": true,
-      "shows": "mongoose moving and checking around in green grass; page read 2026-12-25, not labelled AI (2026-12-25: in the vertical crop the head is only in frame at 0-1.5 s and 21-25 s; not enough for a Reel, use only as one short beat)"
-    },
-    "pixabay:113403": {
-      "status": "verified",
-      "animal": "European tree frog",
-      "wild": true,
-      "fits": [
-        "Reel"
-      ],
-      "shows": "tree frog on a stem, face and big eye clear in the vertical crop at 1-4 s, turns away late in the clip"
-    },
-    "pixabay:167329": {
-      "status": "verified",
-      "animal": "Japanese macaque",
-      "wild": true,
-      "fits": [
-        "Reel"
-      ],
-      "shows": "red-faced macaque facing the camera then rising, about 4 s, face centred, below the text bar"
-    },
-    "pixabay:3904": {
-      "status": "verified",
-      "animal": "red squirrel",
-      "wild": true,
-      "fits": [
-        "Reel"
-      ],
-      "shows": "squirrel eating on a wooden ledge beside a nest box, face clear at 1-3 s, turns away for a moment about 4 s"
-    },
-    "pixabay:134761": {
-      "status": "verified",
-      "animal": "African elephant",
-      "wild": true,
-      "fits": [
-        "Reel"
-      ],
-      "shows": "31 s: big elephant at 0-4 s, young elephant facing the camera with ears wide at 10-24 s, by a river"
-    },
-    "pixabay:81760": {
-      "status": "verified",
-      "animal": "African elephant",
-      "wild": true,
-      "fits": [
-        "Reel"
-      ],
-      "shows": "7 s: elephant standing in water, facing the camera, centred"
-    },
-    "pixabay:267188": {
-      "status": "verified",
-      "animal": "giraffe",
-      "wild": true,
-      "fits": [
-        "Reel"
-      ],
-      "shows": "two giraffes; back views, and in the vertical crop heads sit under the text bar: too weak as an opening"
-    },
-    "pixabay:132828": {
-      "status": "verified",
-      "animal": "wildebeest",
-      "wild": true,
-      "fits": [
-        "Reel"
-      ],
-      "shows": "dense herd walking past: best opening from 4.6 s, when a bearded head fills the left and centre"
-    },
-    "pixabay:233037": {
-      "status": "verified",
-      "animal": "chameleon",
-      "wild": true,
-      "fits": [
-        "Reel"
-      ],
-      "shows": "extreme close-up of the turning eye and scales, clear at 1-10 s, eye turns away about 12 s"
-    },
-    "pixabay:139512": {
-      "status": "verified",
-      "animal": "wild boar",
-      "wild": true,
-      "fits": [
-        "Reel"
-      ],
-      "shows": "big boar lying in mud facing the camera, centred, whole clip"
-    },
-    "pixabay:90661": {
-      "status": "verified",
-      "animal": "wild boar piglets",
-      "wild": true,
-      "fits": [
-        "Reel"
-      ],
-      "shows": "striped piglets in a sleepy pile, centred"
-    },
-    "pixabay:9891": {
-      "status": "verified",
-      "animal": "hermit crab",
-      "wild": true,
-      "fits": [
-        "Reel"
-      ],
-      "shows": "crab coming out of its shell on coarse sand: face clear at 1-4 s, tips over at 8-12 s"
-    }
+ "_about": "Clip library for Nature Frontiers SA. One entry per media file that someone has looked at frame by frame. status: verified (usable for what 'shows' says) or rejected (never use for what its title claims). The daily task adds entries after checking clip-scout contact sheets or Drive files. Dates a file was posted are NOT kept here: the builder writes them to data/usage.json automatically. Keys: pixabay:<id>, pexels:<id>, pixabay-photo:<id>, pexels-photo:<id>, drive:<Drive file id>.",
+ "clips": {
+  "pixabay:388016": {
+   "status": "verified",
+   "animal": "hippo",
+   "wild": true,
+   "length_s": 7,
+   "fits": [
+    "Standoff"
+   ],
+   "shows": "wild hippo rising from a river at dawn: mouth closed 0-3 s, wide gape with canines 3.5-7 s, head centred"
+  },
+  "pixabay:82210": {
+   "status": "verified",
+   "animal": "hippo",
+   "wild": true,
+   "fits": [
+    "Built to Survive"
+   ],
+   "shows": "two hippos grazing in long grass on a river bank, lower half of frame"
+  },
+  "pixabay:133684": {
+   "status": "verified",
+   "animal": "red deer",
+   "wild": true,
+   "length_s": 16,
+   "fits": [
+    "Standoff"
+   ],
+   "shows": "stag with full antlers among hinds in autumn colours: hinds only 0-4 s, stag in view 4-16 s near centre, roaring head raised about 7.5-11 s, turns head 9-11 s, walks off 14-16 s"
+  },
+  "pixabay:277212": {
+   "status": "verified",
+   "animal": "kangaroo",
+   "wild": true,
+   "fits": [
+    "Wild Rivals"
+   ],
+   "shows": "two kangaroos sparring in daylight beside a building, pawing and grappling the whole clip, centre of frame"
+  },
+  "pixabay:142043": {
+   "status": "verified",
+   "animal": "grey heron and coot",
+   "wild": true,
+   "length_s": 14,
+   "fits": [
+    "Standoff"
+   ],
+   "shows": "heron lands wings spread over a coot on its mound 0-7 s, coot rears up flapping beak open at heron about 7.5-9 s, heron flies off, coots squabble 9-14 s"
+  },
+  "pixabay:81467": {
+   "status": "verified",
+   "animal": "springbok",
+   "wild": true,
+   "length_s": 8,
+   "fits": [
+    "Wild Rivals"
+   ],
+   "shows": "two springbok rams with horns locked, shoving in dust, zebras grazing behind, whole clip"
+  },
+  "pixabay:379273": {
+   "status": "verified",
+   "animal": "rattlesnake",
+   "wild": true,
+   "length_s": 9,
+   "fits": [
+    "Built to Survive"
+   ],
+   "shows": "timber-type rattlesnake moving under a fern on a forest floor (2026-12-25: in the vertical crop the head is hidden by the text bar or out of frame; do not use for a line about the face)"
+  },
+  "pixabay:379274": {
+   "status": "verified",
+   "animal": "rattlesnake",
+   "wild": true,
+   "length_s": 12,
+   "fits": [
+    "Built to Survive"
+   ],
+   "shows": "same snake close up in dead leaves (2026-12-25: in the vertical crop the head is hidden by the text bar or out of frame; do not use for a line about the face)"
+  },
+  "pixabay:210876": {
+   "status": "verified",
+   "animal": "plains zebra",
+   "wild": true,
+   "length_s": 28,
+   "fits": [
+    "Built to Survive"
+   ],
+   "shows": "foals and adults on stony ground: foal bucks and kicks 2-4 s, adults with foals 12-17 s, single foal standing 20-28 s; no real fight"
+  },
+  "pixabay:210875": {
+   "status": "verified",
+   "animal": "impala",
+   "wild": true,
+   "length_s": 15,
+   "fits": [
+    "Built to Survive"
+   ],
+   "shows": "impala ram with long horns drinking at a waterhole, static"
+  },
+  "pixabay:27044": {
+   "status": "verified",
+   "animal": "bighorn sheep",
+   "wild": true,
+   "length_s": 25,
+   "fits": [
+    "Built to Survive"
+   ],
+   "shows": "bighorn ram grazing, close-up of curled horns, no contest"
+  },
+  "pixabay:264387": {
+   "status": "unchecked",
+   "animal": "bison",
+   "fits": [
+    "Standoff"
+   ],
+   "shows": "bison bull standing its ground (used in Standoff #4 plan; confirm frames before reuse)"
+  },
+  "pixabay-photo:4551687": {
+   "status": "verified",
+   "animal": "red deer",
+   "shows": "stag roaring with antlers"
+  },
+  "pixabay-photo:4479486": {
+   "status": "verified",
+   "animal": "impala",
+   "shows": "impala ram with long horns drinking"
+  },
+  "pixabay:98392": {
+   "status": "rejected",
+   "shows": "no antler clash"
+  },
+  "pixabay:240271": {
+   "status": "rejected",
+   "shows": "calm kangaroos, no fight"
+  },
+  "pixabay:88010": {
+   "status": "rejected",
+   "shows": "brown bears play-fighting in an enclosure"
+  },
+  "pixabay:117747": {
+   "status": "rejected",
+   "shows": "brown bears play-fighting in an enclosure"
+  },
+  "pixabay:83425": {
+   "status": "rejected",
+   "shows": "sea lions in a zoo pool"
+  },
+  "pixabay:16122": {
+   "status": "rejected",
+   "shows": "elephants in a zoo"
+  },
+  "pixabay:93234": {
+   "status": "rejected",
+   "shows": "zoo deer with a farm goat"
+  },
+  "pixabay:148327": {
+   "status": "rejected",
+   "shows": "farm goats"
+  },
+  "pixabay:120283": {
+   "status": "rejected",
+   "shows": "zebras only grazing"
+  },
+  "pixabay:81465": {
+   "status": "rejected",
+   "shows": "zebras only standing"
+  },
+  "pixabay:201034": {
+   "status": "rejected",
+   "shows": "cormorants on a post, no fight"
+  },
+  "pixabay:70864": {
+   "status": "rejected",
+   "shows": "giraffes far away, no necking"
+  },
+  "pixabay:362146": {
+   "status": "rejected",
+   "shows": "tule elk bull only grazing, no bugle"
+  },
+  "pixabay:329290": {
+   "status": "rejected",
+   "shows": "elk walking in snow"
+  },
+  "pixabay:361063": {
+   "status": "rejected",
+   "shows": "bighorn walking or climbing, no clash"
+  },
+  "pixabay:357413": {
+   "status": "rejected",
+   "shows": "bighorn walking or climbing, no clash"
+  },
+  "pixabay:58459": {
+   "status": "rejected",
+   "shows": "mouflon standing"
+  },
+  "pixabay:348083": {
+   "status": "rejected",
+   "shows": "wild boar tiny in the distance"
+  },
+  "pixabay:342942": {
+   "status": "rejected",
+   "animal": "honey badger and hyena",
+   "ai_generated": true,
+   "shows": "AI generated (labelled on its Pixabay page): honey badger facing two hyenas; never use as real footage"
+  },
+  "pixabay:384520": {
+   "status": "rejected",
+   "animal": "lion",
+   "ai_generated": true,
+   "shows": "roaring lion on a rock: AI generated (labelled on its Pixabay page); never use as real footage"
+  },
+  "pixabay:260755": {
+   "status": "rejected",
+   "animal": "lion",
+   "ai_generated": true,
+   "shows": "lion standing on a plain: AI generated (labelled on its Pixabay page); never use as real footage"
+  },
+  "pixabay:339753": {
+   "status": "verified",
+   "animal": "mongoose",
+   "wild": true,
+   "shows": "mongoose moving and checking around in green grass; page read 2026-12-25, not labelled AI (2026-12-25: in the vertical crop the head is only in frame at 0-1.5 s and 21-25 s; not enough for a Reel, use only as one short beat)"
+  },
+  "pixabay:113403": {
+   "status": "verified",
+   "animal": "European tree frog",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "tree frog on a stem, face and big eye clear in the vertical crop at 1-4 s, turns away late in the clip"
+  },
+  "pixabay:167329": {
+   "status": "verified",
+   "animal": "Japanese macaque",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "red-faced macaque facing the camera then rising, about 4 s, face centred, below the text bar"
+  },
+  "pixabay:3904": {
+   "status": "verified",
+   "animal": "red squirrel",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "squirrel eating on a wooden ledge beside a nest box, face clear at 1-3 s, turns away for a moment about 4 s"
+  },
+  "pixabay:134761": {
+   "status": "verified",
+   "animal": "African elephant",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "31 s: big elephant at 0-4 s, young elephant facing the camera with ears wide at 10-24 s, by a river"
+  },
+  "pixabay:81760": {
+   "status": "verified",
+   "animal": "African elephant",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "7 s: elephant standing in water, facing the camera, centred"
+  },
+  "pixabay:267188": {
+   "status": "verified",
+   "animal": "giraffe",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "two giraffes; back views, and in the vertical crop heads sit under the text bar: too weak as an opening"
+  },
+  "pixabay:132828": {
+   "status": "verified",
+   "animal": "wildebeest",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "dense herd walking past: best opening from 4.6 s, when a bearded head fills the left and centre"
+  },
+  "pixabay:233037": {
+   "status": "verified",
+   "animal": "chameleon",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "extreme close-up of the turning eye and scales, clear at 1-10 s, eye turns away about 12 s"
+  },
+  "pixabay:139512": {
+   "status": "verified",
+   "animal": "wild boar",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "big boar lying in mud facing the camera, centred, whole clip"
+  },
+  "pixabay:90661": {
+   "status": "verified",
+   "animal": "wild boar piglets",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "striped piglets in a sleepy pile, centred"
+  },
+  "pixabay:9891": {
+   "status": "verified",
+   "animal": "hermit crab",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "crab coming out of its shell on coarse sand: face clear at 1-4 s, tips over at 8-12 s"
+  },
+  "pixabay:263733": {
+   "status": "verified",
+   "animal": "lion",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "lioness with two cubs, 12 s: a cub faces the camera at 2-5 s, climbs on its mother 6-10 s; mother's face is mostly above the text bar (uploader MikoEP; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:210587": {
+   "status": "verified",
+   "animal": "Nile crocodile",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "crocodile slides from long grass into brown water: body in grass 1-4 s, head clear 5-8 s, back only after 9 s (uploader NTbk; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:64747": {
+   "status": "verified",
+   "animal": "meerkat",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "one meerkat standing upright facing the camera, whole clip, still; use move none or the eyes go under the text bar (uploader danydory; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:126216": {
+   "status": "verified",
+   "animal": "African elephant",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "tiny calf walking between big family members, 9 s, calf centred low in the frame whole clip (South Africa) (uploader gavinllo; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:126212": {
+   "status": "verified",
+   "animal": "African elephant",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "family at a waterhole with kudu behind, calf at 1 s, adult drinking 4-7 s, backs at 9 s (South Africa) (uploader gavinllo; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:126213": {
+   "status": "verified",
+   "animal": "African elephant",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "one elephant facing the camera, pours water into its mouth 1-3 s, trunk hanging 5-11 s (South Africa) (uploader gavinllo; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:126214": {
+   "status": "verified",
+   "animal": "African elephant",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "family drinking in a row at a pool, best at 5-11 s (South Africa) (uploader gavinllo; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:126210": {
+   "status": "verified",
+   "animal": "African elephant",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "tusker walking across open ground, side view, clear whole clip (South Africa) (uploader gavinllo; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:31773": {
+   "status": "verified",
+   "animal": "African elephant",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "side view walking in green grass; face partly out of frame, tusk visible from 7 s: weak opening (uploader victoriabbosa; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:70877": {
+   "status": "verified",
+   "animal": "African elephant",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "elephant wading and drinking in golden light, trunk to mouth 2-7 s (uploader mds524680; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:200825": {
+   "status": "verified",
+   "animal": "village weaver (black-headed male)",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "male hangs upside down under its nest beating yellow wings 1-7 s; nearly out of frame after 8 s (uploader TerraCeu; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:26853": {
+   "status": "verified",
+   "animal": "baya weaver (Asia)",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "male at a long woven nest 1-3 s, female-type bird on the nest 5-7 s, nest only after 9 s (uploader powerp540; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:264360": {
+   "status": "verified",
+   "animal": "lion",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "6 s: dark-maned male lifts head 1-3 s, face to camera 3.2-4.2 s, then stands and walks (uploader MikoEP; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:204961": {
+   "status": "verified",
+   "animal": "secretarybird",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "walking in tall grass, head clear 2-7 s, head down searching 8-12 s (uploader TerraCeu; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:117992": {
+   "status": "verified",
+   "animal": "giraffe",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "two or three giraffes standing at a pan with springbok behind, whole clip (uploader Meditation_hypnosis; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:127810": {
+   "status": "verified",
+   "animal": "giraffe",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "6 s vertical clip: giraffe walking in green grass, whole body in frame, side view (uploader ucuzucuyorum; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:50526": {
+   "status": "verified",
+   "animal": "red-billed hornbill",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "bird on a thorn branch, red bill clear in profile 3-5 s and 7-12 s (uploader sjahanmi; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:133123": {
+   "status": "verified",
+   "animal": "dung beetle",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "shiny black beetle climbing grass stems, close-up, centred, whole clip; not rolling dung (uploader fotoblend; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:133586": {
+   "status": "verified",
+   "animal": "hippo",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "group of hippos asleep side by side on sand, faces close up, almost still, 13 s (uploader RoyBuri; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:134898": {
+   "status": "verified",
+   "animal": "giraffe",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "giraffe standing on a dirt road facing the camera, small, car frame at the sides, 33 s (uploader Teshy; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:213835": {
+   "status": "verified",
+   "animal": "plains zebra",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "herd running on red-brown ground, filmed from the air, 25 s, animals small (uploader NTbk; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:44878": {
+   "status": "verified",
+   "animal": "white-throated kingfisher (Asia)",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "bird ruffling its feathers on a branch; beak and head under the text bar: weak opening (uploader powerp540; page read 2027-01-01, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:216163": {
+   "status": "rejected",
+   "shows": "leopard on a branch: face is out of the vertical crop (checked 2027-01-01)"
+  },
+  "pixabay:10796": {
+   "status": "rejected",
+   "shows": "crocodile on a beach from far above, too small (checked 2027-01-01)"
+  },
+  "pixabay:13024": {
+   "status": "rejected",
+   "shows": "blurred crocodile skin, then only water (checked 2027-01-01)"
+  },
+  "pixabay:112363": {
+   "status": "rejected",
+   "shows": "giraffe from behind (checked 2027-01-01)"
+  },
+  "pixabay:134764": {
+   "status": "rejected",
+   "shows": "vervet monkey sitting on a fence (checked 2027-01-01)"
+  },
+  "pixabay:114914": {
+   "status": "rejected",
+   "shows": "male lion cut together from different shots, origin unclear (checked 2027-01-01)"
+  },
+  "pixabay:110529": {
+   "status": "rejected",
+   "shows": "zebra body only, head out of frame (checked 2027-01-01)"
+  },
+  "pixabay:165183": {
+   "status": "rejected",
+   "shows": "fish eagle on a black background, page address says park: probably captive (checked 2027-01-01)"
+  },
+  "pixabay:202630": {
+   "status": "rejected",
+   "shows": "hippo backs only (checked 2027-01-01)"
+  },
+  "pixabay:204146": {
+   "status": "rejected",
+   "shows": "hippos beside a wall, same uploader filmed hippos at a zoo (checked 2027-01-01)"
+  },
+  "pixabay:205541": {
+   "status": "rejected",
+   "shows": "hippos at a zoo (checked 2027-01-01)"
+  },
+  "pixabay:53486": {
+   "status": "rejected",
+   "shows": "cheetah, tagged zoo (checked 2027-01-01)"
+  },
+  "pixabay:165689": {
+   "status": "rejected",
+   "shows": "cheetah on green screen (checked 2027-01-01)"
+  },
+  "pixabay:123048": {
+   "status": "rejected",
+   "shows": "rhino in a zoo (checked 2027-01-01)"
+  },
+  "pixabay:123027": {
+   "status": "rejected",
+   "shows": "elephant, tagged zoo (checked 2027-01-01)"
+  },
+  "pixabay:146076": {
+   "status": "rejected",
+   "shows": "elephant in a zoo (checked 2027-01-01)"
+  },
+  "pixabay:215845": {
+   "status": "rejected",
+   "shows": "Asian elephants, not African; not looked at (checked 2027-01-01)"
+  },
+  "pixabay:249455": {
+   "status": "rejected",
+   "shows": "jaguar, titled as a leopard (checked 2027-01-01)"
+  },
+  "pixabay:307557": {
+   "status": "rejected",
+   "ai_generated": true,
+   "shows": "labelled AI generated on its Pixabay page (2027-01-01)"
+  },
+  "pixabay:306429": {
+   "status": "rejected",
+   "ai_generated": true,
+   "shows": "labelled AI generated on its Pixabay page (2027-01-01)"
+  },
+  "pixabay:290251": {
+   "status": "rejected",
+   "ai_generated": true,
+   "shows": "labelled AI generated on its Pixabay page (2027-01-01)"
+  },
+  "pixabay:311924": {
+   "status": "rejected",
+   "shows": "looks AI-made (splashing hippo) (checked 2027-01-01)"
   }
+ }
 }
