@@ -14,7 +14,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SAST = D.timezone(D.timedelta(hours=2))      # South Africa has no summer time
 BOT = "nf-autopilot@"                         # GitHub's own daily saves do not count as Claude
-DOUBT = re.compile(r"do not use|too weak|hidden by|only in frame", re.I)
 
 
 def load(path):
@@ -31,20 +30,14 @@ def claude_saves():
             if not mail.startswith(BOT):
                 return D.datetime.fromisoformat(when)
         return None
-    return newest("."), newest("plans", "plans_wm")
+    return newest("."), newest("plans", "plans_wm", ":!plans/2099*")   # 2099 files are only tests
 
 
 def library():
-    """Checked video clips only. Any written doubt about a clip leaves it out."""
-    clips = {}
-    for key, c in load("data/clips.json")["clips"].items():
-        if key.split(":")[0] in ("pixabay", "pexels") and c.get("status") == "verified" \
-                and c.get("wild") is not False and not DOUBT.search(c.get("shows", "")):
-            clips[key] = c["animal"].lower()
-    for name, c in load("wm/approved.json").items():
-        if not DOUBT.search(c.get("shows", "")):
-            clips["wm:" + name] = c["animal"].lower()
-    return clips
+    """Checked clips from backup/clips.json. A clip rejected anywhere in the project is left out."""
+    main = load("data/clips.json")["clips"]
+    return {k: c["animal"].lower() for k, c in load("backup/clips.json")["clips"].items()
+            if main.get(k, {}).get("status", "verified") == "verified"}
 
 
 def beat_key(b):
@@ -115,12 +108,13 @@ def same_animal(a, text):
 def fill(gaps, clips, dates, booked, s):
     """Trial run: give each empty time one checked clip that breaks no repeat rule."""
     dates = {k: set(v) for k, v in dates.items()}
+    african = {k for k, c in load("backup/clips.json")["clips"].items() if c["africa"]}
     shown = [(b["at"].date(), b.get("title") or "") for b in booked]
     plan = []
     for at in gaps:
         day = at.date()
         pick = None
-        for key in sorted(clips, key=lambda k: (len(dates.get(k, ())), k)):
+        for key in sorted(clips, key=lambda k: (len(dates.get(k, ())), k not in african, k)):
             if any(abs((day - d).days) < s["clip_repeat_days"] for d in dates.get(key, ())):
                 continue
             if any(abs((day - d).days) < s["animal_repeat_days"] and same_animal(clips[key], t) for d, t in shown):

@@ -1,0 +1,42 @@
+name: Backup writer practice
+
+# PRACTICE ONLY. Writes and checks scripts, shows them on this page, and keeps nothing in the project.
+# It has no Buffer key and read-only permission, so it cannot post or change anything.
+
+on:
+  workflow_dispatch:
+    inputs:
+      how_many:
+        description: "How many practice scripts (1 to 6)"
+        default: "2"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backup-writer
+
+jobs:
+  write:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Write and check
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          HOW_MANY: ${{ inputs.how_many }}
+        run: |
+          set -o pipefail
+          python backup/writer.py "$HOW_MANY" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: practice-scripts
+          path: backup_out/

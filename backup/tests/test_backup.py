@@ -65,13 +65,14 @@ class Clips(unittest.TestCase):
         got = P.fill([T("2027-01-20T12:10")], {"pixabay:1": "hippo"}, {}, [post("2027-01-22T17:00", "The Hippos Return")], S)
         self.assertIsNone(got[0][1])
 
-    def test_doubtful_and_rejected_clips_are_left_out(self):
-        lib = P.library()
+    def test_rejected_clips_are_left_out(self):
         raw = P.load("data/clips.json")["clips"]
-        for k in lib:
-            if not k.startswith("wm:"):
-                self.assertEqual(raw[k]["status"], "verified")
-                self.assertIsNone(P.DOUBT.search(raw[k]["shows"]))
+        for k in P.library():
+            self.assertEqual(raw.get(k, {}).get("status", "verified"), "verified")
+
+    def test_every_clip_is_complete(self):
+        for k, c in P.load("backup/clips.json")["clips"].items():
+            self.assertTrue(c["animal"] and c["wiki"] and c["starts"] and c["shows"], k)
 
     def test_real_queue_has_no_settings_or_secrets(self):
         q = P.load("backup/make_queue.json")

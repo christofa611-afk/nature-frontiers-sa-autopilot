@@ -1,0 +1,745 @@
+{
+ "_about": "Clips the backup may use. Each was looked at, in the tall 9:16 cut where possible. 'starts' are the only seconds a part may begin at. 'wiki' is the page facts must come from.",
+ "clips": {
+  "pixabay:388016": {
+   "animal": "hippo",
+   "africa": true,
+   "wiki": "Hippopotamus",
+   "starts": [
+    1,
+    3,
+    4
+   ],
+   "shows": "one wild hippo rising from a river at dawn; mouth closed up to 3 s, then a very wide open mouth with large canine teeth"
+  },
+  "pixabay:133684": {
+   "animal": "red deer",
+   "africa": false,
+   "wiki": "Red deer",
+   "starts": [
+    5,
+    7,
+    9
+   ],
+   "shows": "a red deer stag with full antlers among females in autumn colours, head raised and roaring at 7 to 11 s"
+  },
+  "pixabay:277212": {
+   "animal": "kangaroo",
+   "africa": false,
+   "wiki": "Kangaroo",
+   "starts": [
+    1,
+    2,
+    3
+   ],
+   "shows": "two kangaroos sparring, pawing and grappling with their front legs"
+  },
+  "pixabay:142043": {
+   "animal": "grey heron and coot",
+   "africa": false,
+   "wiki": "Eurasian coot",
+   "starts": [
+    1,
+    4,
+    7,
+    9
+   ],
+   "shows": "a grey heron with wings spread stands over a small black coot on its nest mound; the coot rears up with beak open at 7 s"
+  },
+  "pixabay:81467": {
+   "animal": "springbok",
+   "africa": true,
+   "wiki": "Springbok",
+   "starts": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "shows": "two springbok rams with horns locked, pushing each other in dust, zebras grazing behind"
+  },
+  "pixabay:210876": {
+   "animal": "plains zebra",
+   "africa": true,
+   "wiki": "Plains zebra",
+   "starts": [
+    2,
+    12,
+    14,
+    20
+   ],
+   "shows": "zebra adults and foals on stony ground; a foal kicks at 2 s, a single foal stands at 20 s"
+  },
+  "pixabay:210875": {
+   "animal": "impala",
+   "africa": true,
+   "wiki": "Impala",
+   "starts": [
+    1,
+    4,
+    8
+   ],
+   "shows": "one impala ram with long curved horns, head down, drinking at a waterhole"
+  },
+  "pixabay:27044": {
+   "animal": "bighorn sheep",
+   "africa": false,
+   "wiki": "Bighorn sheep",
+   "starts": [
+    1,
+    5,
+    10,
+    15
+   ],
+   "shows": "close view of a bighorn ram grazing, big curled horns"
+  },
+  "pixabay:113403": {
+   "animal": "tree frog",
+   "africa": false,
+   "wiki": "European tree frog",
+   "starts": [
+    1,
+    2,
+    3
+   ],
+   "shows": "a small green tree frog on a plant stem, face and big eye clear"
+  },
+  "pixabay:167329": {
+   "animal": "Japanese macaque",
+   "africa": false,
+   "wiki": "Japanese macaque",
+   "starts": [
+    0,
+    1
+   ],
+   "shows": "a red-faced Japanese macaque looks straight at the camera"
+  },
+  "pixabay:3904": {
+   "animal": "red squirrel",
+   "africa": false,
+   "wiki": "Red squirrel",
+   "starts": [
+    1,
+    2
+   ],
+   "shows": "a red squirrel holding food in its front paws and eating"
+  },
+  "pixabay:134761": {
+   "animal": "African elephant",
+   "africa": true,
+   "wiki": "African bush elephant",
+   "starts": [
+    1,
+    3,
+    10,
+    14,
+    18
+   ],
+   "shows": "a big elephant, then from 10 s a young elephant facing the camera with ears spread, by a river"
+  },
+  "pixabay:81760": {
+   "animal": "African elephant",
+   "africa": true,
+   "wiki": "African bush elephant",
+   "starts": [
+    0,
+    1,
+    2
+   ],
+   "shows": "one elephant standing in water, facing the camera"
+  },
+  "pixabay:132828": {
+   "animal": "wildebeest",
+   "africa": true,
+   "wiki": "Blue wildebeest",
+   "starts": [
+    5,
+    6,
+    7
+   ],
+   "shows": "a dense herd of wildebeest walking past, bearded heads close to the camera"
+  },
+  "pixabay:233037": {
+   "animal": "chameleon",
+   "africa": true,
+   "wiki": "Chameleon",
+   "starts": [
+    1,
+    4,
+    7
+   ],
+   "shows": "extreme close-up of a chameleon's turning eye and scales"
+  },
+  "pixabay:139512": {
+   "animal": "wild boar",
+   "africa": false,
+   "wiki": "Wild boar",
+   "starts": [
+    1,
+    2,
+    3
+   ],
+   "shows": "a big wild boar lying in mud, facing the camera"
+  },
+  "pixabay:90661": {
+   "animal": "wild boar piglets",
+   "africa": false,
+   "wiki": "Wild boar",
+   "starts": [
+    1,
+    2,
+    3
+   ],
+   "shows": "striped wild boar piglets asleep in a pile"
+  },
+  "pixabay:9891": {
+   "animal": "hermit crab",
+   "africa": false,
+   "wiki": "Hermit crab",
+   "starts": [
+    1,
+    3,
+    8
+   ],
+   "shows": "a hermit crab comes out of its shell on coarse sand and tips over at about 8 s"
+  },
+  "pixabay:303916": {
+   "animal": "lion",
+   "africa": true,
+   "wiki": "Lion",
+   "starts": [
+    1,
+    2
+   ],
+   "shows": "a lioness with her mouth open wide, cubs resting against her on a rock"
+  },
+  "pixabay:285702": {
+   "animal": "kangaroo",
+   "africa": false,
+   "wiki": "Kangaroo",
+   "starts": [
+    1,
+    10,
+    20
+   ],
+   "shows": "one brown kangaroo from the side on grass, long back foot and thick tail clear"
+  },
+  "pixabay:287002": {
+   "animal": "kangaroo",
+   "africa": false,
+   "wiki": "Kangaroo",
+   "starts": [
+    3,
+    30
+   ],
+   "shows": "a grey kangaroo sitting up and looking at the camera, front paws together"
+  },
+  "pixabay:80296": {
+   "animal": "ostrich",
+   "africa": true,
+   "wiki": "Common ostrich",
+   "starts": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "shows": "an ostrich walking on dry grass with its head down, feeding"
+  },
+  "pixabay:307786": {
+   "animal": "ostrich",
+   "africa": true,
+   "wiki": "Common ostrich",
+   "starts": [
+    0,
+    1,
+    3,
+    6
+   ],
+   "shows": "a black and white male ostrich walking on stony ground, long legs clear"
+  },
+  "pixabay:3342": {
+   "animal": "sea otter",
+   "africa": false,
+   "wiki": "Sea otter",
+   "starts": [
+    4,
+    9
+   ],
+   "shows": "a sea otter floating on its back in open water"
+  },
+  "pixabay:127475": {
+   "animal": "wildebeest",
+   "africa": true,
+   "wiki": "Blue wildebeest",
+   "starts": [
+    0,
+    1
+   ],
+   "shows": "dark shapes of a wildebeest herd in orange dust at sunset"
+  },
+  "pixabay:290523": {
+   "animal": "wildebeest",
+   "africa": true,
+   "wiki": "Blue wildebeest",
+   "starts": [
+    0,
+    1,
+    4
+   ],
+   "shows": "from high above, a long line of wildebeest walking over dry yellow land"
+  },
+  "pixabay:65302": {
+   "animal": "grass snake",
+   "africa": false,
+   "wiki": "Grass snake",
+   "starts": [
+    0,
+    1,
+    2
+   ],
+   "shows": "a grass snake swimming with its head above dark water, pale collar behind the head"
+  },
+  "pixabay:80027": {
+   "animal": "white-backed vulture",
+   "africa": true,
+   "wiki": "White-backed vulture",
+   "starts": [
+    0,
+    2,
+    3
+   ],
+   "shows": "one vulture sitting in a thorn tree, long almost bare neck"
+  },
+  "pixabay:289882": {
+   "animal": "harbour seal",
+   "africa": false,
+   "wiki": "Harbor seal",
+   "starts": [
+    0,
+    3,
+    6
+   ],
+   "shows": "harbour seals resting on wet rocks by the sea, one lifting its head and tail"
+  },
+  "pixabay:249461": {
+   "animal": "impala and zebra",
+   "africa": true,
+   "wiki": "Impala",
+   "starts": [
+    1,
+    3,
+    4
+   ],
+   "shows": "impala with long horns feeding in golden grass, zebras grazing behind"
+  },
+  "pixabay:81786": {
+   "animal": "African elephant",
+   "africa": true,
+   "wiki": "African bush elephant",
+   "starts": [
+    0,
+    1,
+    2
+   ],
+   "shows": "elephants deep in a river, only heads and backs above the water"
+  },
+  "pixabay:244754": {
+   "animal": "sea turtle",
+   "africa": true,
+   "wiki": "Green sea turtle",
+   "starts": [
+    1,
+    3
+   ],
+   "shows": "a green sea turtle swimming low over coral and sand"
+  },
+  "pixabay:273307": {
+   "animal": "red fox",
+   "africa": false,
+   "wiki": "Red fox",
+   "starts": [
+    1,
+    2,
+    3
+   ],
+   "shows": "a red fox walking straight towards the camera, looking ahead"
+  },
+  "pixabay:303275": {
+   "animal": "praying mantis",
+   "africa": true,
+   "wiki": "Mantis",
+   "starts": [
+    1,
+    2,
+    3
+   ],
+   "shows": "a green praying mantis on a ledge, front legs folded, dark background"
+  },
+  "pixabay:91706": {
+   "animal": "praying mantis",
+   "africa": true,
+   "wiki": "Mantis",
+   "starts": [
+    1,
+    3
+   ],
+   "shows": "close-up of a green mantis's head and big eyes, the head turns"
+  },
+  "pixabay:145931": {
+   "animal": "grey heron",
+   "africa": true,
+   "wiki": "Grey heron",
+   "starts": [
+    1,
+    2,
+    3
+   ],
+   "shows": "a grey heron standing in shallow water and cleaning its feathers"
+  },
+  "pixabay:4250": {
+   "animal": "hedgehog",
+   "africa": false,
+   "wiki": "European hedgehog",
+   "starts": [
+    1,
+    2,
+    3
+   ],
+   "shows": "close view of a hedgehog in green grass, spines and face clear"
+  },
+  "pixabay:4251": {
+   "animal": "hedgehog",
+   "africa": false,
+   "wiki": "European hedgehog",
+   "starts": [
+    1,
+    2
+   ],
+   "shows": "close-up of a hedgehog's face and nose in green grass"
+  },
+  "pixabay:178826": {
+   "animal": "honey bee",
+   "africa": true,
+   "wiki": "Western honey bee",
+   "starts": [
+    1,
+    2,
+    3
+   ],
+   "shows": "a honey bee feeding in the yellow centre of a pink flower"
+  },
+  "pixabay:148178": {
+   "animal": "leafcutter ant",
+   "africa": false,
+   "wiki": "Leafcutter ant",
+   "starts": [
+    1,
+    4,
+    10,
+    19
+   ],
+   "shows": "ants carrying cut pieces of green leaf at the hole of their nest"
+  },
+  "pixabay:145942": {
+   "animal": "common kingfisher",
+   "africa": false,
+   "wiki": "Common kingfisher",
+   "starts": [
+    1,
+    3,
+    4
+   ],
+   "shows": "a blue and orange kingfisher sitting on a branch in green leaves, long beak clear"
+  },
+  "pixabay:345244": {
+   "animal": "common kingfisher",
+   "africa": false,
+   "wiki": "Common kingfisher",
+   "starts": [
+    0,
+    1
+   ],
+   "shows": "a small blue and orange kingfisher on a bare twig above pale water"
+  },
+  "pixabay:115177": {
+   "animal": "king penguin",
+   "africa": false,
+   "wiki": "King penguin",
+   "starts": [
+    1,
+    2
+   ],
+   "shows": "a brown fluffy king penguin chick standing among adults"
+  },
+  "pixabay:115176": {
+   "animal": "king penguin",
+   "africa": false,
+   "wiki": "King penguin",
+   "starts": [
+    1,
+    3
+   ],
+   "shows": "a group of adult king penguins standing close together"
+  },
+  "pixabay:391": {
+   "animal": "woodpecker",
+   "africa": false,
+   "wiki": "Great spotted woodpecker",
+   "starts": [
+    1,
+    2
+   ],
+   "shows": "a black, white and red woodpecker on a tree trunk"
+  },
+  "pixabay:341429": {
+   "animal": "woodpecker",
+   "africa": false,
+   "wiki": "Great spotted woodpecker",
+   "starts": [
+    1,
+    2
+   ],
+   "shows": "a woodpecker holding on to the side of a dark tree trunk"
+  },
+  "pixabay:142044": {
+   "animal": "common crane",
+   "africa": false,
+   "wiki": "Common crane",
+   "starts": [
+    1,
+    6,
+    16
+   ],
+   "shows": "cranes flying in and landing in a green field, then standing together"
+  },
+  "pixabay:19666": {
+   "animal": "garden spider",
+   "africa": false,
+   "wiki": "Orb-weaver spider",
+   "starts": [
+    1,
+    2,
+    4
+   ],
+   "shows": "a striped spider hanging under its web, long legs moving"
+  },
+  "pixabay:244242": {
+   "animal": "African elephant",
+   "africa": true,
+   "wiki": "African bush elephant",
+   "starts": [
+    1,
+    5,
+    10
+   ],
+   "shows": "two desert elephants standing close with a small calf between them, sand dunes behind"
+  },
+  "pixabay:127810": {
+   "animal": "giraffe",
+   "africa": true,
+   "wiki": "Giraffe",
+   "starts": [
+    0,
+    1,
+    2
+   ],
+   "shows": "one giraffe walking across green savanna, whole body in view"
+  },
+  "pixabay:126216": {
+   "animal": "African elephant",
+   "africa": true,
+   "wiki": "African bush elephant",
+   "starts": [
+    1,
+    3,
+    5
+   ],
+   "shows": "a very small elephant calf walking between two bigger elephants"
+  },
+  "pixabay:258583": {
+   "animal": "African elephant",
+   "africa": true,
+   "wiki": "African bush elephant",
+   "starts": [
+    2,
+    7,
+    12
+   ],
+   "shows": "an elephant family with a calf walking in a line through dust on rocky ground"
+  },
+  "pixabay:81702": {
+   "animal": "giraffe",
+   "africa": true,
+   "wiki": "Giraffe",
+   "starts": [
+    1,
+    5,
+    10
+   ],
+   "shows": "a small group of giraffes, one young, standing still on open ground by trees"
+  },
+  "pixabay:134898": {
+   "animal": "giraffe",
+   "africa": true,
+   "wiki": "Giraffe",
+   "starts": [
+    2,
+    10,
+    18
+   ],
+   "shows": "one giraffe standing in the middle of a dirt road, facing the camera"
+  },
+  "pixabay:180699": {
+   "animal": "African elephant",
+   "africa": true,
+   "wiki": "African bush elephant",
+   "starts": [
+    1,
+    7,
+    14
+   ],
+   "shows": "a large elephant with long tusks walking over dry ground, a second elephant ahead of it from 13 s"
+  },
+  "pixabay:126212": {
+   "animal": "African elephant",
+   "africa": true,
+   "wiki": "African bush elephant",
+   "starts": [
+    2,
+    5,
+    9
+   ],
+   "shows": "an elephant family at the edge of a small waterhole"
+  },
+  "wm:File:Porcupine caribou (Rangifer tarandus granti) in Alaska.ogv": {
+   "animal": "caribou",
+   "wiki": "Reindeer",
+   "starts": [
+    6,
+    12,
+    18
+   ],
+   "shows": "bulls with large antlers on a rocky slope, centred",
+   "africa": false
+  },
+  "wm:File:Bald Eagles (18731656064).webm": {
+   "animal": "bald eagle",
+   "wiki": "Bald eagle",
+   "starts": [
+    1,
+    6,
+    12
+   ],
+   "shows": "flying, then sitting on a big stick nest, then flying",
+   "africa": false
+  },
+  "wm:File:Schwarzfußalbatros (Phoebastria nigripes), Paarungstanz (Balz) im Midway Atoll National Wildlife Refuge.webm": {
+   "animal": "black-footed albatross",
+   "wiki": "Black-footed albatross",
+   "starts": [
+    1,
+    6,
+    12
+   ],
+   "shows": "pair doing a courtship dance, centred",
+   "africa": false
+  },
+  "wm:File:Trumpeter swan family group on Seedskadee National Wildlife Refuge (26473603169).webm": {
+   "animal": "trumpeter swan",
+   "wiki": "Trumpeter swan",
+   "starts": [
+    1,
+    8,
+    16
+   ],
+   "shows": "family resting and preening on water, centred",
+   "africa": false
+  },
+  "wm:File:Bull moose on Seedskadee National Wildlife Refuge (37881467065).webm": {
+   "animal": "moose",
+   "wiki": "Moose",
+   "starts": [
+    2,
+    10,
+    20
+   ],
+   "shows": "bull feeding, head just right of centre",
+   "africa": false
+  },
+  "wm:File:Moose at Seedskadee National Wildlife Refuge (44827612214).webm": {
+   "animal": "moose",
+   "wiki": "Moose",
+   "starts": [
+    3,
+    4
+   ],
+   "shows": "bull and another moose in golden light, partly behind bushes",
+   "africa": false
+  },
+  "wm:File:Laysan albatross takes off (54765778696).webm": {
+   "animal": "Laysan albatross",
+   "wiki": "Laysan albatross",
+   "starts": [
+    0,
+    3,
+    6
+   ],
+   "shows": "young bird trying to take off from the sea",
+   "africa": false
+  },
+  "wm:File:Swainson's hawk on Seedskadee National Wildlife Refuge (36648833930).webm": {
+   "animal": "Swainson's hawk",
+   "wiki": "Swainson's hawk",
+   "starts": [
+    1,
+    5,
+    9
+   ],
+   "shows": "perched, centred, white sky",
+   "africa": false
+  },
+  "wm:File:Black-footed albatross feeding (55329262558).webm": {
+   "animal": "black-footed albatross",
+   "wiki": "Black-footed albatross",
+   "starts": [
+    1,
+    3,
+    10
+   ],
+   "shows": "0-8 s a fluffy chick alone, 9-15 s an adult with the chick",
+   "africa": false
+  },
+  "wm:File:Osprey Near St Mary (25569142203).webm": {
+   "animal": "osprey",
+   "wiki": "Osprey",
+   "starts": [
+    1,
+    4,
+    6
+   ],
+   "shows": "perched on a dead tree, a little left of centre",
+   "africa": false
+  },
+  "wm:File:American White Pelicans (27114572567).webm": {
+   "animal": "American white pelican",
+   "wiki": "American white pelican",
+   "starts": [
+    0,
+    1
+   ],
+   "shows": "group preening, centred",
+   "africa": false
+  },
+  "wm:File:Dean Creek Elk 3 (10862141364).webm": {
+   "animal": "Roosevelt elk",
+   "wiki": "Elk",
+   "starts": [
+    2,
+    3
+   ],
+   "shows": "bull walks across in front of the herd",
+   "africa": false
+  }
+ }
+}

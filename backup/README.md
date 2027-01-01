@@ -22,6 +22,8 @@ What it does now, once a day (and when you press "Run workflow"):
 | `rules.py` | the strict checks every backup post must pass, done by code, not by AI |
 | `buffer_key.py` | checks the Buffer key (reads only); run by "Check backup keys" |
 | `gemini.py` | talks to Google Gemini's free plan |
+| `clips.json` | the clips the backup may use, each one looked at |
+| `writer.py` | writes and checks practice scripts (action "Backup writer practice") |
 | `tests/` | proof that the above works |
 
 GitHub cannot look inside Make on Make's Free plan, so `make_queue.json` is a copy that
