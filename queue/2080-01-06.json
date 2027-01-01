@@ -11,7 +11,7 @@
         {
           "query": "",
           "pixabay_id": 263733,
-          "start": 2,
+          "start": 3,
           "move": "none",
           "text": "SIX SECRET WEEKS",
           "say": "She hid them from her own family."
@@ -49,7 +49,7 @@
           "pixabay_id": 263733,
           "start": 6,
           "move": "none",
-          "text": "READY TO MEET EVERYONE",
+          "text": "READY FOR THE PRIDE",
           "say": "When they can keep up, she leads them out to meet the others."
         },
         {
@@ -75,7 +75,7 @@
         {
           "query": "",
           "pixabay_id": 210587,
-          "start": 5,
+          "start": 5.7,
           "move": "none",
           "text": "CHECK THE GRASS",
           "say": "The danger is not only in the water."
@@ -148,7 +148,7 @@
           "query": "",
           "pixabay_id": 64747,
           "start": 4,
-          "move": "in",
+          "move": "none",
           "text": "SKY OR GROUND?",
           "say": "An eagle above, or a jackal on the ground?"
         },
@@ -160,14 +160,14 @@
           "text": "NOT JUST NOISE",
           "say": "Scientists found that meerkats use different calls for different dangers.",
           "card": {
-            "big": "Two alarms",
+            "big": "2 alarms",
             "small": "one for the sky, another for the ground"
           }
         },
         {
           "query": "",
           "pixabay_id": 64747,
-          "start": 2,
+          "start": 3,
           "move": "none",
           "text": "EAGLE COMING",
           "say": "A bird of prey can send everyone running for a hole."
@@ -175,8 +175,8 @@
         {
           "query": "",
           "pixabay_id": 64747,
-          "start": 6,
-          "move": "left",
+          "start": 1.5,
+          "move": "none",
           "text": "SNAKE NEARBY",
           "say": "But for a snake, they may gather together and crowd it."
         },
@@ -185,7 +185,7 @@
           "pixabay_id": 64747,
           "start": 1,
           "move": "none",
-          "text": "ONE GUARD, MANY LUNCHES",
+          "text": "ONE GUARD",
           "say": "So one meerkat watches, and the others can eat in peace.",
           "loop": true
         }
@@ -275,7 +275,7 @@
         {
           "query": "",
           "pixabay_id": 200825,
-          "start": 4,
+          "start": 3.5,
           "move": "none",
           "text": "WHY UPSIDE DOWN?",
           "say": "But why is he hanging upside down and flapping like that?"
@@ -291,7 +291,7 @@
         {
           "query": "",
           "pixabay_id": 200825,
-          "start": 5,
+          "start": 3,
           "move": "none",
           "text": "SHE CHECKS THE WORK",
           "say": "A female may go inside and test it before she decides."
@@ -301,7 +301,7 @@
           "pixabay_id": 200825,
           "start": 1.5,
           "move": "none",
-          "text": "NO SECOND CHANCES",
+          "text": "TIME IS SHORT",
           "say": "If the nest gets old and brown, he may tear it down.",
           "card": {
             "big": "Try again",
