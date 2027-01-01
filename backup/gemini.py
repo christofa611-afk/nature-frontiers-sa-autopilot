@@ -50,34 +50,41 @@ def models():
     return sorted(names, key=lambda n: ("lite" in n, -ver(n), "preview" in n))
 
 
-_works = []
+_line = []                                   # models still in use, best first
+_works = []                                  # models that gave an answer
 
 
 def ask(prompt, images=(), as_json=True, temperature=0.9):
-    """Send a prompt (and JPEG pictures). Tries the next free model when one is busy or not free."""
+    """Send a prompt (and JPEG pictures). Each model has its own free limit, so a busy one goes
+    to the back of the line; one that is not free or no longer offered is dropped for this run."""
     parts = [{"text": prompt}] + [{"inline_data": {"mime_type": "image/jpeg",
                                                    "data": base64.b64encode(i).decode()}} for i in images]
     cfg = {"temperature": temperature}
     if as_json:
         cfg["responseMimeType"] = "application/json"
+    if not _line:
+        _line.extend(models())
     why = "no model"
-    for name in (_works or models())[:6]:
-        for wait in (0, 20):
-            time.sleep(wait)
+    for turn in range(2):
+        for name in list(_line):
             try:
                 r = call(f"models/{name}:generateContent",
                          {"contents": [{"role": "user", "parts": parts}], "generationConfig": cfg})
                 text = "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"]
                                if not p.get("thought"))
                 out = json.loads(text) if as_json else text
-                _works[:] = [name] + [m for m in _works if m != name]
+                if name not in _works:
+                    _works.append(name)
                 return out
             except Unavailable as e:
                 why = f"{name}: {e}"
-                if not re.match(r"code (429|500|503)", str(e)):
-                    break
+                _line.remove(name)
+                if re.match(r"code (429|5\d\d)|TimeoutError|URLError", str(e)):
+                    _line.append(name)
             except (KeyError, IndexError, ValueError):
                 why = f"{name}: unreadable answer"
+        if turn == 0:
+            time.sleep(65)                   # the per-minute limits start again
     raise Unavailable(why)
 
 
