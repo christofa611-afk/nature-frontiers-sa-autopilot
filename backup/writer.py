@@ -42,9 +42,11 @@ def plain(t):
 
 
 def proved(quote, source):
-    """The copied sentence must be at least 5 words and really be in the source."""
-    q = plain(quote or "")
-    return len(q.split()) >= 5 and q in plain(source)
+    """Every copied piece must really be on the page. Pieces may be joined with "..."; each needs 4 words, 5 in all."""
+    pieces = [plain(q) for q in re.split(r"\.\.\.|\u2026|\[\.*\]", quote or "")]
+    pieces = [q for q in pieces if q]
+    page = plain(source)
+    return bool(pieces) and sum(len(q.split()) for q in pieces) >= 5 and all(len(q.split()) >= 4 and q in page for q in pieces)
 
 
 def old_posts():
@@ -129,7 +131,7 @@ THE ONE IDEA: {idea}
 THE ONLY FACTS YOU MAY USE (keep words like "may", "often", "some", "up to"):
 {chr(10).join(f"{i}. {f['fact']}" for i, f in enumerate(facts, 1))}
 
-Say nothing about the animal that is not in these facts or visible in the video. No reasons, purposes or feelings of your own.
+Good writing here is plain and close to the facts. Say nothing about the animal that is not in these facts or visible in the video. No reasons, purposes or feelings of your own.
 Story: part 1 surprises, part 2 asks the question everybody now has, parts 3 and 4 explain it step by step, part 5 answers
 part 1 with the most satisfying fact. Each part must make the next one needed. Never say the same thing twice.
 {"Part 1 is fixed. Use exactly: " + json.dumps(first) if first and not any("part 1" in p or "opening" in p or "first" in p or first["say"][:20] in p for p in problems) else ""}
@@ -144,7 +146,8 @@ Return JSON:
 - Part 1 "say": 4 to 9 words. Parts 2 to 5: 7 to 13 words each. Count them.
 - "text": 2 to 4 words, adding to the voice, not repeating it.
 - "caption": the first line is a question people search for, then its answer. Then 2 or 3 short sentences from the facts.
-  The last sentence is one honest question people would like to answer. 50 to 100 words, no hashtags.
+  The last sentence is one easy question about the viewer's own experience or opinion, such as "Have you ever heard one?".
+  50 to 100 words, no hashtags. Do not sum up the idea in big words ("a rich variety of"); say the plain facts.
 - "comment": one sentence of 8 to 20 words that repeats one of the facts. No link.
 - Never use: kill, blood, brutal, deadly, fatal, savage, epic, insane, unbelievable, today, tomorrow, this week.
 - Never ask for likes, shares, tags, votes, comments or follows. Never say an animal is safe to touch or approach.
@@ -165,7 +168,8 @@ TEXT TO CHECK:
 {json.dumps({"title": post["title"], "voice": lines, "screen": [b["text"] for b in post["beats"]], "caption": post["caption"], "comment": post["comment_sentence"]}, ensure_ascii=False)}
 
 Return JSON: {{"claims": [{{"claim": "...", "about": "animal" or "video", "verdict": "true" or "false" or "unsure",
-"quote": "for an animal claim: the exact words from the SOURCE that prove it, copied character for character, at least 5 words"}}],
+"quote": "for an animal claim: the exact words from the SOURCE that prove it, copied character for character, at least 5 words.
+If a claim joins two facts, join the two copied pieces with ' ... '"}}],
 "picture_problems": [...], "tone_problems": [...]}}
 
 - claims: EVERY factual claim in the title, voice, screen words, caption and comment. Questions, and hooks such as
@@ -225,9 +229,12 @@ def write(at, key, clip, source, history, links, same_day):
     pin = {"drive_id": key} if site == "wm" else {f"{site}_id": int(ident)}
     link = next(l for l in links if l not in same_day)
     try:
-        f = gemini.ask(facts_brief(clip, source, used), temperature=0.6)
-        facts = [x for x in f["facts"] if proved(x.get("quote"), source)]
-        idea = f["idea"]
+        for _ in range(2):
+            f = gemini.ask(facts_brief(clip, source, used), temperature=0.6)
+            facts = [x for x in f["facts"] if proved(x.get("quote"), source)]
+            idea = f["idea"]
+            if len(facts) >= 4:
+                break
     except (gemini.Unavailable, KeyError, TypeError, AttributeError) as e:
         return None, [f"no facts: {e}"]
     log = [f"idea: {idea}", f"{len(facts)} facts proved word for word from the source"]

@@ -39,6 +39,11 @@ class Writer(unittest.TestCase):
             self.assertIsNone(self.run_it(facts=dict(FACTS, **change)), change)
         self.assertIsNone(self.run_it(idea={"idea": "x", "facts": [{"fact": "x", "quote": made_up}] * 8}))
 
+    def test_joined_quotes_must_all_be_real(self):
+        self.assertTrue(W.proved("Rams with good territories ... Springbok live on open plains", SOURCE))
+        self.assertFalse(W.proved("Rams with good territories ... and they never sleep at night", SOURCE))
+        self.assertFalse(W.proved("Rams ... open plains", SOURCE))
+
     def test_bad_answers_mean_no_post(self):
         self.assertIsNone(self.run_it(answer={}))
         self.assertIsNone(self.run_it(answer=dict(ANSWER, title="The Deadly Ram")))
