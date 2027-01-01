@@ -19,17 +19,20 @@ class Waking(unittest.TestCase):
     def state(self, save, plan, copied, gaps=(1,)):
         return P.decide(self.now, T(save), T(plan), T(copied), list(gaps), S)[0]
 
-    def test_asleep_when_claude_worked_recently(self):
-        self.assertEqual(self.state("2027-01-19T08:00", "2027-01-10T08:00", "2027-01-11T08:00"), "ASLEEP")
-
-    def test_awake_after_48_hours(self):
-        self.assertEqual(self.state("2027-01-18T07:00", "2027-01-10T08:00", "2027-01-11T08:00"), "AWAKE")
+    def test_awake_when_the_copy_is_fresh(self):
+        self.assertEqual(self.state("2027-01-19T08:00", "2027-01-10T08:00", "2027-01-11T08:00"), "AWAKE")
 
     def test_asleep_when_full(self):
         self.assertEqual(self.state("2027-01-10T07:00", "2027-01-10T08:00", "2027-01-11T08:00", ()), "ASLEEP")
 
-    def test_blocked_when_make_copy_is_old(self):
-        self.assertEqual(self.state("2027-01-10T07:00", "2027-01-12T08:00", "2027-01-11T08:00"), "BLOCKED")
+    def test_old_copy_blocks_until_claude_is_away(self):
+        self.assertEqual(self.state("2027-01-19T07:00", "2027-01-12T08:00", "2027-01-11T08:00"), "BLOCKED")
+        self.assertEqual(self.state("2027-01-10T07:00", "2027-01-12T08:00", "2027-01-11T08:00"), "CAREFUL")
+
+    def test_careful_never_fills_17_00(self):
+        gaps = [T("2027-01-20T12:10"), T("2027-01-20T17:00"), T("2027-01-20T21:50")]
+        self.assertEqual(len(P.may_fill(gaps, "CAREFUL")), 2)
+        self.assertEqual(P.may_fill(gaps, "BLOCKED"), [])
 
 
 class Slots(unittest.TestCase):

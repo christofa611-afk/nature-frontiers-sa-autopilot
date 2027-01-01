@@ -2,7 +2,9 @@
 
 These only ever add to POLICY-FACEBOOK.md. If a check is unsure, the post is left out."""
 import difflib
+import json
 import re
+from pathlib import Path
 
 BANNED = r"\b(brutal\w*|fatal\w*|savage\w*|kill\w*|deadly|destroy\w*|gore|gory|blood\w*|carcass\w*|insane\w*|unbelievabl\w*|epic)\b"
 BAIT = (r"like if|comment (yes|no|your|below)|\bvote\b|pick a side|\btag (a|your|\d+|someone)|share (if|with|this|before)"
@@ -11,6 +13,12 @@ DATED = r"\b(today|tomorrow|yesterday|tonight|this (week|month|year)|breaking|ju
 DANGER = r"\b(safe to (touch|feed|approach|hold|pet)|harmless|go (pet|touch|feed))\b"
 LINK = r"https?://|www\.|\b[\w-]+\.(com|org|net|co\.za|link|ly)\b"
 NO_START = r"^(hello|hi|hey|welcome|meet the|did you know)\b"
+
+_EXTRA = Path(__file__).with_name("extra_banned.json")     # only ever grows; see policy.py
+
+
+def extra_banned():
+    return json.loads(_EXTRA.read_text())["phrases"] if _EXTRA.exists() else []
 
 
 def norm(t):
@@ -46,6 +54,9 @@ def check(post, message, clips, clip_key, links, history=(), same_day_links=()):
         m = re.search(pat, text, re.I)
         if m:
             say(f"{name}: '{m[0]}'")
+    for phrase in extra_banned():
+        if re.search(r"\b" + re.escape(phrase) + r"\b", everything, re.I):
+            say(f"phrase Facebook now warns about: '{phrase}'")
     if re.search(r"\btest\b", title + " " + caption, re.I):
         say("has the word TEST")
 

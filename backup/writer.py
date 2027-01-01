@@ -63,14 +63,57 @@ def facts_brief(clip, source, used):
 {source}
 >>>
 A wildlife page has this footage: {clip['shows']}.
-Choose ONE surprising idea from the SOURCE that suits this footage, is pleasant to hear, and is not about hunting by people,
-disease, mating or captivity. Then list 6 to 8 facts that together explain that one idea.
+Choose ONE surprising idea from the SOURCE that suits this footage, would make a friend say "really?", and is not about hunting by people,
+disease, mating, blood, wounds or captivity. Plain size or colour is not surprising unless it solves a puzzle. Then list 6 to 8 facts that together explain that one idea.
 Ideas already used, do not choose them again: {json.dumps(used)}
 Return JSON: {{"idea": "one sentence", "facts": [{{"fact": "in very simple English, not stronger than the source",
 "quote": "the exact words from the SOURCE that say so, copied character for character, 6 to 40 words"}}]}}"""
 
 
-def brief(clip, idea, facts, draft=None, problems=()):
+GOOD_OPENINGS = [
+    "This giant lives in water, but cannot really swim. | TOO HEAVY TO FLOAT",
+    "There is not one bone inside this trunk. | NOT ONE BONE",
+    "This hunter may rest twenty hours a day. | DO NOT CALL HER LAZY",
+    "This fight could be very good news for lions. | WHO IS ON GUARD?",
+    "Even a lion has to respect these back legs. | WATCH THE KICK",
+    "The brain is up there. The heart is not. | A LONG WAY UP"]
+
+
+def openings_brief(clip, idea, facts):
+    return f"""Write the opening of a wildlife Reel. Most people scroll away in 2 seconds; this line must stop them.
+THE VIDEO SHOWS: {clip['shows']}
+IDEA: {idea}
+FACTS:
+{chr(10).join(f"{i}. {f['fact']}" for i, f in enumerate(facts, 1))}
+
+Openings that worked on this page (voice | words on screen). Learn the style, never copy them:
+{chr(10).join(GOOD_OPENINGS)}
+
+Write 5 openings, each of a different kind: a contradiction, a danger, a surprising number, a belief that is wrong, a secret
+in plain sight. Each must be fully true from the facts, and the Reel must be able to explain it.
+"say": 5 to 9 words, a statement, about what this animal does or has. Never "Look at", "Did you know", "Meet", "Imagine".
+"text": 2 to 4 words that add a second thought.
+Then be a hard judge: which ONE would make a stranger stop, and is still strictly true?
+Return JSON: {{"openings": [{{"say": "...", "text": "...", "fact": number of the fact that proves it, "stop_power": 1 to 10}}], "best": index from 0}}"""
+
+
+def opening(clip, idea, facts):
+    """The strongest opening that also keeps the rules, or None (then the writer finds its own)."""
+    try:
+        d = gemini.ask(openings_brief(clip, idea, facts), temperature=1.0)
+        order = sorted(range(len(d["openings"])), key=lambda i: (i != d["best"], -d["openings"][i]["stop_power"]))
+        for o in (d["openings"][i] for i in order):
+            words = o["say"] + " " + o["text"]
+            if 4 <= rules.words(o["say"]) <= 9 and 2 <= rules.words(o["text"]) <= 4 and not re.search(
+                    "|".join((rules.BANNED, rules.BAIT, rules.DATED, rules.DANGER)), words, re.I) \
+                    and not re.search(rules.NO_START + r"|^look at", o["say"], re.I):
+                return {"say": o["say"].strip(), "text": o["text"].strip()}
+    except (gemini.Unavailable, KeyError, TypeError, AttributeError, IndexError):
+        pass
+    return None
+
+
+def brief(clip, idea, facts, first=None, draft=None, problems=()):
     fix = f"""
 YOUR LAST DRAFT:
 {json.dumps(draft, ensure_ascii=False)}
@@ -87,7 +130,9 @@ THE ONLY FACTS YOU MAY USE (keep words like "may", "often", "some", "up to"):
 {chr(10).join(f"{i}. {f['fact']}" for i, f in enumerate(facts, 1))}
 
 Say nothing about the animal that is not in these facts or visible in the video. No reasons, purposes or feelings of your own.
-Story: part 1 surprises, part 2 asks a question, the middle explains, the last part answers part 1.
+Story: part 1 surprises, part 2 asks the question everybody now has, parts 3 and 4 explain it step by step, part 5 answers
+part 1 with the most satisfying fact. Each part must make the next one needed. Never say the same thing twice.
+{"Part 1 is fixed. Use exactly: " + json.dumps(first) if first and not any("part 1" in p or "opening" in p or "first" in p or first["say"][:20] in p for p in problems) else ""}
 {fix}
 Return JSON:
 {{"title": "4 to 9 words, no colon", "series": one of {json.dumps(SERIES)} (the key only),
@@ -188,10 +233,12 @@ def write(at, key, clip, source, history, links, same_day):
     log = [f"idea: {idea}", f"{len(facts)} facts proved word for word from the source"]
     if len(facts) < 4:
         return None, log + ["too few proved facts"]
+    first = opening(clip, idea, facts)
+    log.append(f"opening chosen: {first['say'] if first else 'left to the writer'}")
     draft, problems = None, []
     for n in range(1, TRIES + 1):
         try:
-            d = gemini.ask(brief(clip, idea, facts, draft, problems), temperature=0.8 if n == 1 else 0.4)
+            d = gemini.ask(brief(clip, idea, facts, first, draft, problems), temperature=0.8 if n == 1 else 0.4)
             post = assemble(d, pin, clip, at, link)
         except gemini.Unavailable as e:
             log.append(f"try {n}: Gemini did not answer ({e})")
@@ -210,37 +257,53 @@ def write(at, key, clip, source, history, links, same_day):
 P_MOVES = ["in", "left", "out", "right", "in", "out"]
 
 
+def choices(at, clips, dates, booked, s, want=3):
+    """Up to `want` clips that may be used at this time, best first."""
+    left, out = dict(clips), []
+    while left and len(out) < want:
+        key = P.fill([at], left, dates, booked, s)[0][1]
+        if not key:
+            break
+        out.append(key)
+        animal = left.pop(key)
+        for k in [k for k, a in left.items() if a == animal]:      # the next try is another animal
+            left.pop(k)
+    return out
+
+
+def show(post):
+    out = [f"**{post['title']}**\n"]
+    out += [f"- [{b['text']}] {b['say']}" + (f"  (card: {b['card']['big']} / {b['card']['small']})" if b.get("card") else "") for b in post["beats"]]
+    return "\n".join(out) + "\n\n> " + post["caption"].replace("\n", "\n> ") + "\n"
+
+
 def main():
     want = int(sys.argv[1]) if len(sys.argv) > 1 else 2
     s, queue = P.load("backup/settings.json"), P.load("backup/make_queue.json")
     now = D.datetime.now(P.SAST)
-    booked = P.booked_posts(queue)
+    booked = P.booked_posts(queue) + P.backup_posts()
     clips = P.load("backup/clips.json")["clips"]
-    plan = P.fill(P.empty_slots(booked, now, s), P.library(), P.clip_dates(booked), booked, s)
+    plan = [x for x in P.fill(P.empty_slots(booked, now, s), P.library(), P.clip_dates(booked), booked, s) if x[1]][:want]
     history, links = old_posts(), s["affiliate_links"]
     OUT.mkdir(exist_ok=True)
     print("# Backup writer: practice\n\n**Nothing was posted, booked or built.**\n")
-    made, day_links = [], {}
-    for at, key in [x for x in plan if x[1]][:want]:
-        clip = clips[key]
-        try:
-            post, log = write(at, key, clip, wiki(clip["wiki"]), history, links, day_links.get(at.date(), []))
-        except Exception as e:                       # a page that cannot be read means no post
-            post, log = None, [f"stopped: {type(e).__name__} {e}"]
-        print(f"## {at:%a %d %b %H:%M}: {clip['animal']} ({key})\n")
-        print("\n".join("- " + x for x in log) + "\n")
-        if not post:
-            print("**Left out.** The time would stay empty.\n")
-            continue
-        made.append({"at": at.isoformat(), "clip": key, "post": post})
-        history.append(post)
-        day_links.setdefault(at.date(), []).append(post["first_comment"].split("Affiliate link: ")[1])
-        print(f"**{post['title']}**\n")
-        for b in post["beats"]:
-            print(f"- [{b['text']}] {b['say']}" + (f"  (card: {b['card']['big']} / {b['card']['small']})" if b.get("card") else ""))
-        print("\n> " + post["caption"].replace("\n", "\n> ") + "\n")
+    made = []
+    for at, key in plan:
+        post, log = attempt(at, key, clips[key], history, links, [])
+        print(f"## {at:%a %d %b %H:%M}: {clips[key]['animal']} ({key})\n\n" + "\n".join("- " + x for x in log) + "\n")
+        print(show(post) if post else "**Left out.**\n")
+        if post:
+            made.append({"at": at.isoformat(), "clip": key, "post": post})
+            history.append(post)
     (OUT / "practice.json").write_text(json.dumps(made, indent=1, ensure_ascii=False))
-    print(f"\n**{len(made)} of {min(want, len(plan))} scripts passed.** Models used: {', '.join(gemini._works) or 'none'}")
+    print(f"\n**{len(made)} of {len(plan)} scripts passed.** Models used: {', '.join(gemini._works) or 'none'}")
+
+
+def attempt(at, key, clip, history, links, same_day):
+    try:
+        return write(at, key, clip, wiki(clip["wiki"]), history, links, same_day)
+    except Exception as e:                           # a page that cannot be read means no post
+        return None, [f"stopped: {type(e).__name__} {e}"]
 
 
 if __name__ == "__main__":

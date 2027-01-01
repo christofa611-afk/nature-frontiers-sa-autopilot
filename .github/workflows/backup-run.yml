@@ -1,0 +1,86 @@
+name: Backup maker
+
+# The GitHub backup (owner, 1 January 2027). Timed runs do nothing until backup/settings.json says "live".
+# practice: one video, nothing leaves GitHub. draft: saved in Buffer as a draft, never posted by itself.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [practice, draft, live]
+        default: practice
+  schedule:                       # South Africa time: 09:23, 11:13 and 23:43
+    - cron: "23 7 * * *"
+    - cron: "13 9 * * *"
+    - cron: "43 21 * * *"
+
+permissions:
+  contents: write                 # saves its list of posts and its videos
+
+concurrency:
+  group: backup-maker
+  cancel-in-progress: false
+
+jobs:
+  make:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    env:
+      MODE: ${{ inputs.mode || 'live' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Is there anything to do?
+        id: go
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          live = json.load(open("backup/settings.json"))["mode"] == "live" and not os.path.exists("backup/PAUSED")
+          print("go=" + str(os.environ["MODE"] != "live" or live).lower())
+          PY
+      - name: Install tools (ffmpeg, Kokoro voice, Piper fallback)
+        if: steps.go.outputs.go == 'true'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core libimage-exiftool-perl espeak-ng
+          pip install -q pillow requests gdown pillow-heif numpy scipy
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch kokoro soundfile numpy || echo 'kokoro install failed, Piper fallback'
+          pip uninstall -y -q spacy-curated-transformers curated-transformers || true
+          curl -sSL -o piper.tgz https://github.com/rhasspy/piper/releases/download/2023.11.14-2/piper_linux_x86_64.tar.gz
+          tar -xzf piper.tgz && mkdir -p voices
+          curl -sSL -o voices/en_US-ljspeech-high.onnx https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/en/en_US/ljspeech/high/en_US-ljspeech-high.onnx
+          curl -sSL -o voices/en_US-ljspeech-high.onnx.json https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/en/en_US/ljspeech/high/en_US-ljspeech-high.onnx.json
+      - name: Make, check and book
+        if: steps.go.outputs.go == 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -o pipefail
+          python backup/run.py "$MODE" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Save the list of booked posts
+        if: always() && steps.go.outputs.go == 'true'
+        run: |
+          [ -f backup/log.json ] || exit 0
+          git config user.name "nf-autopilot"
+          git config user.email "nf-autopilot@users.noreply.github.com"
+          git add backup/log.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Backup booked posts"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q && exit 0; sleep 7; done
+          echo "could not save the list"; exit 1
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.go.outputs.go == 'true'
+        with:
+          name: backup-output
+          path: backup_out/
+          if-no-files-found: ignore
+          retention-days: 14

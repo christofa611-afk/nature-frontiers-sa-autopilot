@@ -68,7 +68,7 @@ def clip_dates(booked):
     plus data/usage.json for real dates (2080, 2081 and 2099 there are only file names)."""
     dates = {}
     for b in booked:
-        for k in clips_in(b["media"]):
+        for k in set(b.get("clips", ())) | clips_in(b["media"]):
             dates.setdefault(k, set()).add(b["at"].date())
     for k, days in load("data/usage.json").items():
         for d in days:
@@ -79,6 +79,13 @@ def clip_dates(booked):
 
 def booked_posts(queue):
     return [dict(p, at=D.datetime.fromisoformat(p["at"])) for p in queue["posts"]]
+
+
+def backup_posts():
+    """What the backup itself has booked (backup/log.json), in the same shape as the Make copy."""
+    f = ROOT / "backup/log.json"
+    rows = json.loads(f.read_text())["posts"] if f.exists() else []
+    return [{"at": D.datetime.fromisoformat(r["at"]), "title": r["post"]["title"], "media": "", "clips": [r["clip"]]} for r in rows]
 
 
 def empty_slots(booked, now, s):
@@ -129,14 +136,23 @@ def fill(gaps, clips, dates, booked, s):
 
 
 def decide(now, last_save, last_plan, copied_at, gaps, s):
-    """-> (state, reason). Only AWAKE may ever fill a time."""
-    if last_plan and last_plan > copied_at:
-        return "BLOCKED", "Claude saved a newer plan than the copy of the Make list. Filling now could book a time twice."
-    if last_save and (now - last_save) < D.timedelta(hours=s["asleep_hours"]):
-        return "ASLEEP", f"Claude saved work {(now - last_save).total_seconds() / 3600:.0f} hours ago."
+    """-> (state, reason). Only AWAKE and CAREFUL may fill a time."""
+    stale = bool(last_plan and last_plan > copied_at)
+    quiet = not last_save or (now - last_save) >= D.timedelta(hours=s["quiet_hours"])
     if not gaps:
-        return "ASLEEP", "Every day is already full."
-    return "AWAKE", "Claude has been quiet and there are empty times."
+        return "ASLEEP", "Every coming day already has its posts."
+    if stale and not quiet:
+        return "BLOCKED", "Claude saved a newer plan than the copy of the Make list. Filling now could book a time twice."
+    if stale:
+        return "CAREFUL", "Claude is away and the Make copy may miss a few posts at 17:00, so only 12:10 and 21:50 may be filled."
+    return "AWAKE", "There are empty times and the copy of the Make list is up to date."
+
+
+def may_fill(gaps, state):
+    """Claude's own tasks only ever add posts at 17:00 on far dates, so with an old copy that time is left alone."""
+    if state == "AWAKE":
+        return gaps
+    return [g for g in gaps if g.strftime("%H:%M") != "17:00"] if state == "CAREFUL" else []
 
 
 def main():
@@ -145,7 +161,7 @@ def main():
     a = ap.parse_args()
     s, queue = load("backup/settings.json"), load("backup/make_queue.json")
     now = D.datetime.now(SAST)
-    booked = booked_posts(queue)
+    booked = booked_posts(queue) + backup_posts()
     copied = D.datetime.fromisoformat(queue["copied_at"])
     gaps = empty_slots(booked, now, s)
     last_save, last_plan = claude_saves()

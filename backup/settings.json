@@ -1,11 +1,18 @@
 {
  "mode": "practice",
- "slots": ["12:10", "17:00", "21:50"],
+ "slots": [
+  "12:10",
+  "17:00",
+  "21:50"
+ ],
  "days_ahead": 14,
- "asleep_hours": 48,
  "min_gap_minutes": 240,
  "clip_repeat_days": 21,
  "animal_repeat_days": 3,
+ "quiet_hours": 48,
+ "fill_days": 3,
+ "posts_per_run": 3,
+ "lead_minutes": 90,
  "affiliate_links": [
   "safari.com/sabi-sand?a=GM26",
   "safari.com/kruger-national-park?a=GM26",
