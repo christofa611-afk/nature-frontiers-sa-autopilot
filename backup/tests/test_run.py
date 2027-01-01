@@ -53,7 +53,7 @@ class Look(unittest.TestCase):
     shots = [(t, Path(__file__)) for t in (0, 1, 2, 3, 5, 7, 9, 11)]
 
     def look(self, **kw):
-        ans = {"frames": [{"second": t, "animal_visible": True, "right_animal": True} for t, _ in self.shots], "opening_clear": True, "problems": []}
+        ans = {"frames": [{"second": t, "animal_visible": True, "right_animal": True, "face_under_bar": False} for t, _ in self.shots], "opening_clear": True, "problems": []}
         ans.update(kw)
         with mock.patch.object(build.gemini, "ask", lambda *a, **k: ans):
             return build.look(GOOD, {"animal": "springbok", "shows": "x"}, self.shots)
@@ -63,8 +63,10 @@ class Look(unittest.TestCase):
         self.assertTrue(self.look(opening_clear=False))
         self.assertTrue(self.look(problems=["logo"]))
         self.assertTrue(self.look(frames=[]))
-        self.assertTrue(self.look(frames=[{"second": 0, "animal_visible": True, "right_animal": False}] * 8))
-        self.assertTrue(self.look(frames=[{"second": 0, "animal_visible": False, "right_animal": False}] * 8))
+        ok = {"animal_visible": True, "right_animal": True}
+        self.assertTrue(self.look(frames=[dict(ok, second=t, face_under_bar=t == 1) for t, _ in self.shots]))
+        self.assertTrue(self.look(frames=[{"second": 0, "animal_visible": True, "right_animal": False, "face_under_bar": False}] * 8))
+        self.assertTrue(self.look(frames=[{"second": 0, "animal_visible": False, "right_animal": False, "face_under_bar": False}] * 8))
 
 
 class Live(unittest.TestCase):

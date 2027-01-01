@@ -19,11 +19,11 @@ PAGES = {
     "what-facebook-shows-less": T + "features/approach-to-ranking/types-of-content-we-demote/",
     "changes-to-those-rules": T + "features/approach-to-ranking/cdgs-changes-corrections/",
     "engagement-bait": T + "features/approach-to-ranking/content-distribution-guidelines/engagement-bait/",
-    "unoriginal-content": T + "features/approach-to-ranking/content-distribution-guidelines/unoriginal-content/",
+    "unoriginal-content": "https://creators.facebook.com/blog/combating-unoriginal-content",
     "low-quality-content": T + "enforcement/taking-action/repeatedly-posting-low-quality-content/",
     "community-standards": T + "policies/community-standards/",
     "ai-labels": T + "governance/tracking-impact/labeling-ai-content/",
-    "monetization": "https://www.facebook.com/business/help/1348682518563619",
+    "creator-news": "https://creators.facebook.com/blog",
 }
 HOME = P.ROOT / "backup/policy_pages"
 STATE = HOME / "state.json"

@@ -99,8 +99,9 @@ Then be a hard judge: which ONE would make a stranger stop, and is still strictl
 Return JSON: {{"openings": [{{"say": "...", "text": "...", "fact": number of the fact that proves it, "stop_power": 1 to 10}}], "best": index from 0}}"""
 
 
-def opening(clip, idea, facts):
-    """The strongest opening that also keeps the rules, or None (then the writer finds its own)."""
+def openings(clip, idea, facts):
+    """Openings that keep the rules, strongest first."""
+    good = []
     try:
         d = gemini.ask(openings_brief(clip, idea, facts), temperature=1.0)
         order = sorted(range(len(d["openings"])), key=lambda i: (i != d["best"], -d["openings"][i]["stop_power"]))
@@ -109,10 +110,10 @@ def opening(clip, idea, facts):
             if 4 <= rules.words(o["say"]) <= 9 and 2 <= rules.words(o["text"]) <= 4 and not re.search(
                     "|".join((rules.BANNED, rules.BAIT, rules.DATED, rules.DANGER)), words, re.I) \
                     and not re.search(rules.NO_START + r"|^look at", o["say"], re.I):
-                return {"say": o["say"].strip(), "text": o["text"].strip()}
+                good.append({"say": o["say"].strip(), "text": o["text"].strip()})
     except (gemini.Unavailable, KeyError, TypeError, AttributeError, IndexError):
         pass
-    return None
+    return good
 
 
 def brief(clip, idea, facts, first=None, draft=None, problems=()):
@@ -134,7 +135,7 @@ THE ONLY FACTS YOU MAY USE (keep words like "may", "often", "some", "up to"):
 Good writing here is plain and close to the facts. Say nothing about the animal that is not in these facts or visible in the video. No reasons, purposes or feelings of your own.
 Story: part 1 surprises, part 2 asks the question everybody now has, parts 3 and 4 explain it step by step, part 5 answers
 part 1 with the most satisfying fact. Each part must make the next one needed. Never say the same thing twice.
-{"Part 1 is fixed. Use exactly: " + json.dumps(first) if first and not any("part 1" in p or "opening" in p or "first" in p or first["say"][:20] in p for p in problems) else ""}
+{"Part 1 is fixed. Use exactly: " + json.dumps(first) if first else ""}
 {fix}
 Return JSON:
 {{"title": "4 to 9 words, no colon", "series": one of {json.dumps(SERIES)} (the key only),
@@ -144,7 +145,7 @@ Return JSON:
  "caption": "...", "hashtags": ["two hashtags about the animal"], "comment": "..."}}
 
 - Part 1 "say": 4 to 9 words. Parts 2 to 5: 7 to 13 words each. Count them.
-- "text": 2 to 4 words, adding to the voice, not repeating it.
+- "text": 2 to 4 words about the same thing the voice says in that part, adding a second thought, not repeating it.
 - "caption": the first line is a question people search for, then its answer. Then 2 or 3 short sentences from the facts.
   The last sentence is one easy question about the viewer's own experience or opinion, such as "Have you ever heard one?".
   50 to 100 words, no hashtags. Do not sum up the idea in big words ("a rich variety of"); say the plain facts.
@@ -240,12 +241,12 @@ def write(at, key, clip, source, history, links, same_day):
     log = [f"idea: {idea}", f"{len(facts)} facts proved word for word from the source"]
     if len(facts) < 4:
         return None, log + ["too few proved facts"]
-    first = opening(clip, idea, facts)
-    log.append(f"opening chosen: {first['say'] if first else 'left to the writer'}")
+    starts = openings(clip, idea, facts)
+    log.append("openings, strongest first: " + (" / ".join(o["say"] for o in starts) or "left to the writer"))
     draft, problems = None, []
     for n in range(1, TRIES + 1):
         try:
-            d = gemini.ask(brief(clip, idea, facts, first, draft, problems), temperature=0.8 if n == 1 else 0.4)
+            d = gemini.ask(brief(clip, idea, facts, starts[0] if starts else None, draft, problems), temperature=0.8 if n == 1 else 0.4)
             post = assemble(d, pin, clip, at, link)
         except gemini.Unavailable as e:
             log.append(f"try {n}: Gemini did not answer ({e})")
@@ -258,6 +259,8 @@ def write(at, key, clip, source, history, links, same_day):
             log.append(f"try {n}: passed every check")
             return post, log
         log.append(f"try {n}: refused. " + "; ".join(problems))
+        if starts and any(plain(starts[0][k]) in plain(p) or "opening line" in p or "first " in p for p in problems for k in ("say", "text")):
+            starts.pop(0)                            # that opening could not be proved: take the next one
     return None, log
 
 

@@ -1,5 +1,5 @@
 {
- "_about": "Clips the backup may use. Each was looked at, in the tall 9:16 cut where possible. 'starts' are the only seconds a part may begin at. 'wiki' is the page facts must come from.",
+ "_about": "Clips the backup may use. Each was looked at, in the tall 9:16 cut where possible. 'starts' are the only seconds a part may begin at. 'wiki' is the page facts must come from. Clips where the word bar near the top covers the animal's face are left out.",
  "clips": {
   "pixabay:388016": {
    "animal": "hippo",
@@ -300,17 +300,6 @@
    ],
    "shows": "a grass snake swimming with its head above dark water, pale collar behind the head"
   },
-  "pixabay:80027": {
-   "animal": "white-backed vulture",
-   "africa": true,
-   "wiki": "White-backed vulture",
-   "starts": [
-    0,
-    2,
-    3
-   ],
-   "shows": "one vulture sitting in a thorn tree, long almost bare neck"
-  },
   "pixabay:289882": {
    "animal": "harbour seal",
    "africa": false,
@@ -535,17 +524,6 @@
    ],
    "shows": "two desert elephants standing close with a small calf between them, sand dunes behind"
   },
-  "pixabay:127810": {
-   "animal": "giraffe",
-   "africa": true,
-   "wiki": "Giraffe",
-   "starts": [
-    0,
-    1,
-    2
-   ],
-   "shows": "one giraffe walking across green savanna, whole body in view"
-  },
   "pixabay:126216": {
    "animal": "African elephant",
    "africa": true,
@@ -567,28 +545,6 @@
     12
    ],
    "shows": "an elephant family with a calf walking in a line through dust on rocky ground"
-  },
-  "pixabay:81702": {
-   "animal": "giraffe",
-   "africa": true,
-   "wiki": "Giraffe",
-   "starts": [
-    1,
-    5,
-    10
-   ],
-   "shows": "a small group of giraffes, one young, standing still on open ground by trees"
-  },
-  "pixabay:134898": {
-   "animal": "giraffe",
-   "africa": true,
-   "wiki": "Giraffe",
-   "starts": [
-    2,
-    10,
-    18
-   ],
-   "shows": "one giraffe standing in the middle of a dirt road, facing the camera"
   },
   "pixabay:180699": {
    "animal": "African elephant",

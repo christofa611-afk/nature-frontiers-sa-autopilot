@@ -106,7 +106,8 @@ The animal must be: {clip['animal']}. The clip should show: {clip['shows']}.
 On-screen words and voice, in order: {json.dumps(lines, ensure_ascii=False)}
 A blurred frame with a gold box (a fact card) is normal. A dark bar with white words near the top is normal.
 
-Return JSON: {{"frames": [{{"second": number, "animal_visible": true or false, "right_animal": true or false}}],
+Return JSON: {{"frames": [{{"second": number, "animal_visible": true or false, "right_animal": true or false,
+"face_under_bar": true if the dark bar with words covers the animal's eyes or most of its face, even partly}}],
 "opening_clear": true if the animal is clearly visible in the frames at 0, 1 and 2 seconds,
 "problems": [only real problems: another species; the animal gone or cut off so that it cannot be recognised; the very body part
 that the words on screen name is hidden; words cut off or unreadable; a logo or watermark; a person's face; a cage or fence;
@@ -119,6 +120,9 @@ anything graphic; pictures that look AI-made; a line that says something happens
         bad.append("the animal is not clear in the first seconds")
     if any(not f["right_animal"] for f in d["frames"] if f["animal_visible"]):
         bad.append("wrong animal")
+    hidden = [f["second"] for f in d["frames"] if f["face_under_bar"]]
+    if any(x <= 2 for x in hidden) or len(hidden) > len(shots) // 4:
+        bad.append(f"the words cover the animal's face at {hidden} seconds")
     if sum(not f["animal_visible"] for f in d["frames"]) > len(shots) // 4:
         bad.append("the animal is missing from too many frames")
     return bad
