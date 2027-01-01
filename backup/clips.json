@@ -1,5 +1,5 @@
 {
- "_about": "Clips the backup may use. Each was looked at, in the tall 9:16 cut where possible. 'starts' are the only seconds a part may begin at. 'wiki' is the page facts must come from. Clips where the word bar near the top covers the animal's face are left out.",
+ "_about": "Clips the backup may use. Claude looked at each one in the tall cut with the word bar drawn on it (1 January 2027, backup/screen.py). 'starts' are the only seconds a part may begin at. 'words': \"low\" puts the words below the middle, because the face is near the top. 'wiki' is the page facts must come from.",
  "clips": {
   "pixabay:388016": {
    "animal": "hippo",
@@ -10,7 +10,8 @@
     3,
     4
    ],
-   "shows": "one wild hippo rising from a river at dawn; mouth closed up to 3 s, then a very wide open mouth with large canine teeth"
+   "shows": "one wild hippo rising from a river at dawn; mouth closed up to 3 s, then a very wide open mouth with large canine teeth",
+   "words": "low"
   },
   "pixabay:133684": {
    "animal": "red deer",
@@ -21,7 +22,8 @@
     7,
     9
    ],
-   "shows": "a red deer stag with full antlers among females in autumn colours, head raised and roaring at 7 to 11 s"
+   "shows": "a red deer stag with full antlers among females in autumn colours, head raised and roaring at 7 to 11 s",
+   "words": "low"
   },
   "pixabay:277212": {
    "animal": "kangaroo",
@@ -32,7 +34,8 @@
     2,
     3
    ],
-   "shows": "two kangaroos sparring, pawing and grappling with their front legs"
+   "shows": "two kangaroos sparring, pawing and grappling with their front legs",
+   "words": "low"
   },
   "pixabay:142043": {
    "animal": "grey heron and coot",
@@ -40,9 +43,7 @@
    "wiki": "Eurasian coot",
    "starts": [
     1,
-    4,
-    7,
-    9
+    7
    ],
    "shows": "a grey heron with wings spread stands over a small black coot on its nest mound; the coot rears up with beak open at 7 s"
   },
@@ -64,11 +65,10 @@
    "wiki": "Plains zebra",
    "starts": [
     2,
-    12,
-    14,
     20
    ],
-   "shows": "zebra adults and foals on stony ground; a foal kicks at 2 s, a single foal stands at 20 s"
+   "shows": "a zebra foal close to its mother on stony ground; from 20 s a single foal stands alone",
+   "words": "low"
   },
   "pixabay:210875": {
    "animal": "impala",
@@ -119,7 +119,6 @@
    "africa": false,
    "wiki": "Red squirrel",
    "starts": [
-    1,
     2
    ],
    "shows": "a red squirrel holding food in its front paws and eating"
@@ -129,13 +128,10 @@
    "africa": true,
    "wiki": "African bush elephant",
    "starts": [
-    1,
-    3,
     10,
-    14,
-    18
+    14
    ],
-   "shows": "a big elephant, then from 10 s a young elephant facing the camera with ears spread, by a river"
+   "shows": "a young elephant facing the camera with ears spread, at the edge of a river, bigger elephants behind"
   },
   "pixabay:81760": {
    "animal": "African elephant",
@@ -146,7 +142,8 @@
     1,
     2
    ],
-   "shows": "one elephant standing in water, facing the camera"
+   "shows": "one elephant standing in water, facing the camera",
+   "words": "low"
   },
   "pixabay:132828": {
    "animal": "wildebeest",
@@ -201,7 +198,8 @@
     3,
     8
    ],
-   "shows": "a hermit crab comes out of its shell on coarse sand and tips over at about 8 s"
+   "shows": "a hermit crab comes out of its shell on coarse sand and tips over at about 8 s",
+   "words": "low"
   },
   "pixabay:303916": {
    "animal": "lion",
@@ -213,17 +211,6 @@
    ],
    "shows": "a lioness with her mouth open wide, cubs resting against her on a rock"
   },
-  "pixabay:285702": {
-   "animal": "kangaroo",
-   "africa": false,
-   "wiki": "Kangaroo",
-   "starts": [
-    1,
-    10,
-    20
-   ],
-   "shows": "one brown kangaroo from the side on grass, long back foot and thick tail clear"
-  },
   "pixabay:287002": {
    "animal": "kangaroo",
    "africa": false,
@@ -232,7 +219,8 @@
     3,
     30
    ],
-   "shows": "a grey kangaroo sitting up and looking at the camera, front paws together"
+   "shows": "a grey kangaroo sitting up and looking at the camera, front paws together",
+   "words": "low"
   },
   "pixabay:80296": {
    "animal": "ostrich",
@@ -256,7 +244,8 @@
     3,
     6
    ],
-   "shows": "a black and white male ostrich walking on stony ground, long legs clear"
+   "shows": "a black and white male ostrich walking on stony ground, long legs clear",
+   "words": "low"
   },
   "pixabay:3342": {
    "animal": "sea otter",
@@ -309,7 +298,8 @@
     3,
     6
    ],
-   "shows": "harbour seals resting on wet rocks by the sea, one lifting its head and tail"
+   "shows": "harbour seals resting on wet rocks by the sea, one lifting its head and tail",
+   "words": "low"
   },
   "pixabay:249461": {
    "animal": "impala and zebra",
@@ -373,7 +363,8 @@
     1,
     3
    ],
-   "shows": "close-up of a green mantis's head and big eyes, the head turns"
+   "shows": "close-up of a green mantis's head and big eyes, the head turns",
+   "words": "low"
   },
   "pixabay:145931": {
    "animal": "grey heron",
@@ -418,18 +409,6 @@
    ],
    "shows": "a honey bee feeding in the yellow centre of a pink flower"
   },
-  "pixabay:148178": {
-   "animal": "leafcutter ant",
-   "africa": false,
-   "wiki": "Leafcutter ant",
-   "starts": [
-    1,
-    4,
-    10,
-    19
-   ],
-   "shows": "ants carrying cut pieces of green leaf at the hole of their nest"
-  },
   "pixabay:145942": {
    "animal": "common kingfisher",
    "africa": false,
@@ -461,16 +440,6 @@
    ],
    "shows": "a brown fluffy king penguin chick standing among adults"
   },
-  "pixabay:115176": {
-   "animal": "king penguin",
-   "africa": false,
-   "wiki": "King penguin",
-   "starts": [
-    1,
-    3
-   ],
-   "shows": "a group of adult king penguins standing close together"
-  },
   "pixabay:391": {
    "animal": "woodpecker",
    "africa": false,
@@ -497,7 +466,6 @@
    "wiki": "Common crane",
    "starts": [
     1,
-    6,
     16
    ],
    "shows": "cranes flying in and landing in a green field, then standing together"
@@ -513,17 +481,6 @@
    ],
    "shows": "a striped spider hanging under its web, long legs moving"
   },
-  "pixabay:244242": {
-   "animal": "African elephant",
-   "africa": true,
-   "wiki": "African bush elephant",
-   "starts": [
-    1,
-    5,
-    10
-   ],
-   "shows": "two desert elephants standing close with a small calf between them, sand dunes behind"
-  },
   "pixabay:126216": {
    "animal": "African elephant",
    "africa": true,
@@ -535,17 +492,6 @@
    ],
    "shows": "a very small elephant calf walking between two bigger elephants"
   },
-  "pixabay:258583": {
-   "animal": "African elephant",
-   "africa": true,
-   "wiki": "African bush elephant",
-   "starts": [
-    2,
-    7,
-    12
-   ],
-   "shows": "an elephant family with a calf walking in a line through dust on rocky ground"
-  },
   "pixabay:180699": {
    "animal": "African elephant",
    "africa": true,
@@ -555,7 +501,8 @@
     7,
     14
    ],
-   "shows": "a large elephant with long tusks walking over dry ground, a second elephant ahead of it from 13 s"
+   "shows": "a large elephant with long tusks walking over dry ground, a second elephant ahead of it from 13 s",
+   "words": "low"
   },
   "pixabay:126212": {
    "animal": "African elephant",
@@ -563,8 +510,7 @@
    "wiki": "African bush elephant",
    "starts": [
     2,
-    5,
-    9
+    5
    ],
    "shows": "an elephant family at the edge of a small waterhole"
   },
@@ -572,22 +518,21 @@
    "animal": "caribou",
    "wiki": "Reindeer",
    "starts": [
-    6,
     12,
     18
    ],
    "shows": "bulls with large antlers on a rocky slope, centred",
-   "africa": false
+   "africa": false,
+   "words": "low"
   },
   "wm:File:Bald Eagles (18731656064).webm": {
    "animal": "bald eagle",
    "wiki": "Bald eagle",
    "starts": [
-    1,
     6,
-    12
+    8
    ],
-   "shows": "flying, then sitting on a big stick nest, then flying",
+   "shows": "a bald eagle sitting on a big stick nest, white head and yellow beak clear",
    "africa": false
   },
   "wm:File:Schwarzfußalbatros (Phoebastria nigripes), Paarungstanz (Balz) im Midway Atoll National Wildlife Refuge.webm": {
@@ -606,8 +551,8 @@
    "wiki": "Trumpeter swan",
    "starts": [
     1,
-    8,
-    16
+    2,
+    4
    ],
    "shows": "family resting and preening on water, centred",
    "africa": false
@@ -621,16 +566,6 @@
     20
    ],
    "shows": "bull feeding, head just right of centre",
-   "africa": false
-  },
-  "wm:File:Moose at Seedskadee National Wildlife Refuge (44827612214).webm": {
-   "animal": "moose",
-   "wiki": "Moose",
-   "starts": [
-    3,
-    4
-   ],
-   "shows": "bull and another moose in golden light, partly behind bushes",
    "africa": false
   },
   "wm:File:Laysan albatross takes off (54765778696).webm": {
@@ -653,7 +588,8 @@
     9
    ],
    "shows": "perched, centred, white sky",
-   "africa": false
+   "africa": false,
+   "words": "low"
   },
   "wm:File:Black-footed albatross feeding (55329262558).webm": {
    "animal": "black-footed albatross",
@@ -664,7 +600,8 @@
     10
    ],
    "shows": "0-8 s a fluffy chick alone, 9-15 s an adult with the chick",
-   "africa": false
+   "africa": false,
+   "words": "low"
   },
   "wm:File:Osprey Near St Mary (25569142203).webm": {
    "animal": "osprey",
@@ -675,7 +612,8 @@
     6
    ],
    "shows": "perched on a dead tree, a little left of centre",
-   "africa": false
+   "africa": false,
+   "words": "low"
   },
   "wm:File:American White Pelicans (27114572567).webm": {
    "animal": "American white pelican",
@@ -685,16 +623,6 @@
     1
    ],
    "shows": "group preening, centred",
-   "africa": false
-  },
-  "wm:File:Dean Creek Elk 3 (10862141364).webm": {
-   "animal": "Roosevelt elk",
-   "wiki": "Elk",
-   "starts": [
-    2,
-    3
-   ],
-   "shows": "bull walks across in front of the herd",
    "africa": false
   }
  }

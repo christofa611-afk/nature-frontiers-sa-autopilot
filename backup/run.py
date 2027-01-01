@@ -49,7 +49,7 @@ def one(at, ctx):
         shots = OUT / video.stem
         shots.mkdir(parents=True, exist_ok=True)
         try:
-            text = build.message(post, build.make(post, video))
+            text = build.message(post, build.make(post, video, clip.get("words") == "low"))
         except Exception as e:
             print(f"- video could not be built: {str(e)[:300]}")
             continue

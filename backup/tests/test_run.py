@@ -69,6 +69,27 @@ class Look(unittest.TestCase):
         self.assertTrue(self.look(frames=[{"second": 0, "animal_visible": False, "right_animal": False, "face_under_bar": False}] * 8))
 
 
+class Words(unittest.TestCase):
+    def test_low_words_and_long_card_words(self):
+        try:
+            from PIL import Image
+            sys.path.insert(0, str(P.ROOT))
+            import builder
+        except ImportError:
+            self.skipTest("Pillow is not installed here")
+        td = Path(tempfile.mkdtemp())
+        restore = build.place_words(builder, {"beats": [{}, {"card": {"big": "x"}}]}, True)
+        builder.caption_png("TWO LINES OF WORDS HERE", td / "B1_0.png")
+        builder.caption_png("TWO LINES OF WORDS HERE", td / "B1_1.png")
+        builder.card_png({"big": "REVERSIBLE", "small": "toes"}, td / "c.png")
+        restore()
+        top, bottom = (lambda b: (b[1] / 1920, b[3] / 1920))(Image.open(td / "B1_0.png").getbbox())
+        self.assertTrue(0.58 < top < bottom < 0.73, (top, bottom))
+        self.assertLess(Image.open(td / "B1_1.png").getbbox()[1] / 1920, 0.2)
+        box = Image.open(td / "c.png").getbbox()
+        self.assertTrue(box[0] >= 60 and box[2] <= 1020, box)
+
+
 class Live(unittest.TestCase):
     """The whole run with pretend tools."""
 
@@ -94,7 +115,7 @@ class Live(unittest.TestCase):
         with mock.patch.multiple(run, LOG=td / "log.json", PAUSED=td / "PAUSED", OUT=td / "out", publish_file=lambda v, tag: "https://x/" + tag), \
                 mock.patch.multiple(P, load=load, backup_posts=lambda: [], claude_saves=lambda: (t(plan), t(plan))), \
                 mock.patch.multiple(W, attempt=attempt, old_posts=lambda: []), \
-                mock.patch.multiple(build, make=lambda p, v: "real wildlife video by a via Pixabay.", check=lambda *a: (list(bad), 20, [])), \
+                mock.patch.multiple(build, make=lambda p, v, low: "real wildlife video by a via Pixabay.", check=lambda *a: (list(bad), 20, [])), \
                 mock.patch.multiple(B, organization=lambda: "o", posts=lambda *a, **k: list(waiting)), \
                 mock.patch.object(B, "create", lambda text, url, at, draft: made.append((at, draft)) or str(len(made))), \
                 mock.patch.object(run.rules, "check", lambda *a, **k: []), mock.patch.object(run.D, "datetime", Now), \

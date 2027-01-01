@@ -48,15 +48,48 @@ def commons_fetch(builder):
     return fetch
 
 
-def make(post, dest):
+def place_words(builder, post, low):
+    """Keeps the words off the animal's face, and inside their box. Changes only this run, not builder.py."""
+    from PIL import Image, ImageDraw
+    caption, card, font = builder.caption_png, builder.card_png, builder.font
+    carded = {i for i, b in enumerate(post["beats"]) if b.get("card")}
+
+    def caption_png(text, dest, *a, **k):
+        caption(text, dest, *a, **k)
+        part = int(Path(dest).stem.split("_")[-1])
+        if low and part not in carded:               # a fact card already fills the middle
+            img = Image.open(dest).convert("RGBA")
+            moved = Image.new("RGBA", img.size, (0, 0, 0, 0))
+            moved.paste(img, (0, int(img.height * 0.436)))
+            moved.save(dest)
+
+    def card_png(c, dest, *a, **k):
+        ruler = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+        size = 150
+        while size > 60 and ruler.textlength(str(c["big"])[:14], font=font(size)) > 840:
+            size -= 4
+        builder.font = lambda s: font(size if s == 150 else s)
+        try:
+            card(c, dest, *a, **k)
+        finally:
+            builder.font = font
+    builder.caption_png, builder.card_png = caption_png, card_png
+    return lambda: vars(builder).update(caption_png=caption, card_png=card)
+
+
+def make(post, dest, low=False):
     """-> credit line. Writes the finished video to dest."""
     sys.path.insert(0, str(ROOT))
     import builder
+    restore = place_words(builder, post, low)
     builder.fetch_own = commons_fetch(builder)
     dest = Path(dest).resolve()
     dest.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as td:
-        plain, credits = builder.build_reel(post, Path(td), set(), Path(td))
+        try:
+            plain, credits = builder.build_reel(post, Path(td), set(), Path(td))
+        finally:
+            restore()
         sh(sys.executable, "tools/music.py", "mix", plain, dest, post["music"], f"backup-{dest.stem}")
     names = {}
     for c in credits:
@@ -104,7 +137,7 @@ def look(post, clip, shots):
 The pictures are frames at these seconds, in this order: {[t for t, _ in shots]}.
 The animal must be: {clip['animal']}. The clip should show: {clip['shows']}.
 On-screen words and voice, in order: {json.dumps(lines, ensure_ascii=False)}
-A blurred frame with a gold box (a fact card) is normal. A dark bar with white words near the top is normal.
+A blurred frame with a gold box (a fact card) is normal. A dark bar with white words near the top or below the middle is normal.
 
 Return JSON: {{"frames": [{{"second": number, "animal_visible": true or false, "right_animal": true or false,
 "face_under_bar": true if the dark bar with words covers the animal's eyes or most of its face, even partly}}],
