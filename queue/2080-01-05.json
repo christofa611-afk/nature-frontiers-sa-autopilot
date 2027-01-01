@@ -1,0 +1,325 @@
+{
+  "date": "2080-01-05",
+  "posts": [
+    {
+      "code": "R1",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "Fight or Game? Look Again",
+      "music": "playful",
+      "beats": [
+        {
+          "query": "",
+          "pixabay_id": 81786,
+          "start": 3,
+          "move": "none",
+          "text": "TUSKS AND SPLASHES",
+          "say": "Is this a fight, or just a game?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 81786,
+          "start": 1,
+          "move": "in",
+          "text": "LOOK FOR CLUES",
+          "say": "Heads push, water flies. But is anyone trying to get away?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 81786,
+          "start": 4,
+          "move": "none",
+          "text": "WHY PLAY ROUGH?",
+          "say": "Young elephants wrestle to learn how strong they are.",
+          "card": {
+            "big": "Practice",
+            "small": "for the day it really matters"
+          }
+        },
+        {
+          "query": "",
+          "pixabay_id": 81786,
+          "start": 2,
+          "move": "none",
+          "text": "A SOFT PLACE",
+          "say": "Water holds up their weight, so a push lands softly."
+        },
+        {
+          "query": "",
+          "pixabay_id": 81786,
+          "start": 1,
+          "move": "left",
+          "text": "WHEN IT IS SERIOUS",
+          "say": "A real fight between big bulls is rare, and far more dangerous."
+        },
+        {
+          "query": "",
+          "pixabay_id": 81786,
+          "start": 3,
+          "move": "none",
+          "text": "MOST LIKELY FRIENDS",
+          "say": "So this is probably a game, with a very big lesson inside.",
+          "loop": true
+        }
+      ],
+      "caption": "How can you tell if elephants are fighting or playing? Look at whether anyone wants to leave.\n\nYoung elephants push heads, climb on each other and splash for long periods, then carry on side by side. This rough play helps them learn how strong they are, how others react and when to stop. Water makes it easier, because it carries part of their weight. Serious fights between grown bulls are much rarer and can be very dangerous. Even a playing elephant is a huge wild animal, so always give elephants plenty of room.\n\nWhat do you see here: a fight or a game?\n\n#Elephant #AnimalPlay #AfricanWildlife #ElephantFamily",
+      "first_comment": "Elephant families often come down to the rivers of Kruger National Park to drink and bathe. Affiliate link: safari.com/kruger-national-park?a=GM26"
+    },
+    {
+      "code": "R2",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "Twenty Hours of Doing Nothing",
+      "music": "warm",
+      "beats": [
+        {
+          "query": "",
+          "pixabay_id": 303916,
+          "start": 1,
+          "move": "none",
+          "text": "DO NOT CALL HER LAZY",
+          "say": "This hunter may rest twenty hours a day."
+        },
+        {
+          "query": "",
+          "pixabay_id": 303916,
+          "start": 2,
+          "move": "in",
+          "text": "WHEN DOES SHE EAT?",
+          "say": "So how does a hunter survive by lying in the shade?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 303916,
+          "start": 3,
+          "move": "none",
+          "text": "SHORT AND COSTLY",
+          "say": "A lion hunt is a short, hard sprint, and most of them fail.",
+          "card": {
+            "big": "Most fail",
+            "small": "the hunts that end with no food"
+          }
+        },
+        {
+          "query": "",
+          "pixabay_id": 303916,
+          "start": 1,
+          "move": "none",
+          "text": "TOO HOT TO WASTE",
+          "say": "Chasing in the midday heat would waste the strength she needs."
+        },
+        {
+          "query": "",
+          "pixabay_id": 303916,
+          "start": 2,
+          "move": "left",
+          "text": "EVERYBODY RESTS",
+          "say": "So the whole family lies close together and waits for cooler hours."
+        },
+        {
+          "query": "",
+          "pixabay_id": 303916,
+          "start": 1,
+          "move": "none",
+          "text": "READY WHEN IT COUNTS",
+          "say": "She is not doing nothing. She is saving up for one chance.",
+          "loop": true
+        }
+      ],
+      "caption": "Why do lions sleep so much? Because hunting costs a lot, and it usually fails.\n\nLions can rest for up to about twenty hours in a day. They are built for a short burst of speed, not for a long chase, and most of their hunts end without a meal. Resting in the shade saves energy and keeps them cooler. Many hunts happen at night or in the cooler hours, when it is also easier to come close unseen. A resting lion is still alert and can be up in a moment, so it is never safe to get near one.\n\nCould you rest for twenty hours if your dinner depended on it?\n\n#Lioness #BigCats #AfricanWildlife #LionPride",
+      "first_comment": "Patient visitors in Londolozi often find lions resting in the shade through the middle of the day. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+    },
+    {
+      "code": "R3",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "Where Does It Keep That Tongue?",
+      "music": "wonder",
+      "beats": [
+        {
+          "query": "",
+          "pixabay_id": 391,
+          "start": 1,
+          "move": "none",
+          "text": "HIDDEN INSIDE",
+          "say": "Its tongue reaches around the back of its skull."
+        },
+        {
+          "query": "",
+          "pixabay_id": 391,
+          "start": 2,
+          "move": "in",
+          "text": "THAT SOUNDS IMPOSSIBLE",
+          "say": "Why would a bird need to store its tongue like that?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 341429,
+          "start": 1,
+          "move": "none",
+          "text": "LUNCH IS DEEP",
+          "say": "Because its food hides in tunnels, deep inside the wood."
+        },
+        {
+          "query": "",
+          "pixabay_id": 391,
+          "start": 3,
+          "move": "none",
+          "text": "THE HIDDEN PART",
+          "say": "Thin bones and muscle behind the tongue curl around the head.",
+          "card": {
+            "big": "Hidden",
+            "small": "the tongue slides out past the beak"
+          }
+        },
+        {
+          "query": "",
+          "pixabay_id": 341429,
+          "start": 2,
+          "move": "none",
+          "text": "IN IT GOES",
+          "say": "When the muscles pull tight, the tongue shoots out into the hole."
+        },
+        {
+          "query": "",
+          "pixabay_id": 391,
+          "start": 1,
+          "move": "right",
+          "text": "TWO TOOLS, ONE HEAD",
+          "say": "So the beak opens the door, and the tongue collects lunch.",
+          "loop": true
+        }
+      ],
+      "caption": "Where does a woodpecker keep its long tongue? Partly around the back of its own head.\n\nA woodpecker's tongue is held up by thin bones and muscle that split in two, pass around the back of the skull and come forward over the top. When those muscles tighten, the tongue slides far out past the beak and into the tunnels of insects. The tip is different in different species: some have small barbs, some are sticky, and some are like a brush for licking up sap.\n\nWhich bird has the strangest body you know?\n\n#Woodpecker #BirdFacts #StrangeNature #ForestBirds",
+      "first_comment": "Southern Africa has its own woodpeckers, and Sabi Sands visitors often hear them before they see them. Affiliate link: safari.com/sabi-sand?a=GM26"
+    },
+    {
+      "code": "R4",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "The Giant Landed in the Wrong Place",
+      "music": "tension",
+      "beats": [
+        {
+          "query": "",
+          "pixabay_id": 142043,
+          "start": 6,
+          "move": "none",
+          "text": "NO STEP BACK",
+          "say": "Why would this small bird challenge a giant?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 142043,
+          "start": 1,
+          "move": "in",
+          "text": "TOO CLOSE",
+          "say": "The giant is a grey heron, and it landed much too close."
+        },
+        {
+          "query": "",
+          "pixabay_id": 142043,
+          "start": 3.5,
+          "move": "none",
+          "text": "WHAT HERONS EAT",
+          "say": "Herons eat fish and frogs, but also the chicks of other birds."
+        },
+        {
+          "query": "",
+          "pixabay_id": 142043,
+          "start": 7,
+          "move": "none",
+          "text": "NOISE AND WATER",
+          "say": "So the coot opens its beak, beats its wings and throws water."
+        },
+        {
+          "query": "",
+          "pixabay_id": 142043,
+          "start": 10,
+          "move": "none",
+          "text": "EVERYONE MUST GO",
+          "say": "And it does not stop there. Other coots get chased too.",
+          "card": {
+            "big": "My patch",
+            "small": "coots guard their own piece of water"
+          }
+        },
+        {
+          "query": "",
+          "pixabay_id": 142043,
+          "start": 6,
+          "move": "none",
+          "text": "WHO LEFT FIRST?",
+          "say": "Small bird, big noise. And look who flew away.",
+          "loop": true
+        }
+      ],
+      "caption": "Why would a coot face a bird as big as a grey heron? Because a heron nearby can mean trouble.\n\nGrey herons mostly eat fish, frogs and small animals, but they also take the chicks of water birds. Coots are well known for guarding their patch of water, and they will splash, call and flap at much larger birds. In this clip the coot stands its ground on a mound of plants until the heron lifts off. Nobody is hurt. The loud display does the work.\n\nHave you ever seen a small animal stand up to a big one?\n\n#Coot #GreyHeron #WaterBirds #BirdBehaviour",
+      "first_comment": "Grey herons also hunt along the Sand River, often standing still for a very long time. Affiliate link: safari.com/singita-boulders?a=GM26"
+    },
+    {
+      "code": "R5",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "The Boxer With a Favourite Hand",
+      "music": "playful",
+      "beats": [
+        {
+          "query": "",
+          "pixabay_id": 277212,
+          "start": 2,
+          "move": "none",
+          "text": "WATCH THE PAWS",
+          "say": "This boxer is probably left-handed."
+        },
+        {
+          "query": "",
+          "pixabay_id": 277212,
+          "start": 4,
+          "move": "none",
+          "text": "A KANGAROO LEFTY?",
+          "say": "Did anybody really check which hand a kangaroo likes best?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 277212,
+          "start": 8,
+          "move": "none",
+          "text": "YES, THEY DID",
+          "say": "Scientists watched wild kangaroos eat and clean themselves."
+        },
+        {
+          "query": "",
+          "pixabay_id": 277212,
+          "start": 14,
+          "move": "none",
+          "text": "THE RESULT",
+          "say": "Red and eastern grey kangaroos mostly used the left paw.",
+          "card": {
+            "big": "Left paw",
+            "small": "the favourite for food and grooming"
+          }
+        },
+        {
+          "query": "",
+          "pixabay_id": 277212,
+          "start": 10,
+          "move": "none",
+          "text": "IN A BOXING MATCH",
+          "say": "In a match like this one, both arms have to work."
+        },
+        {
+          "query": "",
+          "pixabay_id": 277212,
+          "start": 2,
+          "move": "none",
+          "text": "THEN BACK TO LUNCH",
+          "say": "But when it is time to eat, the left paw gets the job.",
+          "loop": true
+        }
+      ],
+      "caption": "Are kangaroos left-handed? In at least two kinds, mostly yes.\n\nIn a study published in 2015, scientists watched wild kangaroos and their relatives in Australia and Tasmania. Red kangaroos and eastern grey kangaroos tended to use the left front paw for jobs such as cleaning the face and bringing food to the mouth. Some tree kangaroos showed no favourite at all. Before this, many people thought that a strong favourite hand was mostly a human habit.\n\nAre you left-handed or right-handed?\n\n#Kangaroo #LeftHanded #AnimalScience #AustralianWildlife",
+      "first_comment": "More surprising animal stories, explained simply, are in this easy visual guide. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+    }
+  ]
+}
