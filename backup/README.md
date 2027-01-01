@@ -20,7 +20,7 @@ What it does now, once a day (and when you press "Run workflow"):
 | `make_queue.json` | copy of what is already booked in Make (times and titles only) |
 | `planner.py` | finds the empty times and decides if the backup should wake up |
 | `rules.py` | the strict checks every backup post must pass, done by code, not by AI |
-| `facebook_key.py` | checks the Facebook key (reads only); run by "Check Facebook key" |
+| `buffer_key.py` | checks the Buffer key (reads only); run by "Check Buffer key" |
 | `tests/` | proof that the above works |
 
 GitHub cannot look inside Make on Make's Free plan, so `make_queue.json` is a copy that

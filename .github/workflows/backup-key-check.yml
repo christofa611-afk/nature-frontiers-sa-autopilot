@@ -1,4 +1,4 @@
-name: Check Facebook key
+name: Check Buffer key
 
 # Runs only when the owner presses "Run workflow". It reads, never posts, and never shows the key.
 
@@ -19,7 +19,7 @@ jobs:
           persist-credentials: false
       - name: Check the key
         env:
-          NF_PAGE_TOKEN: ${{ secrets.NF_PAGE_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: |
           set -o pipefail
-          python3 backup/facebook_key.py | tee -a "$GITHUB_STEP_SUMMARY"
+          python3 backup/buffer_key.py | tee -a "$GITHUB_STEP_SUMMARY"
