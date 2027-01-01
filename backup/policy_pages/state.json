@@ -1,0 +1,27 @@
+{
+ "what-facebook-shows-less": {
+  "read": "2027-01-01",
+  "url": "https://transparency.meta.com/features/approach-to-ranking/types-of-content-we-demote/"
+ },
+ "changes-to-those-rules": {
+  "read": "2027-01-01",
+  "url": "https://transparency.meta.com/features/approach-to-ranking/cdgs-changes-corrections/"
+ },
+ "engagement-bait": {
+  "read": "2027-01-01",
+  "url": "https://transparency.meta.com/features/approach-to-ranking/content-distribution-guidelines/engagement-bait/"
+ },
+ "_first": "2027-01-01",
+ "low-quality-content": {
+  "read": "2027-01-01",
+  "url": "https://transparency.meta.com/enforcement/taking-action/repeatedly-posting-low-quality-content/"
+ },
+ "community-standards": {
+  "read": "2027-01-01",
+  "url": "https://transparency.meta.com/policies/community-standards/"
+ },
+ "ai-labels": {
+  "read": "2027-01-01",
+  "url": "https://transparency.meta.com/governance/tracking-impact/labeling-ai-content/"
+ }
+}
