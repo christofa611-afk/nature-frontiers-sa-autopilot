@@ -8,7 +8,7 @@ on:
     inputs:
       mode:
         type: choice
-        options: [practice, draft, live]
+        options: [practice, draft, live, screen]
         default: practice
   schedule:                       # South Africa time: 09:23, 11:13 and 23:43
     - cron: "23 7 * * *"
@@ -65,6 +65,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -o pipefail
+          if [ "$MODE" = screen ]; then       # pictures of the clips, for Claude to look at
+            python backup/screen.py | tee -a "$GITHUB_STEP_SUMMARY"
+            gh release view backup-draft >/dev/null 2>&1 || gh release create backup-draft --prerelease --title "Backup drafts" --notes "Tests of the GitHub backup."
+            gh release upload backup-draft backup_out/screen/*.jpg --clobber
+            exit 0
+          fi
           python backup/run.py "$MODE" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Save the list of booked posts
         if: always() && steps.go.outputs.go == 'true'
