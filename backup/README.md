@@ -1,34 +1,33 @@
-# GitHub backup (step 1: practice mode)
+# GitHub backup
 
-This folder is the start of the backup that keeps the page going when Claude is away.
-The owner asked for it on 1 January 2027.
+Keeps the Facebook page Nature Frontiers SA at 3 posts a day (12:10, 17:00 and 21:50, South Africa time),
+also when Claude is away. The owner asked for it on 1 January 2027. Nothing else in this project uses this
+folder. Deleting it and the four `.github/workflows/backup*.yml` files removes the backup completely.
 
-**It cannot post anything yet.** It has no posting code, and its GitHub permission is
-read-only. The daily practice run has no password or key. It only looks and writes a report.
+**On or off:** in `settings.json`, `"mode": "practice"` means off and `"mode": "live"` means on.
+If a file called `PAUSED` is here, the backup has stopped itself; the file says why.
 
-What it does now, once a day (and when you press "Run workflow"):
+## What happens, in plain words
+1. Three times a day, "Backup maker" looks for empty times in the next 3 days. Posts already booked in Make always come first.
+2. It picks a checked clip that was not used for 21 days, and an animal not shown for 3 days.
+3. Google Gemini (free plan) writes a script. Every fact must be on the animal's Wikipedia page, word for word.
+4. The project's own builder makes the video, with voice, words and original music.
+5. Plain code checks the rules, and a separate AI reading checks the facts and the real pictures. Any doubt: no post.
+6. Good videos are booked in Buffer, which posts them. Facebook does not allow Buffer to add a first comment to Reels, so these have no affiliate link.
+7. "Backup watch" checks twice a day that posts really went out, and reads Facebook's rule pages every Monday. Problems open a GitHub issue, which GitHub emails.
 
-1. Checks when Claude last saved work here. Less than 48 hours ago: the backup stays asleep.
-2. Looks at the next 14 days for empty times at 12:10, 17:00 and 21:50.
-3. Counts which empty times could be filled with checked clips, without repeating a clip
-   within 21 days or an animal within 3 days.
-4. Prints the report on the run's page in GitHub (Actions, "Backup practice run").
+It can only become stricter by itself: ban a phrase or pause. It can never loosen a rule.
+
+## For Claude
+- `make_queue.json` is a copy of the Make list; GitHub cannot look inside Make's Free plan. After adding rows in Make, run `python backup/refresh_queue.py` with the saved pages of the list, and push. With an old copy the backup waits; after 48 quiet hours it fills only 12:10 and 21:50.
+- `log.json` holds the posts the backup booked. Treat those times as taken.
+- Test: `python -m unittest discover -s backup/tests`
 
 | File | What it is |
 |---|---|
-| `settings.json` | the times, limits and approved affiliate links |
-| `make_queue.json` | copy of what is already booked in Make (times and titles only) |
-| `planner.py` | finds the empty times and decides if the backup should wake up |
-| `rules.py` | the strict checks every backup post must pass, done by code, not by AI |
-| `buffer_key.py` | checks the Buffer key (reads only); run by "Check backup keys" |
-| `gemini.py` | talks to Google Gemini's free plan |
-| `clips.json` | the clips the backup may use, each one looked at |
-| `writer.py` | writes and checks practice scripts (action "Backup writer practice") |
-| `tests/` | proof that the above works |
-
-GitHub cannot look inside Make on Make's Free plan, so `make_queue.json` is a copy that
-Claude must refresh after it books posts. If Claude saved a newer plan than the copy, the
-backup refuses to fill anything, because it might book a time twice.
-
-Nothing else in this project uses this folder. Deleting it and
-`.github/workflows/backup.yml` removes the backup completely.
+| `settings.json` | on/off, times, limits, approved affiliate links |
+| `clips.json` | the clips it may use, each one looked at |
+| `planner.py` `writer.py` `build.py` `buffer_post.py` `run.py` | find a time, write, make and check, book, and the run that joins them |
+| `rules.py` `extra_banned.json` | the strict checks, and phrases added later |
+| `health.py` `policy.py` `policy_pages/` | warnings and the Facebook rule pages |
+| `gemini.py` `buffer_key.py` | the two keys; "Check backup keys" tests them |

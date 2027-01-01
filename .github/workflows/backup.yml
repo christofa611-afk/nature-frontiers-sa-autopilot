@@ -1,6 +1,6 @@
 name: Backup practice run
 
-# Step 1 of the GitHub backup (owner, 1 January 2027). PRACTICE ONLY.
+# Tests the backup's code and shows which times are empty (owner, 1 January 2027).
 # It may only read this project. It has no keys and no posting code, so it cannot post,
 # book, build or change anything. See backup/README.md.
 

@@ -1,0 +1,68 @@
+name: Backup watch
+
+# Warns the owner by email (one GitHub issue) when posting has a problem, and once a week reads
+# Facebook's public rule pages. It cannot post.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "33 4 * * *"          # 06:33 South Africa time
+    - cron: "33 16 * * *"         # 18:33
+    - cron: "53 3 * * 1"          # Mondays 05:53: rule pages too
+
+permissions:
+  contents: write
+  issues: write
+  actions: read
+
+concurrency:
+  group: backup-watch
+
+jobs:
+  watch:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Read Facebook's rule pages
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '53 3 * * 1'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          set -o pipefail
+          python backup/policy.py | tee -a "$GITHUB_STEP_SUMMARY"
+          git config user.name "nf-autopilot"
+          git config user.email "nf-autopilot@users.noreply.github.com"
+          git add backup/policy_pages backup/extra_banned.json
+          [ -f backup/PAUSED ] && git add backup/PAUSED
+          if ! git diff --cached --quiet; then
+            git commit -qm "Facebook rule pages read"
+            for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q && break; sleep 7; done
+          fi
+          if [ -s backup_out/tell.txt ]; then
+            gh issue create --title "Facebook rules: something changed ($(date +%F))" --body-file backup_out/tell.txt
+          fi
+      - name: Is posting healthy?
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          set -o pipefail
+          python backup/health.py | tee bad.txt
+          title="Posting needs attention"
+          num=$(gh issue list --state open --search "$title in:title" --json number,title --jq "[.[]|select(.title==\"$title\")][0].number // empty")
+          if [ -s bad.txt ] && grep -q '[a-z]' bad.txt; then
+            { cat bad.txt; echo; echo "This message comes from the GitHub backup of Nature Frontiers SA. It closes by itself when all is well."; } > body.txt
+            if [ -z "$num" ]; then gh issue create --title "$title" --body-file body.txt
+            elif ! gh issue view "$num" --json body,comments --jq '([.body]+[.comments[].body])[-1]' | diff -qwB - body.txt >/dev/null; then
+              gh issue comment "$num" --body-file body.txt
+            fi
+          else
+            echo "All is well." | tee -a "$GITHUB_STEP_SUMMARY"
+            [ -z "$num" ] || gh issue close "$num" --comment "All is well again."
+          fi
