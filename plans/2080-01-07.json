@@ -11,15 +11,15 @@
     {
      "query": "",
      "pixabay_id": 264360,
-     "start": 2.5,
+     "start": 3.2,
      "move": "none",
-     "text": "THEY CAN READ IT",
-     "say": "Other lions read his hair like a warning."
+     "text": "IT IS A WARNING",
+     "say": "Other lions can read his hair."
     },
     {
      "query": "",
      "pixabay_id": 264360,
-     "start": 1,
+     "start": 2.6,
      "move": "none",
      "text": "READ WHAT, EXACTLY?",
      "say": "What can a mane really say about the lion under it?"
@@ -27,8 +27,8 @@
     {
      "query": "",
      "pixabay_id": 264360,
-     "start": 3,
-     "move": "in",
+     "start": 1,
+     "move": "none",
      "text": "THE FAKE LION TEST",
      "say": "In the Serengeti, scientists put out life-size toy lions to find out."
     },
@@ -40,7 +40,7 @@
      "text": "WHAT HAPPENED",
      "say": "Real males were wary of long manes, and females chose the dark ones.",
      "card": {
-      "big": "Dark mane",
+      "big": "Dark",
       "small": "a sign of good food and high hormones"
      }
     },
@@ -83,7 +83,7 @@
     {
      "query": "",
      "pixabay_id": 204961,
-     "start": 5,
+     "start": 4.2,
      "move": "none",
      "text": "SKINNY, BUT HOW?",
      "say": "How can something so skinny hit so hard?"
@@ -103,7 +103,7 @@
     {
      "query": "",
      "pixabay_id": 204961,
-     "start": 6.5,
+     "start": 9.5,
      "move": "none",
      "text": "FASTER THAN A BLINK",
      "say": "Each kick touched the plate for only about fifteen thousandths of a second."
@@ -119,9 +119,9 @@
     {
      "query": "",
      "pixabay_id": 204961,
-     "start": 9.5,
+     "start": 10.5,
      "move": "none",
-     "text": "SOMETHING IN THE GRASS",
+     "text": "TIME TO LEAVE",
      "say": "Anything hiding down there has very little time to leave.",
      "loop": true
     }
@@ -160,8 +160,8 @@
      "text": "LIFT AND POUR",
      "say": "The trunk only carries it. Then it pours the water into the mouth.",
      "card": {
-      "big": "Nose first",
-      "small": "then the mouth, never down the nose"
+      "big": "2 steps",
+      "small": "into the trunk, then the mouth"
      }
     },
     {
@@ -213,7 +213,7 @@
      "pixabay_id": 127810,
      "start": 2.5,
      "move": "none",
-     "text": "LEFT LEFT, RIGHT RIGHT?",
+     "text": "BOTH LEFT LEGS?",
      "say": "Both legs on one side seem to swing together. Do they?"
     },
     {
@@ -267,7 +267,7 @@
     {
      "query": "",
      "pixabay_id": 50526,
-     "start": 5,
+     "start": 8,
      "move": "none",
      "text": "WALLED IN FOR WEEKS",
      "say": "These birds wall the mother inside a tree."
@@ -275,7 +275,7 @@
     {
      "query": "",
      "pixabay_id": 50526,
-     "start": 9,
+     "start": 3.5,
      "move": "none",
      "text": "WHO WOULD AGREE?",
      "say": "Why would any mother say yes to that?"
@@ -285,7 +285,7 @@
      "pixabay_id": 50526,
      "start": 2,
      "move": "none",
-     "text": "SHE HELPS TO BUILD IT",
+     "text": "SHE BUILDS IT TOO",
      "say": "She closes most of the hole herself, from the inside.",
      "card": {
       "big": "One slit",
