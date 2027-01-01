@@ -1,0 +1,325 @@
+{
+  "date": "2080-01-07",
+  "posts": [
+    {
+      "code": "R1",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "What His Dark Hair Tells Other Lions",
+      "music": "tension",
+      "beats": [
+        {
+          "query": "",
+          "pixabay_id": 264360,
+          "start": 2.5,
+          "move": "none",
+          "text": "THEY CAN READ IT",
+          "say": "Other lions read his hair like a warning."
+        },
+        {
+          "query": "",
+          "pixabay_id": 264360,
+          "start": 1,
+          "move": "none",
+          "text": "READ WHAT, EXACTLY?",
+          "say": "What can a mane really say about the lion under it?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 264360,
+          "start": 3,
+          "move": "in",
+          "text": "THE FAKE LION TEST",
+          "say": "In the Serengeti, scientists put out life-size toy lions to find out."
+        },
+        {
+          "query": "",
+          "pixabay_id": 264360,
+          "start": 2,
+          "move": "none",
+          "text": "WHAT HAPPENED",
+          "say": "Real males were wary of long manes, and females chose the dark ones.",
+          "card": {
+            "big": "Dark mane",
+            "small": "a sign of good food and high hormones"
+          }
+        },
+        {
+          "query": "",
+          "pixabay_id": 264360,
+          "start": 1.5,
+          "move": "none",
+          "text": "BUT THERE IS A PRICE",
+          "say": "But a dark mane is hot to wear under the African sun."
+        },
+        {
+          "query": "",
+          "pixabay_id": 264360,
+          "start": 2.5,
+          "move": "none",
+          "text": "THE DEAL HE MADE",
+          "say": "More respect, and much hotter days. That is the deal.",
+          "loop": true
+        }
+      ],
+      "caption": "Why do some lions have dark manes? Partly age and family, and partly how well life is going.\n\nIn a well-known Serengeti study, scientists placed life-size dummy lions with different manes near real lions. Males were more careful around the dummies with long manes. Females more often went to the ones with dark manes. The same research linked dark hair to good nutrition and higher testosterone. It also found the cost: dark-maned males had hotter skin, and they ate less in the hottest months.\n\nDark mane or golden mane, which one would you notice first?\n\n#Lion #LionMane #AfricanWildlife #AnimalScience",
+      "first_comment": "The lion research in this story was done on the plains of the Serengeti. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+    },
+    {
+      "code": "R2",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "Long Lashes, Deadly Feet",
+      "music": "tension",
+      "beats": [
+        {
+          "query": "",
+          "pixabay_id": 204961,
+          "start": 2,
+          "move": "none",
+          "text": "DO NOT BE FOOLED",
+          "say": "Those thin legs can kill a snake."
+        },
+        {
+          "query": "",
+          "pixabay_id": 204961,
+          "start": 5,
+          "move": "none",
+          "text": "SKINNY, BUT HOW?",
+          "say": "How can something so skinny hit so hard?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 204961,
+          "start": 9,
+          "move": "none",
+          "text": "THEY TESTED IT",
+          "say": "Scientists let a trained bird stamp on a plate that measures force.",
+          "card": {
+            "big": "5 times",
+            "small": "its own body weight in one kick"
+          }
+        },
+        {
+          "query": "",
+          "pixabay_id": 204961,
+          "start": 6.5,
+          "move": "none",
+          "text": "FASTER THAN A BLINK",
+          "say": "Each kick touched the plate for only about fifteen thousandths of a second."
+        },
+        {
+          "query": "",
+          "pixabay_id": 204961,
+          "start": 3,
+          "move": "none",
+          "text": "LUNCH ON FOOT",
+          "say": "It hunts on foot, searching the grass for insects, lizards and mice."
+        },
+        {
+          "query": "",
+          "pixabay_id": 204961,
+          "start": 9.5,
+          "move": "none",
+          "text": "SOMETHING IN THE GRASS",
+          "say": "Anything hiding down there has very little time to leave.",
+          "loop": true
+        }
+      ],
+      "caption": "How does a secretarybird kill a snake? With its feet, and with amazing speed.\n\nIn a study published in 2016, scientists worked with a trained secretarybird and a hidden plate that measures force. Its kicks reached about five times its own body weight, and each one touched the plate for only about 15 thousandths of a second. In the wild these tall birds walk long distances through open grassland and catch insects, lizards, small mammals and sometimes snakes. In this clip the bird is searching the grass for food. Sadly, this special bird is now endangered.\n\nHave you ever seen a secretarybird walking in the veld?\n\n#Secretarybird #BirdsOfPrey #AfricanBirds #Grassland",
+      "first_comment": "The open plains of Kruger National Park are one of the places where secretarybirds still walk. Affiliate link: safari.com/kruger-national-park?a=GM26"
+    },
+    {
+      "code": "R3",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "No, That Trunk Is Not a Straw",
+      "music": "wonder",
+      "beats": [
+        {
+          "query": "",
+          "pixabay_id": 126213,
+          "start": 1,
+          "move": "none",
+          "text": "WATCH THE WATER",
+          "say": "No, an elephant cannot drink through its trunk."
+        },
+        {
+          "query": "",
+          "pixabay_id": 126213,
+          "start": 5,
+          "move": "none",
+          "text": "THEN WHAT IS IT FOR?",
+          "say": "So how does the water get from the pool to its stomach?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 126213,
+          "start": 1.5,
+          "move": "none",
+          "text": "LIFT AND POUR",
+          "say": "The trunk only carries it. Then it pours the water into the mouth.",
+          "card": {
+            "big": "Nose first",
+            "small": "then the mouth, never down the nose"
+          }
+        },
+        {
+          "query": "",
+          "pixabay_id": 126214,
+          "start": 9,
+          "move": "none",
+          "text": "IT IS STILL A NOSE",
+          "say": "Water all the way up a nose would choke an elephant, just like you."
+        },
+        {
+          "query": "",
+          "pixabay_id": 126212,
+          "start": 1,
+          "move": "none",
+          "text": "LESSONS AT THE POOL",
+          "say": "Young calves must learn this trick. At first many drink with the mouth."
+        },
+        {
+          "query": "",
+          "pixabay_id": 126213,
+          "start": 2,
+          "move": "none",
+          "text": "ONE TOOL, MANY JOBS",
+          "say": "So it is a nose, a hand and a cup, all in one.",
+          "loop": true
+        }
+      ],
+      "caption": "Do elephants drink through their trunks? Not the way we use a straw.\n\nAn elephant sucks water part of the way up its trunk, holds it there, curls the trunk to its mouth and lets the water run in. The trunk is a nose, so water must not go all the way down. Small calves are clumsy with their trunks at first, and they often kneel and drink with their mouths instead. At a busy waterhole you can often see every age doing it a little differently. Always watch from a safe distance, because thirsty elephants do not like to be crowded.\n\nWhat would you do first if you had a trunk?\n\n#Elephant #ElephantFacts #Waterhole #SouthAfrica",
+      "first_comment": "Waterholes in the Sabi Sands are some of the best places to watch a whole elephant family drink. Affiliate link: safari.com/sabi-sand?a=GM26"
+    },
+    {
+      "code": "R4",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "The Walk That Tricks Your Eyes",
+      "music": "journey",
+      "beats": [
+        {
+          "query": "",
+          "pixabay_id": 127810,
+          "start": 1.5,
+          "move": "none",
+          "text": "LOOK AT THE LEGS",
+          "say": "This walk will trick your eyes."
+        },
+        {
+          "query": "",
+          "pixabay_id": 127810,
+          "start": 2.5,
+          "move": "none",
+          "text": "LEFT LEFT, RIGHT RIGHT?",
+          "say": "Both legs on one side seem to swing together. Do they?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 127810,
+          "start": 1,
+          "move": "none",
+          "text": "STEP BY STEP",
+          "say": "Scientists filmed walking giraffes and measured the steps.",
+          "card": {
+            "big": "Not quite",
+            "small": "the back foot moves first, then the front"
+          }
+        },
+        {
+          "query": "",
+          "pixabay_id": 117992,
+          "start": 1.5,
+          "move": "none",
+          "text": "WHY WE GET IT WRONG",
+          "say": "The gap is short, and the legs are so long that we miss it."
+        },
+        {
+          "query": "",
+          "pixabay_id": 117992,
+          "start": 7,
+          "move": "none",
+          "text": "LEGS LIKE LADDERS",
+          "say": "Those legs alone are about as tall as a grown man."
+        },
+        {
+          "query": "",
+          "pixabay_id": 127810,
+          "start": 2,
+          "move": "none",
+          "text": "NOW TRY AGAIN",
+          "say": "Look once more. Can you see which foot leaves first?",
+          "loop": true
+        }
+      ],
+      "caption": "Do giraffes walk with both left legs, then both right legs? It looks that way, but not quite.\n\nMany people say that giraffes pace, which means that the two legs on one side move at the same time. When scientists measured walking giraffes, they found a normal four-footed walk. The back foot moves first, and the front foot on the same side follows a short moment later. Because the legs are so long and slow, the two steps seem to melt into one.\n\nWatch the clip again: which foot did you see leave the ground first?\n\n#Giraffe #AnimalMovement #AfricanWildlife #SafariAnimals",
+      "first_comment": "On the open Serengeti plains you can watch giraffes walk for a very long way. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+    },
+    {
+      "code": "R5",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "The Mother Behind the Mud Wall",
+      "music": "wonder",
+      "beats": [
+        {
+          "query": "",
+          "pixabay_id": 50526,
+          "start": 5,
+          "move": "none",
+          "text": "WALLED IN FOR WEEKS",
+          "say": "These birds wall the mother inside a tree."
+        },
+        {
+          "query": "",
+          "pixabay_id": 50526,
+          "start": 9,
+          "move": "none",
+          "text": "WHO WOULD AGREE?",
+          "say": "Why would any mother say yes to that?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 50526,
+          "start": 2,
+          "move": "none",
+          "text": "SHE HELPS TO BUILD IT",
+          "say": "She closes most of the hole herself, from the inside.",
+          "card": {
+            "big": "One slit",
+            "small": "just wide enough to pass food through"
+          }
+        },
+        {
+          "query": "",
+          "pixabay_id": 50526,
+          "start": 7,
+          "move": "none",
+          "text": "ROOM SERVICE",
+          "say": "Her mate brings food to the slit, again and again, every day."
+        },
+        {
+          "query": "",
+          "pixabay_id": 50526,
+          "start": 3,
+          "move": "none",
+          "text": "CLOSED DOOR",
+          "say": "A hungry snake or monkey finds only a wall and a sharp beak."
+        },
+        {
+          "query": "",
+          "pixabay_id": 50526,
+          "start": 9,
+          "move": "none",
+          "text": "BEHIND THE WALL",
+          "say": "It looks like a prison. It works like a very safe nursery.",
+          "loop": true
+        }
+      ],
+      "caption": "Why does a hornbill seal herself inside a tree? To keep her eggs and chicks safe.\n\nThis is a red-billed hornbill. When it is time to nest, the female goes into a hole in a tree and closes the entrance with mud, droppings and bits of food until only a narrow slit is left. The male brings food to the slit for weeks. Inside, she also drops and regrows her big wing feathers. When the chicks are bigger, she breaks out and helps to feed them, and the young birds close the hole again behind her.\n\nCould you trust someone to bring every meal for weeks?\n\n#Hornbill #AfricanBirds #BirdNest #NatureFacts",
+      "first_comment": "Hornbills are easy to spot around the camps and lodges of Londolozi. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+    }
+  ]
+}
