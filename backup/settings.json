@@ -1,0 +1,17 @@
+{
+ "mode": "practice",
+ "slots": ["12:10", "17:00", "21:50"],
+ "days_ahead": 14,
+ "asleep_hours": 48,
+ "min_gap_minutes": 240,
+ "clip_repeat_days": 21,
+ "animal_repeat_days": 3,
+ "affiliate_links": [
+  "safari.com/sabi-sand?a=GM26",
+  "safari.com/kruger-national-park?a=GM26",
+  "safari.com/destinations/serengeti?a=GM26",
+  "safari.com/singita-boulders?a=GM26",
+  "safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26",
+  "selar.com/m/kehinde-ajiboye3108854"
+ ]
+}
