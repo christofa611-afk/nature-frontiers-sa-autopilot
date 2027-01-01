@@ -13,31 +13,37 @@ from test_backup import GOOD, S
 SOURCE = "Rams with good territories attract more females. Springbok live on open plains."
 CLIP = {"animal": "springbok", "starts": [1, 2, 3, 4], "shows": "two rams pushing"}
 ANSWER = {"title": GOOD["title"], "series": "Standoff", "music": "tension", "comment": "Springbok live on the dry open plains of southern Africa.",
-          "caption": GOOD["caption"].replace(" #AnimalBehaviour", ""),
-          "beats": [{k: b[k] for k in ("say", "text", "start", "card") if k in b} for b in GOOD["beats"]]}
-CLAIM = {"claim": "x", "verdict": "true", "quote": "Rams with good territories attract more females"}
+          "caption": GOOD["caption"].split("\n\n#")[0], "hashtags": ["#Springbok", "African Wildlife"],
+          "parts": [{k: b[k] for k in ("say", "text", "start")} for b in GOOD["beats"]],
+          "card": {"part": 3, "big": "1 ram", "small": "holds each patch of ground"}}
+QUOTE = "Rams with good territories attract more females"
+IDEA = {"idea": "x", "facts": [{"fact": "x", "quote": QUOTE}] * 4}
+CLAIM = {"claim": "x", "about": "animal", "verdict": "true", "quote": QUOTE}
 FACTS = {"claims": [CLAIM] * 3, "picture_problems": [], "tone_problems": []}
 
 
 class Writer(unittest.TestCase):
-    def run_it(self, answer=ANSWER, facts=FACTS):
-        asks = lambda p, **k: copy.deepcopy(facts if "fact checker" in p else answer)
-        with mock.patch.object(W.gemini, "ask", asks):
+    def run_it(self, answer=ANSWER, facts=FACTS, idea=IDEA):
+        def ask(p, **k):
+            return copy.deepcopy(facts if "fact checker" in p else idea if p.startswith("SOURCE") else answer)
+        with mock.patch.object(W.gemini, "ask", ask):
             return W.write(D.datetime(2027, 1, 20, 12, 10, tzinfo=P.SAST), "pixabay:81467", CLIP, SOURCE, [], S["affiliate_links"], [])[0]
 
     def test_good_script_passes(self):
         self.assertIsNotNone(self.run_it())
 
     def test_doubt_means_no_post(self):
-        for change in ({"claims": [dict(CLAIM, verdict="unsure")] * 3}, {"claims": [dict(CLAIM, quote="a sentence that was made up")] * 3},
-                       {"claims": []}, {"picture_problems": ["x"]}, {"tone_problems": ["x"]}):
+        made_up = "a sentence that was simply made up"
+        for change in ({"claims": [dict(CLAIM, verdict="unsure")] * 3}, {"claims": [dict(CLAIM, quote=made_up)] * 3},
+                       {"claims": []}, {"claims": [dict(CLAIM, about="video")] * 3}, {"picture_problems": ["x"]}, {"tone_problems": ["x"]}):
             self.assertIsNone(self.run_it(facts=dict(FACTS, **change)), change)
+        self.assertIsNone(self.run_it(idea={"idea": "x", "facts": [{"fact": "x", "quote": made_up}] * 8}))
 
     def test_bad_answers_mean_no_post(self):
         self.assertIsNone(self.run_it(answer={}))
         self.assertIsNone(self.run_it(answer=dict(ANSWER, title="The Deadly Ram")))
         late = copy.deepcopy(ANSWER)
-        late["beats"][0]["start"] = 99
+        late["parts"][0]["start"] = 99
         self.assertIsNone(self.run_it(answer=late))
 
     def test_no_gemini_means_no_post(self):
