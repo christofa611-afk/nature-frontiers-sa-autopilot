@@ -1,0 +1,325 @@
+{
+  "date": "2080-01-04",
+  "posts": [
+    {
+      "code": "R1",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "The River Giant That Sinks",
+      "music": "wonder",
+      "beats": [
+        {
+          "query": "",
+          "pixabay_id": 388016,
+          "start": 2,
+          "move": "none",
+          "text": "TOO HEAVY TO FLOAT",
+          "say": "This giant lives in water, but cannot really swim."
+        },
+        {
+          "query": "",
+          "pixabay_id": 388016,
+          "start": 1,
+          "move": "in",
+          "text": "SO HOW DOES IT MOVE?",
+          "say": "So how does it cross a deep river without swimming?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 388016,
+          "start": 1,
+          "move": "none",
+          "text": "IT USES THE FLOOR",
+          "say": "It sinks, then walks or bounces along the bottom.",
+          "card": {
+            "big": "5 minutes",
+            "small": "about how long an adult can hold its breath"
+          }
+        },
+        {
+          "query": "",
+          "pixabay_id": 82210,
+          "start": 8,
+          "move": "none",
+          "text": "DRY LAND FOR DINNER",
+          "say": "The same heavy legs carry it out to the grass."
+        },
+        {
+          "query": "",
+          "pixabay_id": 388016,
+          "start": 1,
+          "move": "right",
+          "text": "AIR WITHOUT WAKING",
+          "say": "Resting hippos can come up for air while still asleep."
+        },
+        {
+          "query": "",
+          "pixabay_id": 388016,
+          "start": 2,
+          "move": "in",
+          "text": "QUIET IS NOT EMPTY",
+          "say": "So a quiet river is not an empty river. Stay far back.",
+          "loop": true
+        }
+      ],
+      "caption": "Can a hippo swim? Surprisingly, not really. Its body is too heavy for its size to float.\n\nInstead, a hippo uses the riverbed. It pushes off from the bottom, or walks along it in a slow, bouncing run. An adult can stay under for about five minutes before it needs air. Hippos have even been seen floating up to breathe and sinking again, apparently without waking. That is why calm water in hippo country can be risky: a large animal may be right below the surface.\n\nDid you expect that from an animal that spends its days in the water?\n\n#Hippo #AfricanWildlife #RiverLife #WildlifeFacts",
+      "first_comment": "The Sand River in South Africa is home to hippos that rest in the water by day. Affiliate link: safari.com/singita-boulders?a=GM26"
+    },
+    {
+      "code": "R2",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "The Dangerous End of a Zebra",
+      "music": "tension",
+      "beats": [
+        {
+          "query": "",
+          "pixabay_id": 210876,
+          "start": 1.8,
+          "move": "none",
+          "text": "WATCH THE KICK",
+          "say": "Even a lion has to respect these back legs."
+        },
+        {
+          "query": "",
+          "pixabay_id": 210876,
+          "start": 12,
+          "move": "in",
+          "text": "NOT JUST RUNNING",
+          "say": "But zebras run from lions. So when do they use them?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 210876,
+          "start": 14,
+          "move": "none",
+          "text": "WHEN IT GETS CLOSE",
+          "say": "When a hunter gets too close behind, a grown zebra kicks back.",
+          "card": {
+            "big": "Two hooves",
+            "small": "one kick can badly hurt a lion"
+          }
+        },
+        {
+          "query": "",
+          "pixabay_id": 210876,
+          "start": 8,
+          "move": "none",
+          "text": "TEETH AS WELL",
+          "say": "Zebras can bite hard too, and stallions do it in fights."
+        },
+        {
+          "query": "",
+          "pixabay_id": 210876,
+          "start": 20,
+          "move": "right",
+          "text": "STILL TOO SMALL",
+          "say": "This foal is not strong enough yet, so it stays near the adults."
+        },
+        {
+          "query": "",
+          "pixabay_id": 210876,
+          "start": 1.8,
+          "move": "none",
+          "text": "PRACTICE MAKES POWER",
+          "say": "So that funny little jump is the start of a serious weapon.",
+          "loop": true
+        }
+      ],
+      "caption": "Can a zebra fight off a lion? Sometimes, yes. Its back legs are its best weapon.\n\nA zebra's first choice is always to run. But when a hunter gets close behind, a grown zebra can lash out with both back hooves, and a good kick can badly injure a lion. Zebras also bite, mostly when stallions fight each other. Foals buck and kick while they play, long before they are strong enough to defend themselves. Until then, the safest place is close to the adults.\n\nWho would you back: the kick or the claws?\n\n#Zebra #LionCountry #AfricanWildlife #AnimalDefence",
+      "first_comment": "Zebra families with foals are a common sight on the open plains of the Serengeti. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+    },
+    {
+      "code": "R3",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "The Lie About the Ostrich",
+      "music": "playful",
+      "beats": [
+        {
+          "query": "",
+          "pixabay_id": 80296,
+          "start": 1,
+          "move": "none",
+          "text": "THE FAMOUS MYTH",
+          "say": "No, it never buries its head in the sand."
+        },
+        {
+          "query": "",
+          "pixabay_id": 80296,
+          "start": 3,
+          "move": "in",
+          "text": "LOOK AT THE HEAD",
+          "say": "Then why do so many people believe it does?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 307786,
+          "start": 1,
+          "move": "none",
+          "text": "TALL AND EASY TO SEE",
+          "say": "Standing up, an ostrich is easy to see from far away."
+        },
+        {
+          "query": "",
+          "pixabay_id": 80296,
+          "start": 2,
+          "move": "left",
+          "text": "LOW AND HARD TO SEE",
+          "say": "But with its head down here, the small head almost disappears."
+        },
+        {
+          "query": "",
+          "pixabay_id": 80296,
+          "start": 4,
+          "move": "none",
+          "text": "EGGS ON THE GROUND",
+          "say": "It also bends low to turn the eggs in its nest.",
+          "card": {
+            "big": "Egg duty",
+            "small": "the nest is a shallow hollow in the ground"
+          }
+        },
+        {
+          "query": "",
+          "pixabay_id": 80296,
+          "start": 1,
+          "move": "right",
+          "text": "CASE CLOSED",
+          "say": "So the head is not hiding. Most of the time, it is lunch.",
+          "loop": true
+        }
+      ],
+      "caption": "Do ostriches bury their heads in the sand? No. This is one of the oldest animal myths, and the real story is better.\n\nAn ostrich spends much of its day with its head near the ground, picking at plants. From a distance, a small pale head against dry grass is very hard to see, so the bird can look headless. Ostriches also nest in a shallow hollow in the ground and bend down to turn the eggs with their beaks. And when danger comes, they usually run, or press themselves flat to the ground.\n\nWhich animal myth did you believe as a child?\n\n#Ostrich #AnimalMyths #BirdsOfAfrica #NatureFacts",
+      "first_comment": "Ostriches still walk wild in the open parts of Kruger National Park. Affiliate link: safari.com/kruger-national-park?a=GM26"
+    },
+    {
+      "code": "R4",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "The Fight That Could Feed a Lion",
+      "music": "tension",
+      "beats": [
+        {
+          "query": "",
+          "pixabay_id": 81467,
+          "start": 1,
+          "move": "none",
+          "text": "WHO IS ON GUARD?",
+          "say": "This fight could be very good news for lions."
+        },
+        {
+          "query": "",
+          "pixabay_id": 81467,
+          "start": 3,
+          "move": "in",
+          "text": "EYES ON THE RIVAL",
+          "say": "Look at their heads. Can either of them see what is behind?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 81467,
+          "start": 2,
+          "move": "none",
+          "text": "OPEN COUNTRY RULE",
+          "say": "Springbok live in open country, where spotting danger early saves lives.",
+          "card": {
+            "big": "Look up",
+            "small": "the most important habit on open plains"
+          }
+        },
+        {
+          "query": "",
+          "pixabay_id": 81467,
+          "start": 4,
+          "move": "none",
+          "text": "A COSTLY MOMENT",
+          "say": "Every second spent pushing is a second not spent watching."
+        },
+        {
+          "query": "",
+          "pixabay_id": 81467,
+          "start": 1,
+          "move": "right",
+          "text": "THE QUIET HELPERS",
+          "say": "The zebras close by may help. More eyes can mean an earlier warning."
+        },
+        {
+          "query": "",
+          "pixabay_id": 81467,
+          "start": 3,
+          "move": "none",
+          "text": "THEN BACK TO WORK",
+          "say": "So win the argument quickly, then get your head up again.",
+          "loop": true
+        }
+      ],
+      "caption": "Why is a springbok fight so risky? Because of everything the two rams are not looking at.\n\nSpringbok live on open plains, where seeing a hunter early is the best protection. When two rams lock horns, their heads are down and all their attention is on each other. That may be one good reason to settle things fast, and many disputes end with a show of horns or a short chase instead. Other grazers nearby can help, because more eyes and ears make it harder for a hunter to come close unseen.\n\nCould you keep watch in the middle of an argument?\n\n#Springbok #AfricanWildlife #WildRivals #SurvivalSkills",
+      "first_comment": "More true stories about the hidden side of African animals are in Africa's Wild Secrets. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+    },
+    {
+      "code": "R5",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "The Roar That Measures a Rival",
+      "music": "tension",
+      "beats": [
+        {
+          "query": "",
+          "pixabay_id": 133684,
+          "start": 6,
+          "move": "none",
+          "text": "LISTEN TO THE SIZE",
+          "say": "His roar tells other stags how big he is."
+        },
+        {
+          "query": "",
+          "pixabay_id": 133684,
+          "start": 8,
+          "move": "in",
+          "text": "CAN HE CHEAT?",
+          "say": "So could a small stag just fake a deeper voice?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 133684,
+          "start": 5,
+          "move": "none",
+          "text": "A TRICK IN THE THROAT",
+          "say": "Every stag pulls his voice box down as he roars.",
+          "card": {
+            "big": "Voice box",
+            "small": "pulled down the neck to sound deeper"
+          }
+        },
+        {
+          "query": "",
+          "pixabay_id": 133684,
+          "start": 9,
+          "move": "none",
+          "text": "THE LIMIT",
+          "say": "But it can only go so far. Bigger bodies still sound bigger."
+        },
+        {
+          "query": "",
+          "pixabay_id": 133684,
+          "start": 5,
+          "move": "right",
+          "text": "WORTH THE RISK?",
+          "say": "Rivals listen, compare and often decide not to fight."
+        },
+        {
+          "query": "",
+          "pixabay_id": 133684,
+          "start": 6,
+          "move": "none",
+          "text": "ONE HONEST VOICE",
+          "say": "So one good roar can save a very dangerous meeting.",
+          "loop": true
+        }
+      ],
+      "caption": "Why do red deer stags roar? Partly to let rivals measure them without a fight.\n\nA stag has a voice box that can slide far down his neck. When he roars, he pulls it down, which makes the sound deeper and makes him seem larger. But every stag does this, and there is a limit to how low it can go. Scientists found that larger stags still give the deeper-sounding roars, and that other stags pay attention to it. Roaring contests can settle many arguments before antlers ever touch.\n\nWhat would your roar say about you?\n\n#RedDeer #AnimalSounds #WildRivals #DeerRut",
+      "first_comment": "Africa has its own roaring antelope: impala rams in the Sabi Sands are very loud in the rut. Affiliate link: safari.com/sabi-sand?a=GM26"
+    }
+  ]
+}
