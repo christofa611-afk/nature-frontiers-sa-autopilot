@@ -1,0 +1,325 @@
+{
+ "date": "2080-01-06",
+ "posts": [
+  {
+   "code": "R1",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "The Cubs She Hid From Her Own Family",
+   "music": "warm",
+   "beats": [
+    {
+     "query": "",
+     "pixabay_id": 263733,
+     "start": 2,
+     "move": "none",
+     "text": "SIX SECRET WEEKS",
+     "say": "She hid them from her own family."
+    },
+    {
+     "query": "",
+     "pixabay_id": 263733,
+     "start": 5,
+     "move": "none",
+     "text": "HIDDEN FROM LIONS?",
+     "say": "Why would a lioness keep her cubs away from the pride?"
+    },
+    {
+     "query": "",
+     "pixabay_id": 263733,
+     "start": 1.5,
+     "move": "none",
+     "text": "TOO SMALL TO ESCAPE",
+     "say": "Newborn cubs are almost blind, and they can hardly walk.",
+     "card": {
+      "big": "6 weeks",
+      "small": "about how long cubs stay hidden"
+     }
+    },
+    {
+     "query": "",
+     "pixabay_id": 263733,
+     "start": 3.5,
+     "move": "none",
+     "text": "MOVING HOUSE",
+     "say": "So she hides them, and carries them to a new spot now and then."
+    },
+    {
+     "query": "",
+     "pixabay_id": 263733,
+     "start": 6,
+     "move": "none",
+     "text": "READY TO MEET EVERYONE",
+     "say": "When they can keep up, she leads them out to meet the others."
+    },
+    {
+     "query": "",
+     "pixabay_id": 263733,
+     "start": 2,
+     "move": "none",
+     "text": "NO MORE HIDING",
+     "say": "Now the hard part begins: getting some rest.",
+     "loop": true
+    }
+   ],
+   "caption": "Why does a lioness hide her cubs from her own pride? Because for the first weeks they cannot run, hide or even see well.\n\nA lioness usually leaves the pride to give birth in thick bush or between rocks. She keeps the cubs there for about six weeks, and she may carry them one by one to a new hiding place. When they are strong enough to keep up, she brings them to the pride, where other mothers often help to guard and feed the young. A mother with cubs is very protective, so she always needs a lot of space.\n\nWhat would be the hardest part of being a lion mother?\n\n#Lioness #LionCubs #AfricanWildlife #BigCats",
+   "first_comment": "Londolozi guides often follow the same lion families for years. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+  },
+  {
+   "code": "R2",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "The Danger Is Not Only in the Water",
+   "music": "tension",
+   "beats": [
+    {
+     "query": "",
+     "pixabay_id": 210587,
+     "start": 5,
+     "move": "none",
+     "text": "CHECK THE GRASS",
+     "say": "The danger is not only in the water."
+    },
+    {
+     "query": "",
+     "pixabay_id": 210587,
+     "start": 1,
+     "move": "none",
+     "text": "WHY UP HERE?",
+     "say": "So what is a crocodile doing up in the grass?"
+    },
+    {
+     "query": "",
+     "pixabay_id": 210587,
+     "start": 2.5,
+     "move": "in",
+     "text": "BORROWED HEAT",
+     "say": "It cannot make its own body heat, so it borrows the sun's.",
+     "card": {
+      "big": "Sun power",
+      "small": "crocodiles warm up by lying on the bank"
+     }
+    },
+    {
+     "query": "",
+     "pixabay_id": 210587,
+     "start": 5,
+     "move": "none",
+     "text": "AND THEN IT MOVES",
+     "say": "When it is warm enough, or disturbed, it slips back in."
+    },
+    {
+     "query": "",
+     "pixabay_id": 210587,
+     "start": 7,
+     "move": "none",
+     "text": "ALMOST NO SOUND",
+     "say": "A heavy animal, and the bank is empty again in seconds."
+    },
+    {
+     "query": "",
+     "pixabay_id": 210587,
+     "start": 1,
+     "move": "none",
+     "text": "LOOK TWICE",
+     "say": "So at any African river, look twice and stay well back.",
+     "loop": true
+    }
+   ],
+   "caption": "Why do crocodiles lie on the river bank? Mostly to manage their body heat.\n\nA crocodile cannot warm itself from the inside the way we do. It lies in the sun to warm up, and it moves to shade or water when it gets too hot. In tall grass its rough, grey-green back can be very hard to see, as this clip shows. That is why an empty-looking river bank is never proof that it is safe. Stay well away from the water's edge in crocodile country, and keep children and dogs close.\n\nHow long did it take you to spot the crocodile here?\n\n#Crocodile #RiverSafety #AfricanWildlife #Reptiles",
+   "first_comment": "Crocodiles on the sand banks are a regular sight from the viewpoints in Kruger National Park. Affiliate link: safari.com/kruger-national-park?a=GM26"
+  },
+  {
+   "code": "R3",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "One Call for the Sky, One for the Ground",
+   "music": "playful",
+   "beats": [
+    {
+     "query": "",
+     "pixabay_id": 64747,
+     "start": 1,
+     "move": "none",
+     "text": "LISTEN TO THIS ONE",
+     "say": "Its alarm can tell the family what is coming."
+    },
+    {
+     "query": "",
+     "pixabay_id": 64747,
+     "start": 4,
+     "move": "in",
+     "text": "SKY OR GROUND?",
+     "say": "An eagle above, or a jackal on the ground?"
+    },
+    {
+     "query": "",
+     "pixabay_id": 64747,
+     "start": 8,
+     "move": "none",
+     "text": "NOT JUST NOISE",
+     "say": "Scientists found that meerkats use different calls for different dangers.",
+     "card": {
+      "big": "Two alarms",
+      "small": "one for the sky, another for the ground"
+     }
+    },
+    {
+     "query": "",
+     "pixabay_id": 64747,
+     "start": 2,
+     "move": "none",
+     "text": "EAGLE COMING",
+     "say": "A bird of prey can send everyone running for a hole."
+    },
+    {
+     "query": "",
+     "pixabay_id": 64747,
+     "start": 6,
+     "move": "left",
+     "text": "SNAKE NEARBY",
+     "say": "But for a snake, they may gather together and crowd it."
+    },
+    {
+     "query": "",
+     "pixabay_id": 64747,
+     "start": 1,
+     "move": "none",
+     "text": "ONE GUARD, MANY LUNCHES",
+     "say": "So one meerkat watches, and the others can eat in peace.",
+     "loop": true
+    }
+   ],
+   "caption": "What does a meerkat say when danger comes? It depends on the danger.\n\nResearchers in the Kalahari recorded meerkat alarm calls and found that they change with the kind of hunter and with how urgent the danger is. A call for a bird of prey is different from a call for a hunter on the ground. Another call brings the group together, for example around a snake. The family often has one animal standing guard, while the rest dig for insects with their heads down.\n\nWho is the lookout in your family?\n\n#Meerkat #AnimalCommunication #Kalahari #AfricanWildlife",
+   "first_comment": "More clever animal families, explained simply, are in these quick visual guides. Affiliate link: selar.com/m/kehinde-ajiboye3108854"
+  },
+  {
+   "code": "R4",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "You Are Not Meant to See This Baby",
+   "music": "warm",
+   "beats": [
+    {
+     "query": "",
+     "pixabay_id": 126216,
+     "start": 3,
+     "move": "none",
+     "text": "TINY AND WELL HIDDEN",
+     "say": "You are not meant to see this baby."
+    },
+    {
+     "query": "",
+     "pixabay_id": 126216,
+     "start": 1,
+     "move": "none",
+     "text": "LOOK LOW DOWN",
+     "say": "Look between all those legs. Why does it walk there?"
+    },
+    {
+     "query": "",
+     "pixabay_id": 126216,
+     "start": 4,
+     "move": "none",
+     "text": "LIONS KNOW TOO",
+     "say": "Because a young calf is small enough for lions to hunt."
+    },
+    {
+     "query": "",
+     "pixabay_id": 126216,
+     "start": 5,
+     "move": "none",
+     "text": "WALLS THAT WALK",
+     "say": "So the family keeps its big bodies close on both sides.",
+     "card": {
+      "big": "Safe spot",
+      "small": "right in the middle of the family"
+     }
+    },
+    {
+     "query": "",
+     "pixabay_id": 126216,
+     "start": 2,
+     "move": "none",
+     "text": "MANY BABYSITTERS",
+     "say": "Mothers, sisters and aunts all help to watch over it."
+    },
+    {
+     "query": "",
+     "pixabay_id": 126216,
+     "start": 3,
+     "move": "none",
+     "text": "THEY SAW YOU FIRST",
+     "say": "So if you can see the baby, the family has seen you.",
+     "loop": true
+    }
+   ],
+   "caption": "Why do baby elephants walk in the middle of the herd? Because it is the safest place to be.\n\nA newborn elephant weighs about a hundred kilograms, but it is still small enough to be in danger from lions and hyenas. Elephant families move with their youngest close to their mothers and older sisters, who stop, wait and help when it falls behind. When danger comes near, the adults often bunch together with the calves in the centre. A family with a small calf can be very protective, so never move closer for a better look.\n\nDid you spot the baby straight away?\n\n#BabyElephant #ElephantFamily #AfricanWildlife #SouthAfrica",
+   "first_comment": "Elephant families with small calves are often seen crossing the roads of the Sabi Sands. Affiliate link: safari.com/sabi-sand?a=GM26"
+  },
+  {
+   "code": "R5",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "House for Sale, Please Look Inside",
+   "music": "playful",
+   "beats": [
+    {
+     "query": "",
+     "pixabay_id": 200825,
+     "start": 1,
+     "move": "none",
+     "text": "HOUSE FOR SALE",
+     "say": "He built this nest. Now he needs a visitor."
+    },
+    {
+     "query": "",
+     "pixabay_id": 200825,
+     "start": 4,
+     "move": "none",
+     "text": "WHY UPSIDE DOWN?",
+     "say": "But why is he hanging upside down and flapping like that?"
+    },
+    {
+     "query": "",
+     "pixabay_id": 200825,
+     "start": 2,
+     "move": "none",
+     "text": "LOOK AT ME",
+     "say": "This is his advert: bright wings, loud voice, brand new home."
+    },
+    {
+     "query": "",
+     "pixabay_id": 200825,
+     "start": 5,
+     "move": "none",
+     "text": "SHE CHECKS THE WORK",
+     "say": "A female may go inside and test it before she decides."
+    },
+    {
+     "query": "",
+     "pixabay_id": 200825,
+     "start": 1.5,
+     "move": "none",
+     "text": "NO SECOND CHANCES",
+     "say": "If the nest gets old and brown, he may tear it down.",
+     "card": {
+      "big": "Try again",
+      "small": "new grass, new nest, new chance"
+     }
+    },
+    {
+     "query": "",
+     "pixabay_id": 200825,
+     "start": 4,
+     "move": "none",
+     "text": "STILL HOPING",
+     "say": "So he flaps, he sings, and he hopes she likes green.",
+     "loop": true
+    }
+   ],
+   "caption": "Why does a weaver bird flap under its nest? He is showing it to a female.\n\nIn many African weavers, the male builds the nest from fresh strips of grass or leaf. Then he hangs below it, beats his bright wings and calls. A female that is interested goes inside and looks it over. If nobody chooses the nest while it is fresh, the male often pulls it apart and builds another one in its place. That is why you may find green nests lying on the ground under a busy weaver tree.\n\nHave you ever watched weavers at work near your home?\n\n#WeaverBird #AfricanBirds #NestBuilding #BirdWatching",
+   "first_comment": "Summer guests near the Sand River often hear a weaver colony long before they see it. Affiliate link: safari.com/singita-boulders?a=GM26"
+  }
+ ]
+}
