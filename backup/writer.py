@@ -93,6 +93,7 @@ Openings that worked on this page (voice | words on screen). Learn the style, ne
 
 Write 5 openings, each of a different kind: a contradiction, a danger, a surprising number, a belief that is wrong, a secret
 in plain sight. Each must be fully true from the facts, and the Reel must be able to explain it.
+Where a fact says "can", "may", "some", "often" or "up to", the opening must say it too.
 "say": 5 to 9 words, a statement, about what this animal does or has. Never "Look at", "Did you know", "Meet", "Imagine".
 "text": 2 to 4 words that add a second thought.
 Then be a hard judge: which ONE would make a stranger stop, and is still strictly true?
@@ -175,7 +176,7 @@ If a claim joins two facts, join the two copied pieces with ' ... '"}}],
 
 - claims: EVERY factual claim in the title, voice, screen words, caption and comment. Questions, and hooks such as
   "look at this", are not claims. "about": "video" is only for what is seen in the footage; judge those by what the video shows.
-- A claim stronger than the source ("always" where the source says "often"), or a reason the source does not give, is "false".
+- A claim stronger than the source ("always" where the source says "often", or "weighs" where the source says "can weigh"), or a reason the source does not give, is "false".
   If the source does not say it, "unsure".
 - picture_problems: only lines that tell the viewer something is happening in this video when it is not. A general fact about
   the animal, told while other footage plays, is not a problem. An empty list if there is none.
