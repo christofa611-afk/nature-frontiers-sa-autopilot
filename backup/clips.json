@@ -999,6 +999,318 @@
     4
    ],
    "shows": "close-up of a lioness resting between yellow flowers, slowly turning her head"
+  },
+  "pixabay:264385": {
+   "animal": "lion cub",
+   "africa": true,
+   "wiki": "Lion",
+   "starts": [
+    0,
+    3,
+    6,
+    10
+   ],
+   "shows": "a tiny lion cub exploring and playing in the grass beside a resting adult"
+  },
+  "pixabay:264357": {
+   "animal": "lion cub",
+   "africa": true,
+   "wiki": "Lion",
+   "starts": [
+    0,
+    2,
+    4
+   ],
+   "shows": "a tiny lion cub walking through dry grass towards the camera, a resting adult behind"
+  },
+  "pixabay:263733": {
+   "animal": "lion",
+   "africa": true,
+   "wiki": "Lion",
+   "starts": [
+    0,
+    3,
+    5,
+    14
+   ],
+   "shows": "lion cubs climbing around an adult lioness, one cub looking at the camera",
+   "words": "low"
+  },
+  "pixabay:221469": {
+   "animal": "lion",
+   "africa": true,
+   "wiki": "Lion",
+   "starts": [
+    0,
+    2,
+    6,
+    9
+   ],
+   "shows": "two male lions lying on a rock in the sun, manes moving in the wind"
+  },
+  "pixabay:215936": {
+   "animal": "lion",
+   "africa": true,
+   "wiki": "Lion",
+   "starts": [
+    0,
+    1,
+    5,
+    9
+   ],
+   "shows": "two male lions in South Africa greet by rubbing their heads together, then one looks up"
+  },
+  "pixabay:264358": {
+   "animal": "lion",
+   "africa": true,
+   "wiki": "Lion",
+   "starts": [
+    0,
+    3,
+    6,
+    7
+   ],
+   "shows": "a male lion with a dark mane walking through dry grass towards the camera"
+  },
+  "pixabay:227950": {
+   "animal": "giraffe",
+   "africa": true,
+   "wiki": "Giraffe",
+   "starts": [
+    0,
+    5,
+    10,
+    15
+   ],
+   "shows": "one giraffe standing still, head high against a pale sky",
+   "words": "low"
+  },
+  "pixabay:361057": {
+   "animal": "African elephant",
+   "africa": true,
+   "wiki": "African bush elephant",
+   "starts": [
+    0,
+    2,
+    7,
+    11,
+    16
+   ],
+   "shows": "a baby elephant walking under and beside its mother's trunk over stony ground"
+  },
+  "pixabay:126211": {
+   "animal": "African elephant",
+   "africa": true,
+   "wiki": "African bush elephant",
+   "starts": [
+    0,
+    4,
+    8,
+    11
+   ],
+   "shows": "an elephant with long tusks feeding behind thick green bushes",
+   "words": "low"
+  },
+  "pixabay:363512": {
+   "animal": "African elephant",
+   "africa": true,
+   "wiki": "African bush elephant",
+   "starts": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "shows": "a baby elephant standing beside the legs of a big one, moving its small trunk"
+  },
+  "pixabay:126213": {
+   "animal": "African elephant",
+   "africa": true,
+   "wiki": "African bush elephant",
+   "starts": [
+    0,
+    2,
+    5
+   ],
+   "shows": "an elephant facing the camera and drinking, water dripping from its mouth",
+   "words": "low"
+  },
+  "pixabay:87716": {
+   "animal": "plains zebra",
+   "africa": true,
+   "wiki": "Plains zebra",
+   "starts": [
+    0,
+    3,
+    6,
+    10,
+    14
+   ],
+   "shows": "zebras standing close together in dry grass, stripes filling the picture"
+  },
+  "pixabay:213835": {
+   "animal": "plains zebra",
+   "africa": true,
+   "wiki": "Plains zebra",
+   "starts": [
+    0,
+    2,
+    7,
+    10,
+    12
+   ],
+   "shows": "from the air, a small herd of zebras running over a wide brown plain"
+  },
+  "pixabay:80156": {
+   "animal": "marabou stork",
+   "africa": true,
+   "wiki": "Marabou stork",
+   "starts": [
+    0,
+    4,
+    5
+   ],
+   "shows": "a marabou stork with a bare head and huge beak standing over a group of vultures",
+   "words": "low"
+  },
+  "pixabay:253818": {
+   "animal": "marabou stork",
+   "africa": true,
+   "wiki": "Marabou stork",
+   "starts": [
+    0,
+    3,
+    8,
+    11,
+    15
+   ],
+   "shows": "a marabou stork on top of a thorn tree, cleaning its feathers with its long beak"
+  },
+  "pixabay:263302": {
+   "animal": "blue crested lizard",
+   "africa": false,
+   "wiki": "Calotes mystaceus",
+   "starts": [
+    0,
+    4,
+    8,
+    15,
+    20
+   ],
+   "shows": "close-up of a bright blue lizard with a crest of spines, sitting on a post"
+  },
+  "pixabay:140241": {
+   "animal": "ant",
+   "africa": true,
+   "wiki": "Ant",
+   "starts": [
+    1,
+    5,
+    10,
+    15,
+    20
+   ],
+   "shows": "many ants standing in a ring around one big drop of water and drinking"
+  },
+  "pixabay:172451": {
+   "animal": "swallowtail butterfly",
+   "africa": false,
+   "wiki": "Papilio machaon",
+   "starts": [
+    2,
+    6,
+    11,
+    15,
+    20
+   ],
+   "shows": "a yellow and black swallowtail butterfly feeding on a purple flower"
+  },
+  "pixabay:378772": {
+   "animal": "dolphin",
+   "africa": true,
+   "wiki": "Dolphin",
+   "starts": [
+    0,
+    3,
+    6,
+    10,
+    14
+   ],
+   "shows": "from the air, three dolphins swimming side by side in clear blue water",
+   "words": "low"
+  },
+  "pixabay:182914": {
+   "animal": "blacktip reef shark",
+   "africa": true,
+   "wiki": "Blacktip reef shark",
+   "starts": [
+    0,
+    4,
+    8,
+    14,
+    19
+   ],
+   "shows": "a small blacktip reef shark swimming past rocks, black tip on its fin clear"
+  },
+  "pixabay:1198": {
+   "animal": "octopus",
+   "africa": false,
+   "wiki": "Octopus",
+   "starts": [
+    0,
+    3,
+    8,
+    14
+   ],
+   "shows": "a bumpy pink and orange octopus moving over pebbles and seaweed",
+   "words": "low"
+  },
+  "pixabay:152482": {
+   "animal": "octopus",
+   "africa": false,
+   "wiki": "Octopus",
+   "starts": [
+    0,
+    2,
+    6,
+    10,
+    14
+   ],
+   "shows": "close-up of a brown patterned octopus crawling over sand and stones, its breathing tube opening and closing"
+  },
+  "pixabay:12373": {
+   "animal": "cattle egret",
+   "africa": true,
+   "wiki": "Cattle egret",
+   "starts": [
+    0,
+    10,
+    14,
+    19
+   ],
+   "shows": "a white cattle egret standing in green grass, looking around"
+  },
+  "pixabay:64744": {
+   "animal": "great egret",
+   "africa": true,
+   "wiki": "Great egret",
+   "starts": [
+    0,
+    1,
+    2
+   ],
+   "shows": "a white great egret bending down and putting its long yellow beak into the water"
+  },
+  "pixabay:80956": {
+   "animal": "lilac-breasted roller",
+   "africa": true,
+   "wiki": "Lilac-breasted roller",
+   "starts": [
+    7,
+    8
+   ],
+   "shows": "a lilac-breasted roller on a branch, lilac chest and bright blue wing clear",
+   "words": "low"
   }
  }
 }

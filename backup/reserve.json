@@ -1,5 +1,5 @@
 {
- "_about": "Finished scripts written by Claude on 2 January 2027, one for each clip, after looking at that clip. Checked against Wikipedia the same day. The backup uses these first. Each is used once.",
+ "_about": "Finished scripts written by Claude in January 2027, each for a clip that Claude looked at. \"#2\" is a second script for the same clip. The backup uses these first, each one once. Checked against Wikipedia.",
  "scripts": {
   "pixabay:319746": {
    "title": "Why Cheetahs Have Black Tear Marks",
@@ -2080,6 +2080,2446 @@
     "Birds"
    ],
    "comment": "A pelican uses its pouch as a net, and it swallows the fish right away."
+  },
+  "pixabay:264385": {
+   "title": "Why Lion Cubs Have Spots",
+   "series": "AnimalFamilies",
+   "music": "warm",
+   "parts": [
+    {
+     "say": "Why does a lion cub have spots?",
+     "text": "LOOK CLOSELY",
+     "start": 0
+    },
+    {
+     "say": "Cubs are born with faint, dark marks on the coat.",
+     "text": "BORN WITH SPOTS",
+     "start": 3
+    },
+    {
+     "say": "They may help it stay hidden in the grass.",
+     "text": "HIDE AND SEEK",
+     "start": 6
+    },
+    {
+     "say": "Most of the spots fade as the cub grows up.",
+     "text": "THEY FADE AWAY",
+     "start": 10
+    },
+    {
+     "say": "For now, this one has bigger things to worry about.",
+     "text": "LIKE THAT GRASS",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "Why do lion cubs have spots? The faint marks may help to hide them while they're small. Most of them fade as the cub gets older, but some lions keep a few on their legs and belly.\n\nDid you know lions start out spotty?",
+   "field_note": "The cub's tail stands straight up while it explores.",
+   "hashtags": [
+    "LionCub",
+    "BigCats"
+   ],
+   "comment": "Lion cubs are born with faint spots that mostly fade as they grow."
+  },
+  "pixabay:264357": {
+   "title": "How Long A Lion Mother Hides Her Cubs",
+   "series": "AnimalFamilies",
+   "music": "warm",
+   "parts": [
+    {
+     "say": "When does a lion cub meet the family?",
+     "text": "NOT STRAIGHT AWAY",
+     "start": 0
+    },
+    {
+     "say": "The mother hides her cubs for the first weeks.",
+     "text": "A SECRET PLACE",
+     "start": 2
+    },
+    {
+     "say": "She can move them to a new spot, one by one.",
+     "text": "CARRIED BY THE NECK",
+     "start": 4
+    },
+    {
+     "say": "At about six to eight weeks, they join the pride.",
+     "text": "MEET THE FAMILY",
+     "start": 0
+    },
+    {
+     "say": "Then come aunts, cousins, and a lot of rough play.",
+     "text": "GOODBYE, QUIET LIFE",
+     "start": 2
+    }
+   ],
+   "card": null,
+   "caption": "When do lion cubs join the pride? Usually when they're about six to eight weeks old. Before that, the mother keeps them hidden and may move them from place to place, so that no smell builds up.\n\nHow old were your children when they met the whole family?",
+   "field_note": "The cub walks straight towards the camera on soft, big paws.",
+   "hashtags": [
+    "LionCub",
+    "AfricanWildlife"
+   ],
+   "comment": "Lion cubs usually join the pride when they are about six to eight weeks old."
+  },
+  "pixabay:263733": {
+   "title": "Who Babysits In A Lion Pride",
+   "series": "AnimalFamilies",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "Who looks after all these lion cubs?",
+     "text": "TEAM MUM",
+     "start": 0
+    },
+    {
+     "say": "Lionesses in a pride often have cubs around the same time.",
+     "text": "ALL AT ONCE",
+     "start": 3
+    },
+    {
+     "say": "So the little ones grow up together.",
+     "text": "ONE BIG NURSERY",
+     "start": 5
+    },
+    {
+     "say": "A cub may even drink from its aunt.",
+     "text": "AUNTIE HELPS OUT",
+     "start": 14
+    },
+    {
+     "say": "It's noisy and crowded, and it works.",
+     "text": "IT TAKES A PRIDE",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "Who looks after lion cubs? Often several females together. Lionesses in a pride tend to have their cubs around the same time, and the cubs may drink from more than one mother.\n\nWho helped to raise you?",
+   "field_note": "One cub looks straight into the camera with round ears.",
+   "hashtags": [
+    "LionCub",
+    "BigCats"
+   ],
+   "comment": "Lionesses in a pride often raise their cubs together."
+  },
+  "pixabay:221469": {
+   "title": "What A Lion's Mane Is For",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "What is a lion's mane good for?",
+     "text": "MORE THAN GOOD LOOKS",
+     "start": 0
+    },
+    {
+     "say": "It makes him look bigger to other males.",
+     "text": "BIG AND BIGGER",
+     "start": 2
+    },
+    {
+     "say": "A dark, thick mane can show that he's strong.",
+     "text": "DARK MEANS STRONG",
+     "start": 6
+    },
+    {
+     "say": "But it's hot, like wearing a scarf in summer.",
+     "text": "A SCARF IN SUMMER",
+     "start": 9
+    },
+    {
+     "say": "No wonder these two are doing nothing.",
+     "text": "FAIR ENOUGH",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "Why do male lions have manes? It makes them look bigger, and a dark, full mane can be a sign of a strong, healthy male. Females often prefer darker manes. The price is heat, because all that hair is warm.\n\nLight mane or dark mane?",
+   "field_note": "The wind moves the mane while the lion keeps its eyes half closed.",
+   "hashtags": [
+    "Lion",
+    "BigCats"
+   ],
+   "comment": "A dark, full mane can be a sign of a strong and healthy male lion."
+  },
+  "pixabay:215936": {
+   "title": "Why Lions Rub Their Heads Together",
+   "series": "AnimalFamilies",
+   "music": "warm",
+   "parts": [
+    {
+     "say": "Why do lions rub their heads together?",
+     "text": "HELLO, BROTHER",
+     "start": 0
+    },
+    {
+     "say": "It's a greeting, and it shares their smell.",
+     "text": "A SMELLY HUG",
+     "start": 1
+    },
+    {
+     "say": "Males that live together are often brothers or cousins.",
+     "text": "BROTHERS FOR LIFE",
+     "start": 5
+    },
+    {
+     "say": "They need each other to hold on to a pride.",
+     "text": "STRONGER TOGETHER",
+     "start": 9
+    },
+    {
+     "say": "So this isn't weakness. It's teamwork.",
+     "text": "TEAM LION",
+     "start": 1
+    }
+   ],
+   "card": null,
+   "caption": "Why do lions rub heads? It's how they greet each other and keep their bond strong. Male lions often live in small groups, and many are brothers or cousins. Together they have a better chance of keeping a pride.\n\nWho would you greet like this?",
+   "field_note": "After the greeting, one lion lifts its nose to the air.",
+   "hashtags": [
+    "Lion",
+    "SouthAfrica"
+   ],
+   "comment": "Male lions often live in small groups of brothers or cousins."
+  },
+  "pixabay:264358": {
+   "title": "How Far You Can Hear A Lion",
+   "series": "Standoff",
+   "music": "tension",
+   "parts": [
+    {
+     "say": "How far away can you hear a lion?",
+     "text": "FURTHER THAN YOU THINK",
+     "start": 0
+    },
+    {
+     "say": "Up to about eight kilometres on a quiet night.",
+     "text": "EIGHT KILOMETRES",
+     "start": 3
+    },
+    {
+     "say": "The roar tells others: this place is taken.",
+     "text": "THIS PLACE IS MINE",
+     "start": 6
+    },
+    {
+     "say": "It also helps his own family to find him.",
+     "text": "I'M OVER HERE",
+     "start": 7
+    },
+    {
+     "say": "This one says nothing. He just keeps walking.",
+     "text": "NO NEED TO SHOUT",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "How far does a lion's roar carry? Up to about eight kilometres when the air is still. Lions roar to tell others to stay away, and to stay in touch with their own pride.\n\nHave you ever heard one at night?",
+   "field_note": "The dark mane covers the chest and part of the belly.",
+   "hashtags": [
+    "Lion",
+    "AfricanWildlife"
+   ],
+   "comment": "A lion's roar can be heard up to about eight kilometres away."
+  },
+  "pixabay:227950": {
+   "title": "How Tall Is A Newborn Giraffe",
+   "series": "AnimalFamilies",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "How tall is a giraffe on its first day?",
+     "text": "TALLER THAN YOU",
+     "start": 0
+    },
+    {
+     "say": "Around 1.8 metres, as tall as a grown man.",
+     "text": "1.8 METRES AT BIRTH",
+     "start": 5
+    },
+    {
+     "say": "And it starts life with a big drop to the ground.",
+     "text": "WHAT A WELCOME",
+     "start": 10
+    },
+    {
+     "say": "Mum gives birth standing up. She doesn't lie down.",
+     "text": "MUM STAYS STANDING",
+     "start": 15
+    },
+    {
+     "say": "Within hours, the calf can walk and even run.",
+     "text": "UP AND AWAY",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "How big is a baby giraffe? About 1.8 metres tall on its first day. Its mother gives birth standing up, so the calf drops to the ground. Within a few hours it can walk and run beside her.\n\nHow tall are you next to that?",
+   "field_note": "The giraffe stands so still that only its ears move.",
+   "hashtags": [
+    "Giraffe",
+    "AfricanWildlife"
+   ],
+   "comment": "A newborn giraffe is about 1.8 metres tall."
+  },
+  "pixabay:361057": {
+   "title": "How A Baby Elephant Learns To Use Its Trunk",
+   "series": "AnimalFamilies",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "Does a baby elephant know how its trunk works?",
+     "text": "NOT YET",
+     "start": 0
+    },
+    {
+     "say": "No. At first it just flops around.",
+     "text": "A WOBBLY NOSE",
+     "start": 2
+    },
+    {
+     "say": "Some calves even step on it.",
+     "text": "OOPS, MY NOSE",
+     "start": 7
+    },
+    {
+     "say": "It takes months of practice to drink with it.",
+     "text": "MONTHS OF PRACTICE",
+     "start": 11
+    },
+    {
+     "say": "So it stays close to mum, and copies her.",
+     "text": "WATCH AND LEARN",
+     "start": 16
+    }
+   ],
+   "card": null,
+   "caption": "Can baby elephants use their trunks? Not well. The trunk has a huge number of muscles, and a calf needs months to control it. Until then it drinks with its mouth and copies the grown-ups.\n\nWhat took you the longest to learn?",
+   "field_note": "The little one walks right under the big trunk.",
+   "hashtags": [
+    "BabyElephant",
+    "AfricanWildlife"
+   ],
+   "comment": "A baby elephant needs months of practice to control its trunk."
+  },
+  "pixabay:126211": {
+   "title": "Why Elephants Push Over Trees",
+   "series": "BuiltToSurvive",
+   "music": "journey",
+   "parts": [
+    {
+     "say": "Why do elephants push over whole trees?",
+     "text": "IT LOOKS RUDE",
+     "start": 0
+    },
+    {
+     "say": "They want the leaves, the bark and the roots.",
+     "text": "THE WHOLE MENU",
+     "start": 4
+    },
+    {
+     "say": "It also opens up the bush for grass to grow.",
+     "text": "ROOM FOR GRASS",
+     "start": 8
+    },
+    {
+     "say": "Then zebras and antelope come to eat there.",
+     "text": "DINNER FOR OTHERS",
+     "start": 11
+    },
+    {
+     "say": "So a messy eater can be a good gardener.",
+     "text": "THE MESSY GARDENER",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "Why do elephants break trees? For food. They eat leaves, bark and roots. When trees fall, more light reaches the ground and grass can grow, and that helps animals that graze. Too many elephants in a small place can also do harm.\n\nMessy or useful?",
+   "field_note": "Only the head and long tusks show above the bushes.",
+   "hashtags": [
+    "Elephant",
+    "AfricanWildlife"
+   ],
+   "comment": "Elephants change the bush when they push over trees, and grass can grow in the open space."
+  },
+  "pixabay:363512": {
+   "title": "Why Elephant Calves Stay In The Middle",
+   "series": "AnimalFamilies",
+   "music": "warm",
+   "parts": [
+    {
+     "say": "Who looks after a baby elephant?",
+     "text": "EVERYBODY DOES",
+     "start": 0
+    },
+    {
+     "say": "Its mother, and its aunts and older sisters.",
+     "text": "A LOT OF AUNTIES",
+     "start": 3
+    },
+    {
+     "say": "The young females practise being mothers.",
+     "text": "BABYSITTING SCHOOL",
+     "start": 7
+    },
+    {
+     "say": "If danger comes, the calf goes in the middle.",
+     "text": "A WALL OF LEGS",
+     "start": 10
+    },
+    {
+     "say": "Look at those legs. Would you try to get past?",
+     "text": "NO WAY THROUGH",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "Who takes care of an elephant calf? The whole family. Its mother gets help from aunts and older sisters, and that's how young females learn to be mothers. When there's danger, the adults stand around the calves.\n\nWho was your second mother?",
+   "field_note": "The calf's ears are almost as big as its head.",
+   "hashtags": [
+    "BabyElephant",
+    "AfricanWildlife"
+   ],
+   "comment": "Young female elephants help to look after the calves in the family."
+  },
+  "pixabay:126213": {
+   "title": "How Much Water Fits In A Trunk",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "How much water fits in an elephant's trunk?",
+     "text": "TAKE A GUESS",
+     "start": 0
+    },
+    {
+     "say": "Around eight litres at a time.",
+     "text": "EIGHT LITRES",
+     "start": 2
+    },
+    {
+     "say": "It doesn't drink through the nose. It pours.",
+     "text": "POUR, DON'T SIP",
+     "start": 5
+    },
+    {
+     "say": "The water goes from the trunk into the mouth.",
+     "text": "LIKE A JUG",
+     "start": 2
+    },
+    {
+     "say": "See the drops? Nobody drinks without spilling.",
+     "text": "A LITTLE SPILL",
+     "start": 2
+    }
+   ],
+   "card": null,
+   "caption": "How much water can a trunk hold? About eight litres. The elephant sucks the water up partway, puts the trunk into its mouth and pours it in. A big elephant can drink more than 100 litres in a day.\n\nHow much did you drink so far?",
+   "field_note": "Drops fall from its mouth while the trunk goes up.",
+   "hashtags": [
+    "Elephant",
+    "AfricanWildlife"
+   ],
+   "comment": "An elephant's trunk can hold about eight litres of water."
+  },
+  "pixabay:87716": {
+   "title": "Are Zebras White With Black Stripes",
+   "series": "WildMyths",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "Black with white stripes, or white with black?",
+     "text": "THE BIG QUESTION",
+     "start": 0
+    },
+    {
+     "say": "Under the hair, a zebra's skin is black.",
+     "text": "BLACK UNDERNEATH",
+     "start": 3
+    },
+    {
+     "say": "So many scientists say: black, with white stripes.",
+     "text": "BLACK WINS",
+     "start": 6
+    },
+    {
+     "say": "And every zebra has its own pattern.",
+     "text": "NO TWO ALIKE",
+     "start": 10
+    },
+    {
+     "say": "Can you tell where one ends and the next begins?",
+     "text": "GOOD LUCK",
+     "start": 14
+    }
+   ],
+   "card": null,
+   "caption": "Is a zebra black or white? Under the coat the skin is black, and the white stripes are hair without colour. So black with white stripes is a good answer. Every zebra has a pattern of its own.\n\nWhat would you have said?",
+   "field_note": "The zebras stand so close that their stripes run into each other.",
+   "hashtags": [
+    "Zebra",
+    "AfricanWildlife"
+   ],
+   "comment": "A zebra has black skin under its striped coat."
+  },
+  "pixabay:213835": {
+   "title": "How Fast A Zebra Can Run",
+   "series": "Standoff",
+   "music": "tension",
+   "parts": [
+    {
+     "say": "How fast can a zebra run?",
+     "text": "HANG ON",
+     "start": 0
+    },
+    {
+     "say": "Up to about 65 kilometres an hour.",
+     "text": "65 KM AN HOUR",
+     "start": 2
+    },
+    {
+     "say": "A lion can be faster, but only for a moment.",
+     "text": "THE SHORT SPRINT",
+     "start": 7
+    },
+    {
+     "say": "A zebra can keep going, and it turns as it runs.",
+     "text": "ZIG, THEN ZAG",
+     "start": 10
+    },
+    {
+     "say": "And look: nobody gets left behind.",
+     "text": "STAY TOGETHER",
+     "start": 12
+    }
+   ],
+   "card": null,
+   "caption": "Can a zebra outrun a lion? Sometimes. A zebra reaches about 65 kilometres an hour. A lion can be faster over a short distance, but it tires quickly. The zebra keeps going, and it runs from side to side.\n\nWho would you bet on?",
+   "field_note": "Seen from the air, the zebras stay close together as they run.",
+   "hashtags": [
+    "Zebra",
+    "AfricanWildlife"
+   ],
+   "comment": "A zebra can run at about 65 kilometres an hour."
+  },
+  "pixabay:80156": {
+   "title": "Why The Marabou Is Called The Undertaker",
+   "series": "WildMyths",
+   "music": "tension",
+   "parts": [
+    {
+     "say": "Who is this tall, bald bird?",
+     "text": "THE UNDERTAKER",
+     "start": 0
+    },
+    {
+     "say": "A marabou stork. Some people call it the undertaker bird.",
+     "text": "A GLOOMY NICKNAME",
+     "start": 4
+    },
+    {
+     "say": "From behind, it looks like a man in a black coat.",
+     "text": "THE LONG BLACK COAT",
+     "start": 5
+    },
+    {
+     "say": "It eats leftovers, just like the vultures do.",
+     "text": "LEFTOVERS, PLEASE",
+     "start": 0
+    },
+    {
+     "say": "Not pretty, but it keeps the place clean.",
+     "text": "SOMEBODY HAS TO",
+     "start": 4
+    }
+   ],
+   "card": null,
+   "caption": "Why is the marabou called the undertaker bird? Because of its dark, cloak-like wings and its thin, white legs. It often joins vultures to eat what's left over, and it can have one of the biggest wingspans of all land birds.\n\nUgly or interesting?",
+   "field_note": "The big beak opens while the vultures keep their backs turned.",
+   "hashtags": [
+    "MarabouStork",
+    "AfricanBirds"
+   ],
+   "comment": "The marabou stork is also called the undertaker bird."
+  },
+  "pixabay:253818": {
+   "title": "Why A Marabou Has White Legs",
+   "series": "BuiltToSurvive",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "Why are this bird's legs so white?",
+     "text": "YOU MAY LAUGH",
+     "start": 0
+    },
+    {
+     "say": "They're really dark. The white is its own droppings.",
+     "text": "YES, REALLY",
+     "start": 3
+    },
+    {
+     "say": "It does that on purpose to cool down.",
+     "text": "A COOLING TRICK",
+     "start": 8
+    },
+    {
+     "say": "The wet stuff dries, and that takes the heat away.",
+     "text": "STRANGE, BUT CLEVER",
+     "start": 11
+    },
+    {
+     "say": "No fan, no shade, no problem.",
+     "text": "PROBLEM SOLVED",
+     "start": 15
+    }
+   ],
+   "card": null,
+   "caption": "Why do marabou storks have white legs? They squirt their droppings onto them. As it dries, it cools the legs, a bit like sweat does for us. Other storks and some vultures do it too.\n\nWould you rather have a fan?",
+   "field_note": "The long beak combs through the feathers one by one.",
+   "hashtags": [
+    "MarabouStork",
+    "AfricanBirds"
+   ],
+   "comment": "Marabou storks cool their legs with their own droppings."
+  },
+  "pixabay:263302": {
+   "title": "Why This Lizard Turns Blue",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "Is this lizard always so blue?",
+     "text": "BLUE ON PURPOSE",
+     "start": 0
+    },
+    {
+     "say": "No. Most of the time, it's far more brown.",
+     "text": "A PLAIN JACKET",
+     "start": 4
+    },
+    {
+     "say": "In the breeding season, the male turns bright blue.",
+     "text": "DRESSED TO IMPRESS",
+     "start": 8
+    },
+    {
+     "say": "He also nods his head, as if he agrees with everything.",
+     "text": "YES, YES, YES",
+     "start": 15
+    },
+    {
+     "say": "To females it says hello. To other males it says go away.",
+     "text": "TWO MESSAGES",
+     "start": 20
+    }
+   ],
+   "card": null,
+   "caption": "Why is this lizard blue? It's a male showing off. The blue crested lizard of Asia is usually brownish, but males turn bright blue in the breeding season and bob their heads. Then the colour fades again.\n\nDo you know South Africa's own blue-headed tree agama?",
+   "field_note": "The spines on its neck stand up like a comb.",
+   "hashtags": [
+    "Lizard",
+    "Reptiles"
+   ],
+   "comment": "Male blue crested lizards turn bright blue in the breeding season."
+  },
+  "pixabay:140241": {
+   "title": "How Ants Share A Drink",
+   "series": "AnimalFamilies",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "How do all these ants share one drop?",
+     "text": "ONE ROUND TABLE",
+     "start": 1
+    },
+    {
+     "say": "They stand in a ring, and everybody gets a place.",
+     "text": "ROOM FOR EVERYONE",
+     "start": 5
+    },
+    {
+     "say": "And many ants have not one, but two stomachs.",
+     "text": "TWO STOMACHS",
+     "start": 10
+    },
+    {
+     "say": "One is for themselves. One is for sharing.",
+     "text": "THE SHARING STOMACH",
+     "start": 15
+    },
+    {
+     "say": "Back home, they pass the drink on, mouth to mouth.",
+     "text": "DRINKS TO GO",
+     "start": 20
+    }
+   ],
+   "card": null,
+   "caption": "How do ants carry water home? Many ants have a second stomach that's only for sharing. They fill it, walk home, and pass the drink on to their sisters mouth to mouth.\n\nWho always brings you something to drink?",
+   "field_note": "The ants stand side by side around the drop.",
+   "hashtags": [
+    "Ants",
+    "TinyWildlife"
+   ],
+   "comment": "Many ants have a second stomach for carrying food and drink home to share."
+  },
+  "pixabay:172451": {
+   "title": "How A Butterfly Tastes With Its Feet",
+   "series": "BuiltToSurvive",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "What does a butterfly taste with?",
+     "text": "NOT ITS TONGUE",
+     "start": 2
+    },
+    {
+     "say": "Its feet. It tastes the flower it stands on.",
+     "text": "TASTY SHOES",
+     "start": 6
+    },
+    {
+     "say": "Then it rolls out a long, thin straw.",
+     "text": "THE ROLL-UP STRAW",
+     "start": 11
+    },
+    {
+     "say": "It can only drink. It can't bite or chew.",
+     "text": "LIQUIDS ONLY",
+     "start": 15
+    },
+    {
+     "say": "When it's done, the straw rolls up again.",
+     "text": "PACK IT AWAY",
+     "start": 20
+    }
+   ],
+   "card": null,
+   "caption": "How does a butterfly taste? With its feet. They tell it whether it's standing on something sweet, or on the right plant for its eggs. To drink, it rolls out a long tube like a straw.\n\nWhat would you step on first?",
+   "field_note": "The wings open and close while it drinks.",
+   "hashtags": [
+    "Butterfly",
+    "TinyWildlife"
+   ],
+   "comment": "Butterflies can taste with their feet."
+  },
+  "pixabay:378772": {
+   "title": "How A Dolphin Sleeps",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "How does a dolphin sleep without drowning?",
+     "text": "HALF ASLEEP",
+     "start": 0
+    },
+    {
+     "say": "One half of its brain sleeps at a time.",
+     "text": "ONE HALF AWAKE",
+     "start": 3
+    },
+    {
+     "say": "The other half keeps it breathing.",
+     "text": "REMEMBER TO BREATHE",
+     "start": 6
+    },
+    {
+     "say": "It may even keep one eye open.",
+     "text": "ONE EYE OPEN",
+     "start": 10
+    },
+    {
+     "say": "And it's safer with friends beside you.",
+     "text": "SIDE BY SIDE",
+     "start": 14
+    }
+   ],
+   "card": null,
+   "caption": "How do dolphins sleep? Half at a time. One side of the brain rests while the other side makes sure the dolphin comes up for air. Often one eye stays open.\n\nDo you know somebody who sleeps like that?",
+   "field_note": "The three dolphins turn at almost the same moment.",
+   "hashtags": [
+    "Dolphins",
+    "OceanLife"
+   ],
+   "comment": "A dolphin sleeps with one half of its brain at a time."
+  },
+  "pixabay:182914": {
+   "title": "Is This Shark Dangerous",
+   "series": "WildMyths",
+   "music": "tension",
+   "parts": [
+    {
+     "say": "Should you be scared of this shark?",
+     "text": "TAKE A BREATH",
+     "start": 0
+    },
+    {
+     "say": "It's a blacktip reef shark, and it's quite shy.",
+     "text": "SHY, NOT MEAN",
+     "start": 4
+    },
+    {
+     "say": "It mostly eats small fish on the reef.",
+     "text": "FISH FOR DINNER",
+     "start": 8
+    },
+    {
+     "say": "The black tip on its fin makes it easy to know.",
+     "text": "THE BLACK TIP",
+     "start": 14
+    },
+    {
+     "say": "Still, give every shark its space.",
+     "text": "RESPECT THE FIN",
+     "start": 19
+    }
+   ],
+   "card": null,
+   "caption": "Are blacktip reef sharks dangerous? They're shy, and bites on people are rare. They hunt small fish in shallow, warm water. As with any wild animal, keep your distance and never feed them.\n\nWould you swim there?",
+   "field_note": "The tip of the fin looks as if it was dipped in ink.",
+   "hashtags": [
+    "ReefShark",
+    "OceanLife"
+   ],
+   "comment": "Blacktip reef sharks are shy and mostly eat small fish."
+  },
+  "pixabay:1198": {
+   "title": "How Many Hearts An Octopus Has",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "How many hearts does an octopus have?",
+     "text": "MORE THAN ONE",
+     "start": 0
+    },
+    {
+     "say": "Three. Two for the gills, and one for the body.",
+     "text": "THREE HEARTS",
+     "start": 3
+    },
+    {
+     "say": "When it swims, the main heart stops beating.",
+     "text": "SWIMMING IS TIRING",
+     "start": 8
+    },
+    {
+     "say": "So it would rather walk, like this one.",
+     "text": "WALKING IS EASIER",
+     "start": 14
+    },
+    {
+     "say": "Eight arms, three hearts, no hurry.",
+     "text": "NO HURRY AT ALL",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "How many hearts does an octopus have? Three. Two work for the gills, and the third serves the rest of the body. That one stops when the octopus swims, so crawling costs less energy.\n\nWhat would you do with three hearts?",
+   "field_note": "Its bumpy skin looks almost like the stones around it.",
+   "hashtags": [
+    "Octopus",
+    "OceanLife"
+   ],
+   "comment": "An octopus has three hearts."
+  },
+  "pixabay:152482": {
+   "title": "Why An Octopus Can Fit Through A Tiny Hole",
+   "series": "BuiltToSurvive",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "How does an octopus fit through a tiny hole?",
+     "text": "NO BONES ABOUT IT",
+     "start": 0
+    },
+    {
+     "say": "It has no bones at all, not even one.",
+     "text": "ZERO BONES",
+     "start": 2
+    },
+    {
+     "say": "The only hard part is its beak.",
+     "text": "IT HAS A BEAK",
+     "start": 6
+    },
+    {
+     "say": "If the beak fits, the rest can follow.",
+     "text": "AND THE REST FOLLOWS",
+     "start": 10
+    },
+    {
+     "say": "That's why no aquarium lid is ever quite safe.",
+     "text": "THE ESCAPE ARTIST",
+     "start": 14
+    }
+   ],
+   "card": null,
+   "caption": "How can an octopus squeeze through small gaps? It has no bones. Its only hard part is a beak, a bit like a parrot's. Where the beak goes through, the soft body can follow. Octopuses are known for escaping from tanks.\n\nWhere would you hide if you had no bones?",
+   "field_note": "A tube on its side opens and closes as it breathes.",
+   "hashtags": [
+    "Octopus",
+    "OceanLife"
+   ],
+   "comment": "An octopus has no bones, and its only hard part is its beak."
+  },
+  "pixabay:12373": {
+   "title": "Why Cattle Egrets Follow Big Animals",
+   "series": "BuiltToSurvive",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "Why does this bird follow cows and buffalo?",
+     "text": "FREE LUNCH",
+     "start": 0
+    },
+    {
+     "say": "Big feet chase insects out of the grass.",
+     "text": "BIG FEET, MANY BUGS",
+     "start": 10
+    },
+    {
+     "say": "The egret only has to walk behind and pick them up.",
+     "text": "FOLLOW THE FEET",
+     "start": 14
+    },
+    {
+     "say": "It gets more food that way, for less work.",
+     "text": "LESS WORK, MORE FOOD",
+     "start": 19
+    },
+    {
+     "say": "In South Africa, some people call it the tick bird.",
+     "text": "THE TICK BIRD",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "Why do cattle egrets walk with cattle? Because big animals chase up insects as they move through the grass, and the egret catches them. It finds more food that way and uses less energy. They also follow elephants, buffalo and tractors.\n\nDo you see them where you live?",
+   "field_note": "It stretches its neck to look over the grass.",
+   "hashtags": [
+    "CattleEgret",
+    "AfricanBirds"
+   ],
+   "comment": "Cattle egrets follow big animals to catch the insects that they chase up."
+  },
+  "pixabay:64744": {
+   "title": "How An Egret Catches A Fish",
+   "series": "BuiltToSurvive",
+   "music": "tension",
+   "parts": [
+    {
+     "say": "How does an egret catch a fish?",
+     "text": "WAIT FOR IT",
+     "start": 0
+    },
+    {
+     "say": "It stands very still and bends its neck like a spring.",
+     "text": "THE SPRING",
+     "start": 1
+    },
+    {
+     "say": "Then the beak shoots into the water.",
+     "text": "FASTER THAN A BLINK",
+     "start": 2
+    },
+    {
+     "say": "Water bends the light, so the fish isn't where it seems.",
+     "text": "A TRICK OF LIGHT",
+     "start": 0
+    },
+    {
+     "say": "The egret has to aim at the right spot anyway.",
+     "text": "AIM BELOW",
+     "start": 1
+    }
+   ],
+   "card": null,
+   "caption": "How does a great egret fish? It waits without moving and then strikes with its long beak. Because water bends light, a fish looks closer to the surface than it really is, so the bird has to aim lower.\n\nCould you stand still for that long?",
+   "field_note": "Small rings spread over the water around the beak.",
+   "hashtags": [
+    "GreatEgret",
+    "Birds"
+   ],
+   "comment": "A great egret stands still and then strikes at fish with its long beak."
+  },
+  "pixabay:80956": {
+   "title": "Why The Roller Bird Rolls",
+   "series": "BuiltToSurvive",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "Why is this bird called a roller?",
+     "text": "WATCH THE SKY",
+     "start": 7
+    },
+    {
+     "say": "The male dives and rolls from side to side.",
+     "text": "ROLLING IN THE AIR",
+     "start": 8
+    },
+    {
+     "say": "He does it to impress a female, and he screams too.",
+     "text": "LOUD AND PROUD",
+     "start": 7
+    },
+    {
+     "say": "It's one of the most colourful birds in Africa.",
+     "text": "SO MANY COLOURS",
+     "start": 8
+    },
+    {
+     "say": "It's pretty when it sits still, too.",
+     "text": "PERFECT POSE",
+     "start": 7
+    }
+   ],
+   "card": null,
+   "caption": "Why is it called a lilac-breasted roller? Because of its flying show. The male climbs high, then drops and rolls from side to side with loud calls. Many people call it one of the most beautiful birds in Africa.\n\nHow many colours can you count?",
+   "field_note": "The chest is lilac and the wing is bright blue.",
+   "hashtags": [
+    "LilacBreastedRoller",
+    "AfricanBirds"
+   ],
+   "comment": "The lilac-breasted roller gets its name from its rolling flight."
+  },
+  "pixabay:127476#2": {
+   "title": "Why Baboons Clean Each Other",
+   "series": "AnimalFamilies",
+   "music": "warm",
+   "parts": [
+    {
+     "say": "Why do baboons clean each other all day?",
+     "text": "NOT JUST DIRT",
+     "start": 8
+    },
+    {
+     "say": "They pick out ticks, dust and dry skin.",
+     "text": "THE CLEANING SERVICE",
+     "start": 10
+    },
+    {
+     "say": "But it also says: you're my friend.",
+     "text": "FRIENDS WITH BENEFITS",
+     "start": 13
+    },
+    {
+     "say": "It calms them down and keeps the group together.",
+     "text": "A LITTLE PEACE",
+     "start": 13
+    },
+    {
+     "say": "A baby gets the best care of all.",
+     "text": "THE ROYAL TREATMENT",
+     "start": 10
+    }
+   ],
+   "card": null,
+   "caption": "Why do baboons groom each other? To keep clean, and to keep friends. Grooming removes ticks and dirt, and it also calms them and makes bonds stronger. Mothers spend a lot of time cleaning their babies.\n\nWho combs your hair?",
+   "field_note": "The baby keeps turning around in its mother's lap.",
+   "hashtags": [
+    "Baboon",
+    "BabyAnimals"
+   ],
+   "comment": "Grooming keeps baboons clean and makes the bonds between them stronger."
+  },
+  "pixabay:127478#2": {
+   "title": "Why Buffalo Let Birds Sit On Them",
+   "series": "BuiltToSurvive",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "Why does a buffalo let birds sit on it?",
+     "text": "FREE SERVICE",
+     "start": 0
+    },
+    {
+     "say": "Oxpeckers pick ticks off its skin.",
+     "text": "TICKS FOR LUNCH",
+     "start": 5
+    },
+    {
+     "say": "They also make a loud noise when danger is near.",
+     "text": "THE FEATHERED ALARM",
+     "start": 10
+    },
+    {
+     "say": "But they can peck at sores too, so it isn't all love.",
+     "text": "NOT A PERFECT FRIEND",
+     "start": 15
+    },
+    {
+     "say": "No birds on this one. He watches for himself.",
+     "text": "ON HIS OWN",
+     "start": 20
+    }
+   ],
+   "card": null,
+   "caption": "Why do birds ride on buffalo? Oxpeckers eat the ticks on their skin, and their loud calls can warn the buffalo. They also peck at small wounds, so scientists still argue about who gains the most.\n\nFriend or freeloader?",
+   "field_note": "The horns meet in the middle like a helmet.",
+   "hashtags": [
+    "CapeBuffalo",
+    "AfricanWildlife"
+   ],
+   "comment": "Oxpeckers eat ticks from the skin of buffalo and other big animals."
+  },
+  "pixabay:137574#2": {
+   "title": "How Penguins Find Each Other In A Crowd",
+   "series": "AnimalFamilies",
+   "music": "warm",
+   "parts": [
+    {
+     "say": "How does a penguin find its partner here?",
+     "text": "GOOD LUCK",
+     "start": 0
+    },
+    {
+     "say": "By voice. Every bird has its own call.",
+     "text": "EVERY VOICE IS DIFFERENT",
+     "start": 4
+    },
+    {
+     "say": "Many pairs come back to each other year after year.",
+     "text": "THE SAME OLD LOVE",
+     "start": 0
+    },
+    {
+     "say": "They often use the same nest spot, too.",
+     "text": "HOME SWEET HOME",
+     "start": 4
+    },
+    {
+     "say": "So in this crowd, nobody is really lost.",
+     "text": "NOBODY IS LOST",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "How do African penguins recognise each other? By their calls. Each bird sounds a little different, and partners and chicks know the voice. Many pairs stay together for years and return to the same nesting place.\n\nCould you find your partner by voice alone?",
+   "field_note": "The small birds stand in loose groups along the beach.",
+   "hashtags": [
+    "AfricanPenguin",
+    "SouthAfrica"
+   ],
+   "comment": "African penguins recognise their partners and chicks by their calls."
+  },
+  "pixabay:180676#2": {
+   "title": "Why Penguins Change All Their Feathers At Once",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "When can't a penguin go swimming?",
+     "text": "NO SWIMMING",
+     "start": 2
+    },
+    {
+     "say": "When it changes its feathers, all of them at once.",
+     "text": "THE BIG CHANGE",
+     "start": 4
+    },
+    {
+     "say": "For about three weeks, it isn't waterproof.",
+     "text": "NOT WATERPROOF",
+     "start": 7
+    },
+    {
+     "say": "It can't fish, so it eats a lot before it starts.",
+     "text": "EAT FIRST, MOULT LATER",
+     "start": 8
+    },
+    {
+     "say": "After that it has a brand new suit.",
+     "text": "A NEW SUIT",
+     "start": 2
+    }
+   ],
+   "card": null,
+   "caption": "Why do penguins moult? Old feathers wear out. An African penguin changes them all in about three weeks, and during that time it can't go into the sea to fish. So it has to eat a lot before it starts. That's why it needs peace on the beach.\n\nCould you go without food for that long?",
+   "field_note": "The feathers look smooth and shiny in the low sun.",
+   "hashtags": [
+    "AfricanPenguin",
+    "SouthAfrica"
+   ],
+   "comment": "An African penguin needs about three weeks to change all its feathers."
+  },
+  "pixabay:81463#2": {
+   "title": "How Deep A Penguin Can Dive",
+   "series": "BuiltToSurvive",
+   "music": "journey",
+   "parts": [
+    {
+     "say": "How well does this little bird dive?",
+     "text": "BETTER THAN YOU",
+     "start": 0
+    },
+    {
+     "say": "It can stay under for more than two minutes.",
+     "text": "TWO MINUTES",
+     "start": 2
+    },
+    {
+     "say": "Under water, its wings work like paddles.",
+     "text": "FLYING UNDER WATER",
+     "start": 3
+    },
+    {
+     "say": "On land it waddles. In the sea it flies.",
+     "text": "TWO DIFFERENT BIRDS",
+     "start": 0
+    },
+    {
+     "say": "Right now it's just getting some sun.",
+     "text": "COFFEE BREAK",
+     "start": 2
+    }
+   ],
+   "card": null,
+   "caption": "How good are African penguins at diving? Very good. They can stay under for more than two minutes and use their wings as paddles to chase small fish such as sardines. On land they look clumsy, but not in the sea.\n\nHow long can you stay under?",
+   "field_note": "The short wings hang down like two paddles.",
+   "hashtags": [
+    "AfricanPenguin",
+    "SouthAfrica"
+   ],
+   "comment": "African penguins use their wings as paddles under water."
+  },
+  "pixabay:164820#2": {
+   "title": "How A Tortoise Smells With Its Mouth",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "How does a tortoise smell its food?",
+     "text": "NOT JUST A NOSE",
+     "start": 0
+    },
+    {
+     "say": "It also has a special organ in the roof of its mouth.",
+     "text": "A SECOND NOSE",
+     "start": 3
+    },
+    {
+     "say": "It pumps its throat to pull the air in.",
+     "text": "PUMP, PUMP, PUMP",
+     "start": 5
+    },
+    {
+     "say": "And it has no teeth. Just a hard, sharp edge.",
+     "text": "NO TEETH AT ALL",
+     "start": 0
+    },
+    {
+     "say": "That's enough for grass and flowers.",
+     "text": "GOOD ENOUGH FOR SALAD",
+     "start": 3
+    }
+   ],
+   "card": null,
+   "caption": "Do tortoises have teeth? No. They have a hard, sharp beak that cuts plants. They also have a good sense of smell, with a special organ in the roof of the mouth, and they pump the throat to move air across it.\n\nWhat food can you smell from far away?",
+   "field_note": "You can see the hard edge of the mouth, but no teeth.",
+   "hashtags": [
+    "Tortoise",
+    "Reptiles"
+   ],
+   "comment": "Tortoises have no teeth and cut plants with a hard, sharp beak."
+  },
+  "pixabay:81165#2": {
+   "title": "Boy Or Girl? Look Under The Tortoise",
+   "series": "WildMyths",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "Is this tortoise a boy or a girl?",
+     "text": "ASK POLITELY",
+     "start": 0
+    },
+    {
+     "say": "In many kinds, you have to look underneath.",
+     "text": "TURN AROUND, PLEASE",
+     "start": 3
+    },
+    {
+     "say": "The male's belly is often curved inwards.",
+     "text": "THE CURVED BELLY",
+     "start": 5
+    },
+    {
+     "say": "His tail is usually longer and thicker.",
+     "text": "THE LONGER TAIL",
+     "start": 0
+    },
+    {
+     "say": "The face won't tell you anything.",
+     "text": "POKER FACE",
+     "start": 3
+    }
+   ],
+   "card": null,
+   "caption": "How can you tell if a tortoise is male or female? In many kinds, the male has a longer tail and a belly that curves inwards, while the female's is flat. Please don't pick up wild tortoises to check. They can lose the water they need when they get a fright.\n\nWhat's your guess for this one?",
+   "field_note": "The wrinkles under the chin look like an old scarf.",
+   "hashtags": [
+    "Tortoise",
+    "Reptiles"
+   ],
+   "comment": "Many male tortoises have a longer tail and a curved belly."
+  },
+  "pixabay:256964#2": {
+   "title": "Why Giraffes Hardly Ever Sit Down",
+   "series": "BuiltToSurvive",
+   "music": "journey",
+   "parts": [
+    {
+     "say": "When do you see a giraffe sitting down?",
+     "text": "ALMOST NEVER",
+     "start": 14
+    },
+    {
+     "say": "It's risky. Getting up takes time.",
+     "text": "LONG LEGS, SLOW START",
+     "start": 18
+    },
+    {
+     "say": "So it does nearly everything on its feet.",
+     "text": "STANDING ROOM ONLY",
+     "start": 20
+    },
+    {
+     "say": "It can even doze for a while standing up.",
+     "text": "A STANDING NAP",
+     "start": 14
+    },
+    {
+     "say": "With this view, who would want to sit?",
+     "text": "BEST SEAT? NO SEAT",
+     "start": 18
+    }
+   ],
+   "card": null,
+   "caption": "Do giraffes ever lie down? Yes, but not often and not for long. With such long legs it takes time to get up, and that's dangerous when lions are around. They can doze standing up.\n\nCould you sleep on your feet?",
+   "field_note": "The giraffe looks straight at us from behind the bushes.",
+   "hashtags": [
+    "Giraffe",
+    "Nairobi"
+   ],
+   "comment": "Giraffes can doze standing up and rarely lie down for long."
+  },
+  "pixabay:81702#2": {
+   "title": "What A Giraffe's Horns Are",
+   "series": "WildMyths",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "Are those horns on a giraffe's head?",
+     "text": "ALMOST, NOT QUITE",
+     "start": 0
+    },
+    {
+     "say": "They're called ossicones, and they're bone under skin.",
+     "text": "BONE WITH SKIN",
+     "start": 4
+    },
+    {
+     "say": "A calf is born with them lying flat.",
+     "text": "FOLDED FOR BIRTH",
+     "start": 8
+    },
+    {
+     "say": "Males lose the hair on top. Females keep a small tuft.",
+     "text": "BALD OR FLUFFY",
+     "start": 10
+    },
+    {
+     "say": "So look at the tops, and you know who's who.",
+     "text": "BOY OR GIRL?",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "Does a giraffe have horns? Sort of. They're ossicones: bone covered with skin and hair. A calf is born with them, lying flat. In many males the tops are bald from fighting, and in females they have a tuft of hair.\n\nCan you see who is who here?",
+   "field_note": "One giraffe looks at the camera while the other bends its neck.",
+   "hashtags": [
+    "Giraffe",
+    "AfricanWildlife"
+   ],
+   "comment": "A giraffe's ossicones are bone covered with skin and hair."
+  },
+  "pixabay:258584#2": {
+   "title": "What A Hyena's Laugh Really Means",
+   "series": "WildMyths",
+   "music": "tension",
+   "parts": [
+    {
+     "say": "Is a laughing hyena happy?",
+     "text": "NOT REALLY",
+     "start": 0
+    },
+    {
+     "say": "The giggle often means it's nervous or excited.",
+     "text": "A NERVOUS LAUGH",
+     "start": 1
+    },
+    {
+     "say": "It can also tell others who's weaker.",
+     "text": "WHO ARE YOU?",
+     "start": 6
+    },
+    {
+     "say": "The famous whoop is for calling the clan.",
+     "text": "WHOOP, WHERE ARE YOU?",
+     "start": 8
+    },
+    {
+     "say": "This one keeps quiet. Nothing funny here.",
+     "text": "NO JOKES",
+     "start": 11
+    }
+   ],
+   "card": null,
+   "caption": "Why do hyenas laugh? It isn't a joke. Spotted hyenas giggle when they're excited, nervous or under pressure, often around food. The long whoop carries for kilometres and helps the clan to find each other.\n\nHave you heard that sound at night?",
+   "field_note": "The round ears point forward with every step.",
+   "hashtags": [
+    "SpottedHyena",
+    "AfricanWildlife"
+   ],
+   "comment": "A spotted hyena's giggle often means that it is excited or under pressure."
+  },
+  "pixabay:258874#2": {
+   "title": "Why A Kudu Is So Hard To See",
+   "series": "BuiltToSurvive",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "How does such a big animal disappear?",
+     "text": "NOW YOU SEE HIM",
+     "start": 1
+    },
+    {
+     "say": "The thin white stripes break up his shape.",
+     "text": "LINES OF LIGHT",
+     "start": 3
+    },
+    {
+     "say": "He stands still, and the bush swallows him.",
+     "text": "STAND STILL",
+     "start": 10
+    },
+    {
+     "say": "And those big ears hear you long before you see him.",
+     "text": "RADAR EARS",
+     "start": 14
+    },
+    {
+     "say": "Then he's gone, over a fence as high as a man.",
+     "text": "UP AND OVER",
+     "start": 1
+    }
+   ],
+   "card": null,
+   "caption": "Why are kudu called grey ghosts? Because they vanish so well. Their grey coat with thin stripes blends into the bush, and they stand very still. When they do run, they can jump fences of more than two metres.\n\nHow many have you walked past without knowing?",
+   "field_note": "The grey neck almost matches the colour of the branches.",
+   "hashtags": [
+    "Kudu",
+    "AfricanWildlife"
+   ],
+   "comment": "Kudu are sometimes called grey ghosts because they hide so well in the bush."
+  },
+  "pixabay:258878#2": {
+   "title": "Why Warthogs Sleep In Someone Else's House",
+   "series": "BuiltToSurvive",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "Where does a warthog sleep?",
+     "text": "NOT HIS OWN BED",
+     "start": 2
+    },
+    {
+     "say": "Often in a hole that an aardvark dug.",
+     "text": "THANK YOU, AARDVARK",
+     "start": 4
+    },
+    {
+     "say": "He goes in backwards, bottom first.",
+     "text": "REVERSE PARKING",
+     "start": 6
+    },
+    {
+     "say": "That way the tusks point at the door.",
+     "text": "WHO'S THERE?",
+     "start": 8
+    },
+    {
+     "say": "First, though, a good long breakfast.",
+     "text": "EAT NOW, SLEEP LATER",
+     "start": 11
+    }
+   ],
+   "card": null,
+   "caption": "Why do warthogs go into a hole backwards? So that they face the door. They often use old aardvark burrows, and with their tusks at the entrance they can defend themselves and run out fast.\n\nDo you park your car nose first or nose out?",
+   "field_note": "The mane on its neck looks like a messy brush.",
+   "hashtags": [
+    "Warthog",
+    "AfricanWildlife"
+   ],
+   "comment": "Warthogs often sleep in old aardvark holes and go in backwards."
+  },
+  "pixabay:244242#2": {
+   "title": "How Many Toenails An Elephant Has",
+   "series": "WildMyths",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "How many toenails does an elephant have?",
+     "text": "COUNT WITH ME",
+     "start": 0
+    },
+    {
+     "say": "Most African bush elephants have four in front.",
+     "text": "FOUR IN FRONT",
+     "start": 2
+    },
+    {
+     "say": "And usually three at the back.",
+     "text": "THREE BEHIND",
+     "start": 5
+    },
+    {
+     "say": "The sole is full of cracks, like a map.",
+     "text": "A FOOT LIKE A MAP",
+     "start": 9
+    },
+    {
+     "say": "Trackers can use them to know one elephant from another.",
+     "text": "ONE OF A KIND",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "How many toenails does an elephant have? An African bush elephant usually has four on each front foot and three on each back foot. The cracks under the foot are different for every elephant, and good trackers use them.\n\nDid you count along?",
+   "field_note": "You can see the big nails at the front of the foot.",
+   "hashtags": [
+    "Elephant",
+    "AfricanWildlife"
+   ],
+   "comment": "African bush elephants usually have four nails on each front foot and three on each back foot."
+  },
+  "pixabay:292151#2": {
+   "title": "Do Elephants Really Never Forget",
+   "series": "WildMyths",
+   "music": "warm",
+   "parts": [
+    {
+     "say": "Is it true that elephants never forget?",
+     "text": "ALMOST TRUE",
+     "start": 0
+    },
+    {
+     "say": "They can remember other elephants for many years.",
+     "text": "OLD FRIENDS",
+     "start": 4
+    },
+    {
+     "say": "They know places with food and water, too.",
+     "text": "THE MAP IN THE HEAD",
+     "start": 8
+    },
+    {
+     "say": "That can save a family in a very dry year.",
+     "text": "MEMORY SAVES LIVES",
+     "start": 15
+    },
+    {
+     "say": "So this old path may be a memory.",
+     "text": "THE OLD ROAD",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "Do elephants have a good memory? Yes. They can recognise other elephants after many years and remember where to find food and water. In a drought, the memory of an old female can help the whole family.\n\nWhat do you never forget?",
+   "field_note": "The low sun makes a bright line along the trunk.",
+   "hashtags": [
+    "Elephant",
+    "AfricanWildlife"
+   ],
+   "comment": "Elephants can recognise each other after many years apart."
+  },
+  "pixabay:81812#2": {
+   "title": "Why Elephants Throw Mud On Themselves",
+   "series": "BuiltToSurvive",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "Why does an elephant throw mud on itself?",
+     "text": "SPA DAY",
+     "start": 0
+    },
+    {
+     "say": "It works like sunscreen on its skin.",
+     "text": "FACTOR FIFTY MUD",
+     "start": 1
+    },
+    {
+     "say": "It also keeps biting insects away.",
+     "text": "BUGS, KEEP OUT",
+     "start": 3
+    },
+    {
+     "say": "When the mud dries, ticks fall off with it.",
+     "text": "TICKS GO TOO",
+     "start": 0
+    },
+    {
+     "say": "So a dirty elephant is a well-dressed one.",
+     "text": "DRESSED FOR THE DAY",
+     "start": 1
+    }
+   ],
+   "card": null,
+   "caption": "Why do elephants love mud? It protects their skin. Mud and dust keep the sun and insects off, and help to get rid of ticks. An elephant's skin is thick, but it's also sensitive.\n\nWould you wear mud instead of sunscreen?",
+   "field_note": "The three elephants stand so close that they look like one.",
+   "hashtags": [
+    "Elephant",
+    "AfricanWildlife"
+   ],
+   "comment": "Mud protects an elephant's skin from sun and insects."
+  },
+  "pixabay:87717#2": {
+   "title": "How An Elephant Says Hello",
+   "series": "AnimalFamilies",
+   "music": "warm",
+   "parts": [
+    {
+     "say": "How do elephants say hello?",
+     "text": "WITH THE NOSE",
+     "start": 0
+    },
+    {
+     "say": "They touch each other with their trunks.",
+     "text": "A TRUNK HANDSHAKE",
+     "start": 5
+    },
+    {
+     "say": "They may put the trunk tip in the other's mouth.",
+     "text": "A BIT PERSONAL",
+     "start": 10
+    },
+    {
+     "say": "When a family meets again, there's a lot of noise.",
+     "text": "TRUMPETS, PLEASE",
+     "start": 15
+    },
+    {
+     "say": "They flap their ears and turn in circles.",
+     "text": "HAPPY TO SEE YOU",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "How do elephants greet each other? With their trunks. They touch, smell, and sometimes put the tip into the other one's mouth. When families meet again, they rumble, trumpet and flap their ears.\n\nHow does your family say hello?",
+   "field_note": "Two others walk slowly on the slope behind.",
+   "hashtags": [
+    "Elephant",
+    "AfricanWildlife"
+   ],
+   "comment": "Elephants greet each other by touching with their trunks."
+  },
+  "pixabay:304021#2": {
+   "title": "Why Flamingos Stand On One Leg",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "Why do flamingos stand on one leg?",
+     "text": "TRY IT YOURSELF",
+     "start": 5
+    },
+    {
+     "say": "For them it's easier than standing on two.",
+     "text": "EASIER ON ONE",
+     "start": 8
+    },
+    {
+     "say": "The leg locks under the body, almost without muscles.",
+     "text": "LOCKED IN PLACE",
+     "start": 11
+    },
+    {
+     "say": "It may also help them to stay warm.",
+     "text": "ONE WARM FOOT",
+     "start": 14
+    },
+    {
+     "say": "These ones need both legs. They're on the move.",
+     "text": "BUSY DAY",
+     "start": 5
+    }
+   ],
+   "card": null,
+   "caption": "Why do flamingos stand on one leg? It costs them hardly any effort. Scientists found that the leg holds steady almost by itself when the bird leans the right way. Keeping one foot tucked up may also save warmth.\n\nHow long can you do it?",
+   "field_note": "Long pink legs push through the dark water.",
+   "hashtags": [
+    "Flamingo",
+    "AfricanBirds"
+   ],
+   "comment": "Standing on one leg costs a flamingo hardly any effort."
+  },
+  "pixabay:306209#2": {
+   "title": "How Well A Rhino Can See",
+   "series": "WildMyths",
+   "music": "tension",
+   "parts": [
+    {
+     "say": "How well can this rhino see you?",
+     "text": "NOT VERY WELL",
+     "start": 7.5
+    },
+    {
+     "say": "Its eyes are weak. Stand still, and it may miss you.",
+     "text": "WEAK EYES",
+     "start": 8
+    },
+    {
+     "say": "But it can smell you from far away.",
+     "text": "A SUPER NOSE",
+     "start": 7.5
+    },
+    {
+     "say": "And its ears turn like two small dishes.",
+     "text": "TWO MOVING DISHES",
+     "start": 8
+    },
+    {
+     "say": "So don't ever think you're hidden.",
+     "text": "IT KNOWS",
+     "start": 7.5
+    }
+   ],
+   "card": null,
+   "caption": "Do rhinos have bad eyesight? Yes, they don't see details well from a distance. But they have an excellent sense of smell, and their ears turn to catch every sound. Always keep well away from a rhino, even when it looks calm.\n\nWhich of your senses is the best?",
+   "field_note": "The ears look like two little trumpets.",
+   "hashtags": [
+    "WhiteRhino",
+    "AfricanWildlife"
+   ],
+   "comment": "Rhinos see poorly, but they have an excellent sense of smell."
+  },
+  "pixabay:319746#2": {
+   "title": "Why A Cheetah Cannot Roar",
+   "series": "WildMyths",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "What does a cheetah sound like?",
+     "text": "NOT WHAT YOU THINK",
+     "start": 1
+    },
+    {
+     "say": "It can't roar. It purrs, like a house cat.",
+     "text": "IT PURRS",
+     "start": 2
+    },
+    {
+     "say": "It also chirps, a bit like a bird.",
+     "text": "WAS THAT A BIRD?",
+     "start": 1
+    },
+    {
+     "say": "Mothers call their cubs with that sound.",
+     "text": "COME HERE, KIDS",
+     "start": 2
+    },
+    {
+     "say": "So the fastest cat also has the cutest voice.",
+     "text": "FAST AND CUTE",
+     "start": 1
+    }
+   ],
+   "card": null,
+   "caption": "Can a cheetah roar? No. It purrs, chirps and growls. Mothers use the chirp, which sounds a lot like a bird, to call their young. Lions and leopards can roar, but a cheetah's throat is built in another way.\n\nDid you expect a roar?",
+   "field_note": "The one in front sits up straight like a statue.",
+   "hashtags": [
+    "Cheetah",
+    "BigCats"
+   ],
+   "comment": "A cheetah cannot roar, but it can purr and chirp."
+  },
+  "pixabay:287504#2": {
+   "title": "Why These Cheetahs Stay Together",
+   "series": "AnimalFamilies",
+   "music": "journey",
+   "parts": [
+    {
+     "say": "Don't cheetahs live alone?",
+     "text": "NOT ALL OF THEM",
+     "start": 0
+    },
+    {
+     "say": "Females do, except when they have cubs.",
+     "text": "SHE WALKS ALONE",
+     "start": 2
+    },
+    {
+     "say": "But brothers often stay together for life.",
+     "text": "BROTHERS FOR LIFE",
+     "start": 5
+    },
+    {
+     "say": "Together they can hold a better piece of land.",
+     "text": "STRONGER AS A TEAM",
+     "start": 8
+    },
+    {
+     "say": "And there's always somebody to look the other way.",
+     "text": "EYES ON ALL SIDES",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "Do cheetahs live in groups? Females live alone or with their cubs. Males, often brothers, may stay together for life in a small group called a coalition. That helps them to defend a territory and to catch bigger prey.\n\nCould you live with your brother forever?",
+   "field_note": "Each cheetah looks in a different direction.",
+   "hashtags": [
+    "Cheetah",
+    "AfricanWildlife"
+   ],
+   "comment": "Male cheetahs, often brothers, may stay together for life."
+  },
+  "pixabay:81697#2": {
+   "title": "Why Lions Are Careful With A Gemsbok",
+   "series": "Standoff",
+   "music": "tension",
+   "parts": [
+    {
+     "say": "Would you attack this antelope?",
+     "text": "THINK TWICE",
+     "start": 0
+    },
+    {
+     "say": "Its horns can be longer than your arm.",
+     "text": "LONG AND SHARP",
+     "start": 2
+    },
+    {
+     "say": "It backs into a bush, so nobody can come from behind.",
+     "text": "BACK COVERED",
+     "start": 4
+    },
+    {
+     "say": "Then it lowers its head and points.",
+     "text": "POINTED ANSWER",
+     "start": 5
+    },
+    {
+     "say": "So even lions are careful with a gemsbok.",
+     "text": "EVEN LIONS WAIT",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "Can a gemsbok fight off a lion? Sometimes. With its back against a bush and its long, sharp horns lowered, it's a dangerous target, and lions are careful. Both males and females carry those horns.\n\nWould you have known that it's so brave?",
+   "field_note": "The horns are almost as long as the front legs.",
+   "hashtags": [
+    "Gemsbok",
+    "Kalahari"
+   ],
+   "comment": "A gemsbok can defend itself against lions with its long, sharp horns."
+  },
+  "pixabay:8927#2": {
+   "title": "The Strongest Insect On Earth",
+   "series": "BuiltToSurvive",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "Who is the strongest animal for its size?",
+     "text": "LOOK DOWN",
+     "start": 0
+    },
+    {
+     "say": "It may well be a dung beetle.",
+     "text": "REALLY, THIS ONE",
+     "start": 3
+    },
+    {
+     "say": "One kind can pull over a thousand times its own weight.",
+     "text": "1,000 TIMES ITS WEIGHT",
+     "start": 6
+    },
+    {
+     "say": "That's like you pulling a few full trucks.",
+     "text": "TRY A FEW TRUCKS",
+     "start": 14
+    },
+    {
+     "say": "And it does it for a ball of dung.",
+     "text": "TOTALLY WORTH IT",
+     "start": 18
+    }
+   ],
+   "card": null,
+   "caption": "What is the strongest insect? A kind of horned dung beetle holds the record. Scientists measured it pulling more than 1,100 times its own body weight. These two may not be champions, but they still move a ball far heavier than themselves.\n\nWhat's the heaviest thing you ever moved?",
+   "field_note": "The ball is bigger than the beetle that moves it.",
+   "hashtags": [
+    "DungBeetle",
+    "TinyWildlife"
+   ],
+   "comment": "One kind of dung beetle can pull more than 1,000 times its own weight."
+  },
+  "pixabay:50526#2": {
+   "title": "How Hornbills And Mongooses Work Together",
+   "series": "AnimalFamilies",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "Who does a hornbill have breakfast with?",
+     "text": "AN ODD COUPLE",
+     "start": 0
+    },
+    {
+     "say": "In Kenya, some wait for dwarf mongooses to wake up.",
+     "text": "WAKE UP, SLEEPYHEADS",
+     "start": 4
+    },
+    {
+     "say": "The mongooses walk and chase up insects.",
+     "text": "INSECTS EVERYWHERE",
+     "start": 8
+    },
+    {
+     "say": "The birds eat too, and warn them about hawks.",
+     "text": "HAWK! TAKE COVER",
+     "start": 10
+    },
+    {
+     "say": "If the mongooses oversleep, the birds call them.",
+     "text": "THE ALARM CLOCK",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "Do animals of different kinds work together? Some do. In Kenya, hornbills follow dwarf mongooses to catch insects, and they warn them when a bird of prey comes near. They've even been seen waking the mongooses up.\n\nWho wakes you in the morning?",
+   "field_note": "The red beak looks almost too big for the bird.",
+   "hashtags": [
+    "Hornbill",
+    "AfricanBirds"
+   ],
+   "comment": "Some hornbills look for food together with dwarf mongooses."
+  },
+  "pixabay:214669#2": {
+   "title": "How Hornbills Plant A Forest",
+   "series": "BuiltToSurvive",
+   "music": "journey",
+   "parts": [
+    {
+     "say": "Who plants the big trees in the forest?",
+     "text": "LOOK UP",
+     "start": 0
+    },
+    {
+     "say": "This bird helps. It swallows whole fruits.",
+     "text": "FRUIT, STONE AND ALL",
+     "start": 2
+    },
+    {
+     "say": "Then it flies far away and drops the seeds.",
+     "text": "AIR MAIL",
+     "start": 0
+    },
+    {
+     "say": "Many of those seeds can grow into new trees.",
+     "text": "A NEW TREE",
+     "start": 2
+    },
+    {
+     "say": "No wonder it's called a farmer of the forest.",
+     "text": "THE FOREST FARMER",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "How do hornbills help a forest? They eat fruit whole and spread the seeds as they fly. In the forests of Asia, great hornbills carry the seeds of big trees a long way. Without them, some trees would have a hard time.\n\nWhat have you planted lately?",
+   "field_note": "The yellow beak is almost as long as its neck.",
+   "hashtags": [
+    "GreatHornbill",
+    "Birds"
+   ],
+   "comment": "Great hornbills help forests by spreading the seeds of big trees."
+  },
+  "pixabay:87155#2": {
+   "title": "How Tall A Secretary Bird Is",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "How tall is this bird of prey?",
+     "text": "GUESS HIGH",
+     "start": 6
+    },
+    {
+     "say": "About 1.3 metres. It can look a child in the eye.",
+     "text": "EYE TO EYE",
+     "start": 8
+    },
+    {
+     "say": "Most of that is legs, so it hunts on foot.",
+     "text": "THE WALKING HUNTER",
+     "start": 14
+    },
+    {
+     "say": "It can walk more than 20 kilometres in a day.",
+     "text": "20 KM A DAY",
+     "start": 18
+    },
+    {
+     "say": "In the evening it flies up to sleep in a thorn tree.",
+     "text": "BED WITH THORNS",
+     "start": 6
+    }
+   ],
+   "card": null,
+   "caption": "How tall is a secretary bird? About 1.3 metres. It's a bird of prey, but it hunts on foot and can walk more than 20 kilometres in one day. At night it rests in a thorny tree.\n\nHow many steps did you take?",
+   "field_note": "The skin around its eye is bare and orange.",
+   "hashtags": [
+    "SecretaryBird",
+    "AfricanBirds"
+   ],
+   "comment": "A secretary bird can walk more than 20 kilometres in a day."
+  },
+  "pixabay:80027#2": {
+   "title": "Why Vultures Can Fly For Hours",
+   "series": "BuiltToSurvive",
+   "music": "journey",
+   "parts": [
+    {
+     "say": "How does such a heavy bird fly for hours?",
+     "text": "NO HURRY",
+     "start": 0
+    },
+    {
+     "say": "It hardly flaps. It rides on warm, rising air.",
+     "text": "THE INVISIBLE LIFT",
+     "start": 2
+    },
+    {
+     "say": "So in the morning it waits for the sun to warm the ground.",
+     "text": "WAITING FOR THE LIFT",
+     "start": 4
+    },
+    {
+     "say": "Then it circles up, higher and higher.",
+     "text": "GOING UP",
+     "start": 0
+    },
+    {
+     "say": "This one isn't lazy. It's waiting for take-off.",
+     "text": "READY WHEN YOU ARE",
+     "start": 2
+    }
+   ],
+   "card": null,
+   "caption": "How do vultures fly so far? They glide. Warm air rises when the sun heats the ground, and a vulture circles up on it almost without moving its wings. That's why you often see them sitting in trees early in the morning.\n\nWhat do you wait for in the morning?",
+   "field_note": "It sits on thorns that would hurt you and me.",
+   "hashtags": [
+    "Vulture",
+    "AfricanBirds"
+   ],
+   "comment": "Vultures glide on warm, rising air and hardly need to flap their wings."
+  },
+  "pixabay:233037#2": {
+   "title": "How Long A Chameleon's Tongue Is",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "How long is a chameleon's tongue?",
+     "text": "LONGER THAN YOU THINK",
+     "start": 1
+    },
+    {
+     "say": "It can be longer than its own body.",
+     "text": "LONGER THAN ITSELF",
+     "start": 4
+    },
+    {
+     "say": "It shoots out faster than you can blink.",
+     "text": "GONE IN A FLASH",
+     "start": 7
+    },
+    {
+     "say": "The tip grabs the insect and pulls it in.",
+     "text": "THE STICKY TIP",
+     "start": 1
+    },
+    {
+     "say": "But first, the eyes must measure the distance.",
+     "text": "AIM FIRST",
+     "start": 4
+    }
+   ],
+   "card": null,
+   "caption": "How does a chameleon catch insects? With its tongue, which can be longer than its body. It shoots out in a fraction of a second and sticks to the insect. Before that, both eyes turn to the front to judge the distance.\n\nWhat would you reach for with a tongue like that?",
+   "field_note": "Tiny scales cover the whole round eye.",
+   "hashtags": [
+    "Chameleon",
+    "Reptiles"
+   ],
+   "comment": "A chameleon's tongue can be longer than its own body."
+  },
+  "pixabay:388016#2": {
+   "title": "Why A Hippo Sweats Red",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "Why does a hippo sweat red?",
+     "text": "DON'T WORRY",
+     "start": 3
+    },
+    {
+     "say": "It isn't real sweat. It's a kind of sunscreen.",
+     "text": "HOME-MADE SUNSCREEN",
+     "start": 4
+    },
+    {
+     "say": "It comes out clear and then turns red.",
+     "text": "FIRST CLEAR, THEN RED",
+     "start": 3
+    },
+    {
+     "say": "It may also keep germs away from its skin.",
+     "text": "GERMS, GO AWAY",
+     "start": 1
+    },
+    {
+     "say": "Still, water is the best place to keep cool.",
+     "text": "THE BEST IDEA",
+     "start": 4
+    }
+   ],
+   "card": null,
+   "caption": "Do hippos sweat red? It looks like it. Their skin gives off an oily liquid that turns red. It protects them from the sun and may help against germs. That's useful for an animal with thin, sensitive skin.\n\nDid you know hippos make their own sunscreen?",
+   "field_note": "Water runs off its head as it comes up.",
+   "hashtags": [
+    "Hippo",
+    "AfricanWildlife"
+   ],
+   "comment": "A hippo's skin makes a red liquid that works like sunscreen."
+  },
+  "pixabay:81467": {
+   "title": "Why Springbok Jump So High",
+   "series": "BuiltToSurvive",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "Why does a springbok bounce like a ball?",
+     "text": "BOING, BOING",
+     "start": 1
+    },
+    {
+     "say": "It's called pronking, and the jumps can reach two metres.",
+     "text": "TWO METRES UP",
+     "start": 2
+    },
+    {
+     "say": "It may tell a hunter: don't bother, you won't catch me.",
+     "text": "TOO FIT FOR YOU",
+     "start": 3
+    },
+    {
+     "say": "Sometimes it looks like plain joy.",
+     "text": "JUST FOR FUN",
+     "start": 4
+    },
+    {
+     "say": "These two would rather push than bounce.",
+     "text": "PUSH FIRST",
+     "start": 1
+    }
+   ],
+   "card": null,
+   "caption": "Why do springbok pronk? They jump up with stiff legs and a round back, up to about two metres high. It may show a predator that they're strong and hard to catch. They also do it when they're excited.\n\nWhen did you last jump for joy?",
+   "field_note": "Dust rises around their feet while the horns stay locked.",
+   "hashtags": [
+    "Springbok",
+    "SouthAfrica"
+   ],
+   "comment": "Springbok can jump up to about two metres high when they pronk."
+  },
+  "pixabay:210876": {
+   "title": "How A Zebra Foal Knows Its Mother",
+   "series": "AnimalFamilies",
+   "music": "warm",
+   "parts": [
+    {
+     "say": "How does a zebra foal know its mother?",
+     "text": "ALL THOSE STRIPES",
+     "start": 2
+    },
+    {
+     "say": "In the first days, she keeps the others away.",
+     "text": "JUST THE TWO OF US",
+     "start": 20
+    },
+    {
+     "say": "The foal learns her stripes, her smell and her voice.",
+     "text": "LEARNING MUM",
+     "start": 2
+    },
+    {
+     "say": "After that, it can find her in the herd.",
+     "text": "FOUND YOU",
+     "start": 20
+    },
+    {
+     "say": "So to a foal, no two zebras look alike.",
+     "text": "ONLY ONE MUM",
+     "start": 2
+    }
+   ],
+   "card": null,
+   "caption": "How does a zebra foal find its mother? It learns her early. For the first days she keeps other zebras away, so that the foal gets to know her stripes, smell and call. Then it can find her in a crowd.\n\nCould you pick out your mother by her clothes?",
+   "field_note": "The foal's stripes look a little brown and fluffy.",
+   "hashtags": [
+    "Zebra",
+    "BabyAnimals"
+   ],
+   "comment": "A zebra mother keeps others away from her newborn foal for the first days."
+  },
+  "pixabay:132828": {
+   "title": "Why Wildebeest Have Their Babies Together",
+   "series": "AnimalFamilies",
+   "music": "journey",
+   "parts": [
+    {
+     "say": "Why are so many wildebeest born at once?",
+     "text": "THERE'S A REASON",
+     "start": 5
+    },
+    {
+     "say": "Most calves come within about three weeks.",
+     "text": "ALL IN THREE WEEKS",
+     "start": 6
+    },
+    {
+     "say": "There are too many for the predators to catch.",
+     "text": "TOO MANY TO CATCH",
+     "start": 7
+    },
+    {
+     "say": "A calf can stand within minutes.",
+     "text": "UP IN MINUTES",
+     "start": 5
+    },
+    {
+     "say": "And then it has to keep up with this crowd.",
+     "text": "KEEP UP, LITTLE ONE",
+     "start": 6
+    }
+   ],
+   "card": null,
+   "caption": "Why do wildebeest give birth at the same time? It protects the calves. When hundreds of thousands are born within a few weeks, predators can only catch a small part of them. A calf stands within minutes and soon runs with its mother.\n\nCan you imagine that much noise?",
+   "field_note": "Their long beards swing as they walk past.",
+   "hashtags": [
+    "Wildebeest",
+    "AfricanWildlife"
+   ],
+   "comment": "Most wildebeest calves are born within about three weeks."
+  },
+  "pixabay:210875": {
+   "title": "Why Impala Have Black Spots On Their Feet",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "What are the black marks on an impala's feet?",
+     "text": "LOOK AT THE HEELS",
+     "start": 1
+    },
+    {
+     "say": "There's a scent gland under that black hair.",
+     "text": "A BOTTLE OF PERFUME",
+     "start": 4
+    },
+    {
+     "say": "When the herd runs, it may leave a trail of smell.",
+     "text": "FOLLOW THE SMELL",
+     "start": 8
+    },
+    {
+     "say": "So a lost impala can find the others again.",
+     "text": "BACK TO THE HERD",
+     "start": 1
+    },
+    {
+     "say": "Drinking is a dangerous moment. He won't stay long.",
+     "text": "DRINK AND GO",
+     "start": 4
+    }
+   ],
+   "card": null,
+   "caption": "Why do impala have black tufts above their back feet? They cover scent glands. Scientists think that the smell may help the herd to find each other again after they run in all directions.\n\nDid you ever notice those black marks?",
+   "field_note": "The long horns almost touch the water as he drinks.",
+   "hashtags": [
+    "Impala",
+    "AfricanWildlife"
+   ],
+   "comment": "Impala have scent glands under the black tufts on their back feet."
+  },
+  "pixabay:145942": {
+   "title": "How A Kingfisher Stays Dry",
+   "series": "BuiltToSurvive",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "How does a kingfisher stay so dry?",
+     "text": "IN AND OUT",
+     "start": 1
+    },
+    {
+     "say": "It oils its feathers, and the water runs off.",
+     "text": "RAINCOAT ON",
+     "start": 3
+    },
+    {
+     "say": "The oil comes from a gland near its tail.",
+     "text": "THE OIL BOTTLE",
+     "start": 4
+    },
+    {
+     "say": "After a dive, it shakes and cleans itself.",
+     "text": "SHAKE IT OFF",
+     "start": 1
+    },
+    {
+     "say": "Then it sits and waits for the next fish.",
+     "text": "NEXT, PLEASE",
+     "start": 3
+    }
+   ],
+   "card": null,
+   "caption": "How do kingfishers keep their feathers dry? They spread oil on them with the beak. The oil comes from a gland near the tail. A well-kept coat lets the bird dive in and out in a moment. South Africa has ten kinds of kingfisher.\n\nWhich one have you seen?",
+   "field_note": "The orange chest glows against the green leaves.",
+   "hashtags": [
+    "Kingfisher",
+    "Birds"
+   ],
+   "comment": "Kingfishers spread oil on their feathers to keep them waterproof."
+  },
+  "pixabay:391": {
+   "title": "How Long A Woodpecker's Tongue Is",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "Where does a woodpecker keep its tongue?",
+     "text": "NOT WHERE YOU THINK",
+     "start": 1
+    },
+    {
+     "say": "The tongue is very long and very sticky.",
+     "text": "LONG AND STICKY",
+     "start": 2
+    },
+    {
+     "say": "Its base wraps around the back of the skull.",
+     "text": "AROUND THE HEAD",
+     "start": 1
+    },
+    {
+     "say": "It can reach deep into holes for insects.",
+     "text": "DEEP INTO THE WOOD",
+     "start": 2
+    },
+    {
+     "say": "So the beak opens the door, and the tongue goes in.",
+     "text": "KNOCK, THEN LICK",
+     "start": 1
+    }
+   ],
+   "card": null,
+   "caption": "How long is a woodpecker's tongue? In many kinds it reaches far beyond the tip of the beak. The bones that hold it curve around the back of the skull. With it, the bird pulls insects out of deep holes.\n\nWhere would you keep a tongue like that?",
+   "field_note": "The stiff tail presses against the tree like a third leg.",
+   "hashtags": [
+    "Woodpecker",
+    "Birds"
+   ],
+   "comment": "The base of a woodpecker's tongue curves around its skull."
+  },
+  "pixabay:142044": {
+   "title": "Why Cranes Dance",
+   "series": "AnimalFamilies",
+   "music": "journey",
+   "parts": [
+    {
+     "say": "Why do cranes dance?",
+     "text": "SHALL WE DANCE?",
+     "start": 1
+    },
+    {
+     "say": "They bow, jump and spread their wings.",
+     "text": "BOW, JUMP, TURN",
+     "start": 16
+    },
+    {
+     "say": "Pairs do it to keep their bond strong.",
+     "text": "TOGETHER FOR YEARS",
+     "start": 1
+    },
+    {
+     "say": "Young ones do it too, just to practise.",
+     "text": "DANCE LESSONS",
+     "start": 16
+    },
+    {
+     "say": "South Africa's own blue crane is a great dancer.",
+     "text": "OUR BLUE CRANE",
+     "start": 1
+    }
+   ],
+   "card": null,
+   "caption": "Why do cranes dance? It helps pairs to find each other and stay together. They bow, leap and throw grass into the air. Even young cranes join in. These are common cranes, and South Africa's national bird, the blue crane, dances as well.\n\nDo you still dance with your partner?",
+   "field_note": "The cranes land with their long legs stretched out.",
+   "hashtags": [
+    "Cranes",
+    "Birds"
+   ],
+   "comment": "Cranes dance to find a partner and to keep their bond strong."
+  },
+  "wm:File:Osprey Near St Mary (25569142203).webm#2": {
+   "title": "Why An Osprey Carries Fish Head First",
+   "series": "BuiltToSurvive",
+   "music": "journey",
+   "parts": [
+    {
+     "say": "How do you carry a fish through the air?",
+     "text": "HOLD ON TIGHT",
+     "start": 1
+    },
+    {
+     "say": "An osprey turns it so that the head points forward.",
+     "text": "HEAD FIRST, PLEASE",
+     "start": 4
+    },
+    {
+     "say": "That way the wind has less to push against.",
+     "text": "LIKE A SMALL PLANE",
+     "start": 6
+    },
+    {
+     "say": "One foot goes in front, and the other behind.",
+     "text": "ONE FOOT, THEN THE OTHER",
+     "start": 1
+    },
+    {
+     "say": "Then it finds a quiet branch for dinner, like this one.",
+     "text": "TABLE FOR ONE",
+     "start": 4
+    }
+   ],
+   "card": null,
+   "caption": "Why does an osprey turn its fish around? To make flying easier. It holds the fish with one foot in front of the other and the head forward, so there's less wind against it. Then it flies to a perch to eat.\n\nDid you know a bird could be that clever?",
+   "field_note": "It looks down and around, but it never leaves the branch.",
+   "hashtags": [
+    "Osprey",
+    "BirdsOfPrey"
+   ],
+   "comment": "An osprey carries a fish with its head pointing forward."
   }
  }
 }
