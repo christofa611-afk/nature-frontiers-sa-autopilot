@@ -247,7 +247,7 @@
         {
           "query": "",
           "pixabay_id": 213835,
-          "start": 18,
+          "start": 5,
           "move": "none",
           "text": "THEN HOME AGAIN",
           "say": "And when the pans dry up, they turn and walk all the way back.",
@@ -288,7 +288,7 @@
           "text": "WAITING FOR FOOD",
           "say": "She is probably out hunting. Cubs can wait for many hours.",
           "card": {
-            "big": "Many hours",
+            "big": "For hours",
             "small": "cubs may wait alone while mum hunts"
           }
         },
