@@ -3394,7 +3394,7 @@
    ],
    "card": null,
    "caption": "Do giraffes ever lie down? Yes, but not often and not for long. With such long legs it takes time to get up, and that's dangerous when lions are around. They can doze standing up.\n\nCould you sleep on your feet?",
-   "field_note": "The giraffe looks straight at us from behind the bushes.",
+   "field_note": "The head stays high above the bushes the whole time.",
    "hashtags": [
     "Giraffe",
     "Nairobi"
@@ -4193,7 +4193,7 @@
     }
    ],
    "card": null,
-   "caption": "Do hippos sweat red? It looks like it. Their skin gives off an oily liquid that turns red. It protects them from the sun and may help against germs. That's useful for an animal with thin, sensitive skin.\n\nDid you know hippos make their own sunscreen?",
+   "caption": "Do hippos sweat red? It looks like it, but it isn't sweat. Their skin gives off an oily liquid that turns red. It protects them from the sun and may help against germs. That's useful, because a hippo's skin dries out fast in the sun.\n\nDid you know hippos make their own sunscreen?",
    "field_note": "Water runs off its head as it comes up.",
    "hashtags": [
     "Hippo",
@@ -5042,12 +5042,12 @@
    "comment": "Rollers often hunt near grass fires, where insects try to escape."
   },
   "pixabay:80156#2": {
-   "title": "Why Vultures Need The Marabou",
+   "title": "Why The Marabou Follows Vultures",
    "series": "AnimalFamilies",
    "music": "journey",
    "parts": [
     {
-     "say": "Why do vultures let a stork join them?",
+     "say": "Why does this stork eat with vultures?",
      "text": "A STRANGE PARTY",
      "start": 0
     },
@@ -5252,8 +5252,8 @@
      "start": 0
     },
     {
-     "say": "First it changes colour and becomes a stone.",
-     "text": "I'M A STONE",
+     "say": "First it changes colour, so that it looks like a stone.",
+     "text": "JUST A STONE",
      "start": 2
     },
     {
