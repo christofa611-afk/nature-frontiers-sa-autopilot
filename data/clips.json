@@ -610,6 +610,135 @@
   "pixabay:311924": {
    "status": "rejected",
    "shows": "looks AI-made (splashing hippo) (checked 2027-01-01)"
+  },
+  "pixabay:264385": {
+   "status": "verified",
+   "animal": "lion",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "small cub walking in grass, looks at the camera 10-13 s, paws at the ground 4-8 s, centred (uploader MikoEP; page read 2027-01-02, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:264357": {
+   "status": "verified",
+   "animal": "lion",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "same cub as 264385 walking and sniffing, face clear whole clip, centred (uploader MikoEP; page read 2027-01-02, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:218645": {
+   "status": "verified",
+   "animal": "lion",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "two young lions resting close up in Etosha: asleep 1-6 s, one looks at the camera with open mouth from 8 s; very strong colours (uploader BlenderTimer; page read 2027-01-02, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:199221": {
+   "status": "verified",
+   "animal": "lion",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "two lionesses walking on green grass, side view: bodies only 0-4 s, face clear from 5 s, best 9-13 s (uploader HACK5671; page read 2027-01-02, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:8927": {
+   "status": "verified",
+   "animal": "dung beetle",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "two beetles and one dung ball, rolling on stone 3-10 s, in plants 14 s and later, close at 16 s (uploader Simon; page read 2027-01-02, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:178335": {
+   "status": "verified",
+   "animal": "African penguin",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "one penguin walking on a beach with boulders, very small, gone after 6 s: weak opening (uploader tahagem_nin; page read 2027-01-02, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:263735": {
+   "status": "verified",
+   "animal": "cheetah",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "cheetah sitting; in the vertical crop its face is under the text bar: do not use for Reels (uploader MikoEP; page read 2027-01-02, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:80027": {
+   "status": "verified",
+   "animal": "vulture",
+   "wild": true,
+   "fits": [
+    "Reel"
+   ],
+   "shows": "vulture in a thorn tree, hooked beak and bare neck clear, just under the text bar, whole clip (uploader md579; page read 2027-01-02, not labelled AI, no zoo mentioned)"
+  },
+  "pixabay:249473": {
+   "status": "rejected",
+   "shows": "cheetah wearing a collar (checked 2027-01-02)"
+  },
+  "pixabay:202827": {
+   "status": "rejected",
+   "shows": "young lion on a cut lawn, tagged park, probably captive (checked 2027-01-02)"
+  },
+  "pixabay:219255": {
+   "status": "rejected",
+   "shows": "vulture against a wall-like rock, probably captive (checked 2027-01-02)"
+  },
+  "pixabay:219256": {
+   "status": "rejected",
+   "shows": "vulture head upside down, origin doubtful (checked 2027-01-02)"
+  },
+  "pixabay:94451": {
+   "status": "rejected",
+   "shows": "kudu on a lawn with a round stone, same uploader films in zoos, origin doubtful (checked 2027-01-02)"
+  },
+  "pixabay:133592": {
+   "status": "rejected",
+   "shows": "meerkats on sand, same uploader films in zoos, origin doubtful (checked 2027-01-02)"
+  },
+  "pixabay:85658": {
+   "status": "rejected",
+   "shows": "meerkat close-up, same uploader films in zoos, origin doubtful (checked 2027-01-02)"
+  },
+  "pixabay:171249": {
+   "status": "rejected",
+   "shows": "cartoon (checked 2027-01-02)"
+  },
+  "pixabay:64156": {
+   "status": "rejected",
+   "shows": "computer-made crocodile and water (checked 2027-01-02)"
+  },
+  "pixabay:132553": {
+   "status": "rejected",
+   "shows": "ostrich tagged zoo and captivity (checked 2027-01-02)"
+  },
+  "pixabay:245980": {
+   "status": "rejected",
+   "shows": "ostrich tagged zoo, enclosure (checked 2027-01-02)"
+  },
+  "pixabay:249472": {
+   "status": "rejected",
+   "shows": "elephants, tagged zoo (checked 2027-01-02)"
+  },
+  "pixabay:319398": {
+   "status": "rejected",
+   "ai_generated": true,
+   "shows": "lion labelled AI generated on its Pixabay page (checked 2027-01-02)"
+  },
+  "pixabay:41194": {
+   "status": "rejected",
+   "shows": "green screen monkey (checked 2027-01-02)"
   }
  }
 }
