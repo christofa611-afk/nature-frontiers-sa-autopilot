@@ -107,6 +107,7 @@ def main():
             snap.write_text(text)
         state[name] = {"read": today, "url": url}
     print(f"\n{seen} of {len(PAGES)} pages read.")
+    state["_tried"] = today
     if seen == 0:
         tell.append("None of Facebook's rule pages could be read this week.")
     if not dry:

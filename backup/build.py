@@ -48,46 +48,83 @@ def commons_fetch(builder):
     return fetch
 
 
-def place_words(builder, post, low):
-    """Keeps the words off the animal's face, and inside their box. Changes only this run, not builder.py."""
-    from PIL import Image, ImageDraw
-    caption, card, font = builder.caption_png, builder.card_png, builder.font
-    carded = {i for i, b in enumerate(post["beats"]) if b.get("card")}
+CARD = "\x01"                     # marks the words of a fact card inside a caption
 
-    def caption_png(text, dest, *a, **k):
-        caption(text, dest, *a, **k)
-        part = int(Path(dest).stem.split("_")[-1])
-        if low and part not in carded:               # a fact card already fills the middle
-            img = Image.open(dest).convert("RGBA")
-            moved = Image.new("RGBA", img.size, (0, 0, 0, 0))
-            moved.paste(img, (0, int(img.height * 0.436)))
-            moved.save(dest)
 
-    def card_png(c, dest, *a, **k):
-        ruler = ImageDraw.Draw(Image.new("RGB", (1, 1)))
-        size = 150
-        while size > 60 and ruler.textlength(str(c["big"])[:14], font=font(size)) > 840:
-            size -= 4
-        builder.font = lambda s: font(size if s == 150 else s)
-        try:
-            card(c, dest, *a, **k)
-        finally:
-            builder.font = font
-    builder.caption_png, builder.card_png = caption_png, card_png
-    return lambda: vars(builder).update(caption_png=caption, card_png=card)
+def fact_as_words(post):
+    """The builder blurs the picture and draws a box for a fact card. Here the fact is written on the clear, full picture instead."""
+    beats = []
+    for b in post["beats"]:
+        b = dict(b)
+        card = b.pop("card", None)
+        if card:
+            b["text"] = f"{CARD}{card['big']}{CARD}{card['small']}"
+        beats.append(b)
+    return dict(post, beats=beats)
+
+
+def draw_words(builder, low):
+    """Full-screen picture: only outlined letters on it. No strip, no box, no border (owner, 2 January 2027)."""
+    import textwrap
+    from PIL import Image, ImageDraw, ImageFilter
+
+    def fitted(d, text, size, room=900):
+        while size > 50 and d.textlength(text, font=builder.font(size)) > room:
+            size -= 3
+        return builder.font(size), size
+
+    def caption_png(text, dest, width=builder.W, height=builder.H):
+        img = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+        d = ImageDraw.Draw(img)
+        rows = []                                     # (words, size, colour)
+        if text.startswith(CARD):
+            big, small = text[1:].split(CARD)
+            rows = [(big.upper(), 168, (255, 205, 84, 255))] + [(x, 62, (255, 255, 255, 255)) for x in textwrap.wrap(small, 24)[:3]]
+        elif text:
+            rows = [(x, 80, (255, 255, 255, 255)) for x in textwrap.wrap(text.upper(), 17)[:3]]
+        y = int(height * (0.60 if low else 0.15))
+        placed = []
+        for words, size, colour in rows:
+            f, size = fitted(d, words, size)
+            placed.append(((width - d.textlength(words, font=f)) / 2, y, words, f, colour, max(5, size // 13)))
+            y += int(size * 1.2)
+        for x, yy, words, f, _, w in placed:          # a soft shadow keeps white words readable on a bright sky
+            d.text((x, yy + 5), words, font=f, fill=(0, 0, 0, 170), stroke_width=w + 3, stroke_fill=(0, 0, 0, 170))
+        img = img.filter(ImageFilter.GaussianBlur(9))
+        d = ImageDraw.Draw(img)
+        for x, yy, words, f, colour, w in placed:
+            d.text((x, yy), words, font=f, fill=colour, stroke_width=w, stroke_fill=(12, 16, 12, 255))
+        img.save(dest)
+
+    old = builder.caption_png
+    builder.caption_png = caption_png
+    return lambda: setattr(builder, "caption_png", old)
+
+
+def side_bars(frame):
+    """True if a picture has plain black or white bars at its edges, so that it does not fill the screen."""
+    from PIL import Image, ImageStat
+    img = Image.open(frame).convert("L")
+    w, h = img.size
+    for a, b in (((0, 0, w, 8), (0, 8, w, 16)), ((0, h - 8, w, h), (0, h - 16, w, h - 8)),
+                 ((0, 0, 8, h), (8, 0, 16, h)), ((w - 8, 0, w, h), (w - 16, 0, w - 8, h))):
+        edge = [ImageStat.Stat(img.crop(x)) for x in (a, b)]
+        if all(s.stddev[0] < 1.5 and (s.mean[0] < 12 or s.mean[0] > 250) for s in edge):
+            return True
+    return False
 
 
 def make(post, dest, low=False):
     """-> credit line. Writes the finished video to dest."""
     sys.path.insert(0, str(ROOT))
     import builder
-    restore = place_words(builder, post, low)
+    restore = draw_words(builder, low)
     builder.fetch_own = commons_fetch(builder)
     dest = Path(dest).resolve()
     dest.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as td:
         try:
-            plain, credits = builder.build_reel(post, Path(td), set(), Path(td))
+            plain, credits = builder.build_reel(fact_as_words(post), Path(td), set(), Path(td))
         finally:
             restore()
         sh(sys.executable, "tools/music.py", "mix", plain, dest, post["music"], f"backup-{dest.stem}")
@@ -137,10 +174,10 @@ def look(post, clip, shots):
 The pictures are frames at these seconds, in this order: {[t for t, _ in shots]}.
 The animal must be: {clip['animal']}. The clip should show: {clip['shows']}.
 On-screen words and voice, in order: {json.dumps(lines, ensure_ascii=False)}
-A blurred frame with a gold box (a fact card) is normal. A dark bar with white words near the top or below the middle is normal.
+White or gold words with a dark outline are normal. The picture must fill the whole screen: a border, frame, strip, box or black side bar is a problem.
 
 Return JSON: {{"frames": [{{"second": number, "animal_visible": true or false, "right_animal": true or false,
-"face_under_bar": true if the dark bar with words covers the animal's eyes or most of its face, even partly}}],
+"face_under_bar": true if the words cover the animal's eyes or most of its face, even partly}}],
 "opening_clear": true if the animal is clearly visible in the frames at 0, 1 and 2 seconds,
 "problems": [only real problems: another species; the animal gone or cut off so that it cannot be recognised; the very body part
 that the words on screen name is hidden; words cut off or unreadable; a logo or watermark; a person's face; a cage or fence;
@@ -165,6 +202,8 @@ do not show. Name the line or the second. A fact about the body, senses, food or
 def check(post, clip, video, folder):
     bad, secs = sound_and_size(video)
     shots = frames(video, secs, folder)
+    if sum(side_bars(f) for _, f in shots) > len(shots) // 2:
+        bad.append("the picture has a border or bars and does not fill the screen")
     try:
         bad += look(post, clip, shots)
     except (gemini.Unavailable, KeyError, TypeError, AttributeError) as e:

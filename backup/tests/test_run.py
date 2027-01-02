@@ -70,7 +70,7 @@ class Look(unittest.TestCase):
 
 
 class Words(unittest.TestCase):
-    def test_low_words_and_long_card_words(self):
+    def test_words_without_strip_box_or_border(self):
         try:
             from PIL import Image
             sys.path.insert(0, str(P.ROOT))
@@ -78,16 +78,35 @@ class Words(unittest.TestCase):
         except ImportError:
             self.skipTest("Pillow is not installed here")
         td = Path(tempfile.mkdtemp())
-        restore = build.place_words(builder, {"beats": [{}, {"card": {"big": "x"}}]}, True)
-        builder.caption_png("TWO LINES OF WORDS HERE", td / "B1_0.png")
-        builder.caption_png("TWO LINES OF WORDS HERE", td / "B1_1.png")
-        builder.card_png({"big": "REVERSIBLE", "small": "toes"}, td / "c.png")
-        restore()
-        top, bottom = (lambda b: (b[1] / 1920, b[3] / 1920))(Image.open(td / "B1_0.png").getbbox())
-        self.assertTrue(0.58 < top < bottom < 0.73, (top, bottom))
-        self.assertLess(Image.open(td / "B1_1.png").getbbox()[1] / 1920, 0.2)
-        box = Image.open(td / "c.png").getbbox()
-        self.assertTrue(box[0] >= 60 and box[2] <= 1020, box)
+        for low, area in ((True, (0.58, 0.79)), (False, (0.13, 0.33))):
+            restore = build.draw_words(builder, low)
+            for text in ("TWO LINES OF WORDS HERE", "\x01REVERSIBLE\x01toes that can turn all the way around"):
+                builder.caption_png(text, td / "w.png")
+                img = Image.open(td / "w.png")
+                box = img.getbbox()
+                self.assertTrue(area[0] < box[1] / 1920 < box[3] / 1920 < area[1], box)
+                self.assertTrue(box[0] >= 25 and box[2] <= 1055, box)          # nothing touches the sides, so no strip
+            restore()
+
+    def test_fact_is_not_a_box(self):
+        post = {"beats": [{"text": "A B", "card": {"big": "14 KG", "small": "of horn"}}, {"text": "C D"}]}
+        new = build.fact_as_words(post)
+        self.assertNotIn("card", new["beats"][0])
+        self.assertIn("card", post["beats"][0])
+        self.assertIn("14 KG", new["beats"][0]["text"])
+
+    def test_side_bars(self):
+        try:
+            from PIL import Image
+        except ImportError:
+            self.skipTest("Pillow is not installed here")
+        f = Path(tempfile.mkdtemp()) / "x.png"
+        full = Image.effect_noise((200, 360), 60).convert("RGB")
+        full.save(f)
+        self.assertFalse(build.side_bars(f))
+        full.paste((0, 0, 0), (0, 0, 200, 40))
+        full.save(f)
+        self.assertTrue(build.side_bars(f))
 
 
 class Live(unittest.TestCase):

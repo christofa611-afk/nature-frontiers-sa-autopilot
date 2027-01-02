@@ -8,8 +8,11 @@ on:
     inputs:
       mode:
         type: choice
-        options: [practice, draft, live, screen]
+        options: [practice, draft, live, screen, find]
         default: practice
+      words:
+        description: "find only: what to look for, with commas between"
+        default: ""
   schedule:                       # South Africa time: 09:23, 11:13 and 23:43
     - cron: "23 7 * * *"
     - cron: "13 9 * * *"
@@ -29,6 +32,7 @@ jobs:
     timeout-minutes: 100
     env:
       MODE: ${{ inputs.mode || 'live' }}
+      WORDS: ${{ inputs.words }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -69,6 +73,13 @@ jobs:
             python backup/screen.py | tee -a "$GITHUB_STEP_SUMMARY"
             gh release view backup-draft >/dev/null 2>&1 || gh release create backup-draft --prerelease --title "Backup drafts" --notes "Tests of the GitHub backup."
             gh release upload backup-draft backup_out/screen/*.jpg --clobber
+            exit 0
+          fi
+          if [ "$MODE" = find ]; then         # new clips, for Claude to look at
+            IFS=, read -ra list <<< "$WORDS"
+            python backup/find.py "${list[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
+            gh release view backup-draft >/dev/null 2>&1 || gh release create backup-draft --prerelease --title "Backup drafts" --notes "Tests of the GitHub backup."
+            gh release upload backup-draft backup_out/screen/find* --clobber
             exit 0
           fi
           python backup/run.py "$MODE" | tee -a "$GITHUB_STEP_SUMMARY"

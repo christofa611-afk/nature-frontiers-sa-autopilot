@@ -5,6 +5,9 @@ name: Backup watch
 
 on:
   workflow_dispatch:
+  workflow_run:                   # GitHub sometimes skips a timed run, so this is a second way in
+    workflows: ["Backup maker"]
+    types: [completed]
   schedule:
     - cron: "33 4 * * *"          # 06:33 South Africa time
     - cron: "33 16 * * *"         # 18:33
@@ -27,15 +30,22 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
       - name: Read Facebook's rule pages
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '53 3 * * 1'
+        id: pages
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EVENT: ${{ github.event_name }}
         run: |
           set -o pipefail
+          last=$(git log -1 --format=%ct -- backup/policy_pages 2>/dev/null || echo 0)
+          if [ "$EVENT" != workflow_dispatch ] && [ $(( $(date +%s) - ${last:-0} )) -lt 561600 ]; then    # 6.5 days
+            echo "Rule pages were read less than a week ago."; exit 0
+          fi
           python backup/policy.py | tee -a "$GITHUB_STEP_SUMMARY"
           git config user.name "nf-autopilot"
           git config user.email "nf-autopilot@users.noreply.github.com"
