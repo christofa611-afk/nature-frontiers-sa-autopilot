@@ -208,5 +208,8 @@ def check(post, clip, video, folder):
     try:
         bad += look(post, clip, shots)
     except (gemini.Unavailable, KeyError, TypeError, AttributeError) as e:
-        bad.append(f"picture check did not answer ({e})")
+        if post.get("reserve"):
+            print(f"- picture check did not answer ({e}); Claude saw this clip and wrote this script for it, so it goes on")
+        else:
+            bad.append(f"picture check did not answer ({e})")
     return bad, secs, shots

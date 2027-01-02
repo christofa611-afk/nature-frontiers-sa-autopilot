@@ -1,0 +1,1285 @@
+{
+ "_about": "Finished scripts written by Claude on 2 January 2027, one for each clip it was looked at with. The backup uses these first. Each is used once.",
+ "scripts": {
+  "pixabay:319746": {
+   "title": "Why Cheetahs Have Black Tear Marks",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "Why does a cheetah wear black tears?",
+     "text": "TEAR MARKS",
+     "start": 1
+    },
+    {
+     "say": "Look at the dark line from each eye to the mouth.",
+     "text": "FROM EYE TO MOUTH",
+     "start": 2
+    },
+    {
+     "say": "One idea is that it cuts the glare of the sun.",
+     "text": "BUILT-IN SUNGLASSES?",
+     "start": 1
+    },
+    {
+     "say": "That would help, because cheetahs mostly hunt by day.",
+     "text": "THE DAY SHIFT",
+     "start": 2
+    },
+    {
+     "say": "Nobody has proved it yet. The tears keep their secret.",
+     "text": "STILL A MYSTERY",
+     "start": 1
+    }
+   ],
+   "card": null,
+   "caption": "Why do cheetahs have black tear marks? Nobody knows for sure. The lines may cut the glare of the sun, and that would help a cat that mostly hunts in daylight. They may also make it easier for cheetahs to read each other's faces.\n\nDid you ever notice that lions don't have them?",
+   "field_note": "The young one in front keeps watching while the others rest.",
+   "hashtags": [
+    "Cheetah",
+    "BigCats"
+   ],
+   "comment": "The dark lines on a cheetah's face run from the inner corner of the eyes down to the mouth."
+  },
+  "pixabay:287504": {
+   "title": "How Long Can A Cheetah Really Sprint",
+   "series": "BuiltToSurvive",
+   "music": "tension",
+   "parts": [
+    {
+     "say": "Can a cheetah keep up its top speed?",
+     "text": "BUILT FOR SECONDS",
+     "start": 0
+    },
+    {
+     "say": "No. It's one short burst, and then it has to stop.",
+     "text": "ONE SHORT BURST",
+     "start": 2
+    },
+    {
+     "say": "Long legs and a bendy back stretch every stride.",
+     "text": "A SPRING FOR A SPINE",
+     "start": 5
+    },
+    {
+     "say": "And that long tail helps it balance in sharp turns.",
+     "text": "A TAIL FOR TURNING",
+     "start": 8
+    },
+    {
+     "say": "So a cheetah looks first, creeps closer, and only then runs.",
+     "text": "LOOK FIRST, RUN LATER",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "How long can a cheetah run at full speed? Only for a short burst. Its long legs and flexible back stretch every stride, and the long tail helps it balance when it turns. But it tires fast, so it gets as close as it can before it runs.\n\nWould you rather be fast, or never get tired?",
+   "field_note": "One cheetah's tail is lifted against the tree trunk.",
+   "hashtags": [
+    "Cheetah",
+    "AfricanWildlife"
+   ],
+   "comment": "A cheetah uses its long tail for balance when it makes sharp turns."
+  },
+  "pixabay:258878": {
+   "title": "Warthogs Do Not Have Real Warts",
+   "series": "WildMyths",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "Those bumps on a warthog aren't warts.",
+     "text": "NOT WARTS AT ALL",
+     "start": 2
+    },
+    {
+     "say": "They're thick, tough pads on the sides of its face.",
+     "text": "BUILT-IN PADDING",
+     "start": 4
+    },
+    {
+     "say": "They help protect the face when males push heads.",
+     "text": "A FACE GUARD",
+     "start": 6
+    },
+    {
+     "say": "This one has a quieter job: feeding with its snout down low.",
+     "text": "LUNCH AT GROUND LEVEL",
+     "start": 8
+    },
+    {
+     "say": "Green grass is a favourite, and there's plenty of it here.",
+     "text": "GRASS FOR STARTERS",
+     "start": 11
+    }
+   ],
+   "card": null,
+   "caption": "Does a warthog really have warts? No. The bumps are thick pads on its face, and they help protect it when males push heads. Most of the day is far more peaceful: grass, roots and bulbs, eaten with the snout close to the ground.\n\nWould you still call it ugly?",
+   "field_note": "The small tusks curve up on both sides of the snout.",
+   "hashtags": [
+    "Warthog",
+    "AfricanWildlife"
+   ],
+   "comment": "Warthogs eat grass, roots and bulbs, and often dig for food with the snout."
+  },
+  "pixabay:127478": {
+   "title": "How Buffalo Choose Where To Go",
+   "series": "AnimalFamilies",
+   "music": "journey",
+   "parts": [
+    {
+     "say": "Who decides where a buffalo herd goes?",
+     "text": "NOT THE BIGGEST BULL",
+     "start": 0
+    },
+    {
+     "say": "Often it's the females, and they choose together.",
+     "text": "THE LADIES DECIDE",
+     "start": 5
+    },
+    {
+     "say": "They stand up, look one way, and lie down again.",
+     "text": "A LOOK IS ENOUGH",
+     "start": 10
+    },
+    {
+     "say": "Later the herd sets off, mostly the way they looked.",
+     "text": "THEN EVERYONE WALKS",
+     "start": 15
+    },
+    {
+     "say": "This one isn't asking anybody. Just look at that stare.",
+     "text": "NO QUESTIONS, PLEASE",
+     "start": 20
+    }
+   ],
+   "card": null,
+   "caption": "How does a buffalo herd decide where to go? The adult females seem to choose together. They stand up, look in one direction and lie down again, and later the herd moves that way. No shouting, no arguing.\n\nWho decides in your family?",
+   "field_note": "It hardly moves, but the eyes stay on the camera.",
+   "hashtags": [
+    "CapeBuffalo",
+    "AfricanWildlife"
+   ],
+   "comment": "Adult female buffalo seem to choose the direction of the herd by standing up and looking that way."
+  },
+  "pixabay:306209": {
+   "title": "Why A White Rhino Is Not White",
+   "series": "WildMyths",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "Why is a white rhino called white?",
+     "text": "IT ISN'T WHITE",
+     "start": 7.5
+    },
+    {
+     "say": "It's grey, just like a black rhino.",
+     "text": "BOTH ARE GREY",
+     "start": 8
+    },
+    {
+     "say": "A popular story says it comes from a word for wide.",
+     "text": "LOST IN TRANSLATION?",
+     "start": 7.5
+    },
+    {
+     "say": "The story is doubtful, but that wide mouth is real.",
+     "text": "LOOK AT THOSE LIPS",
+     "start": 8
+    },
+    {
+     "say": "Flat, wide lips crop the grass like a lawnmower.",
+     "text": "THE BUSH LAWNMOWER",
+     "start": 7.5
+    }
+   ],
+   "card": null,
+   "caption": "Why is the white rhino called white? Nobody is sure. A popular story says English speakers misheard a word for \"wide\", but there is little proof. What is true is the mouth: wide and flat, just right for cropping short grass. A black rhino has a pointed lip for pulling leaves.\n\nWhich of the two have you seen?",
+   "field_note": "Both ears turn on their own while it eats.",
+   "hashtags": [
+    "WhiteRhino",
+    "AfricanWildlife"
+   ],
+   "comment": "A white rhino has a wide, flat mouth for grazing, and a black rhino has a pointed lip for browsing."
+  },
+  "pixabay:258584": {
+   "title": "Who Is The Boss In A Hyena Clan",
+   "series": "AnimalFamilies",
+   "music": "tension",
+   "parts": [
+    {
+     "say": "Who is the boss in a hyena clan?",
+     "text": "NOT WHO YOU THINK",
+     "start": 0
+    },
+    {
+     "say": "It's a female. The females rank above the males.",
+     "text": "THE QUEENS",
+     "start": 1
+    },
+    {
+     "say": "A cub takes its place just below its mother.",
+     "text": "RANK RUNS IN FAMILIES",
+     "start": 6
+    },
+    {
+     "say": "That sloping back? Its front legs are longer than the back ones.",
+     "text": "HIGH SHOULDERS",
+     "start": 8
+    },
+    {
+     "say": "It may look slow, but it can keep going for ages.",
+     "text": "MADE FOR DISTANCE",
+     "start": 11
+    }
+   ],
+   "card": null,
+   "caption": "Who leads a spotted hyena clan? A female does. Females rank above males, and cubs take a place just below their mother. And that odd, sloping walk isn't a limp: the front legs are longer than the back legs.\n\nDid you think the boss would be a male?",
+   "field_note": "The head stays low while the big shoulders roll with each step.",
+   "hashtags": [
+    "SpottedHyena",
+    "AfricanWildlife"
+   ],
+   "comment": "In spotted hyena clans the females are dominant over the males."
+  },
+  "pixabay:127476": {
+   "title": "How A Baby Baboon Gets Around",
+   "series": "AnimalFamilies",
+   "music": "warm",
+   "parts": [
+    {
+     "say": "How does a baby baboon get around?",
+     "text": "MUM IS THE TAXI",
+     "start": 8
+    },
+    {
+     "say": "At first it hangs on under her belly.",
+     "text": "HOLD ON TIGHT",
+     "start": 10
+    },
+    {
+     "say": "When it's bigger, it rides on her back like a jockey.",
+     "text": "THE JOCKEY SEAT",
+     "start": 13
+    },
+    {
+     "say": "See how it climbs straight back into her lap?",
+     "text": "BACK TO SAFETY",
+     "start": 13
+    },
+    {
+     "say": "The world is interesting, but mum is still the best seat.",
+     "text": "BEST SEAT IN AFRICA",
+     "start": 10
+    }
+   ],
+   "card": null,
+   "caption": "How does a baby baboon travel? Mum carries it. A very young baby clings to her belly, and an older one rides on her back. In between, it makes short trips to look at the world and then hurries back.\n\nWho does this little one remind you of?",
+   "field_note": "The baby's ears are pink and look too big for its head.",
+   "hashtags": [
+    "Baboon",
+    "BabyAnimals"
+   ],
+   "comment": "Young baboons first cling to the mother's belly and later ride on her back."
+  },
+  "pixabay:304021": {
+   "title": "Why Flamingos Turn Pink",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "Why are flamingos pink?",
+     "text": "NOT BORN THIS WAY",
+     "start": 5
+    },
+    {
+     "say": "Chicks hatch grey. The pink comes later, from their food.",
+     "text": "FROM GREY TO PINK",
+     "start": 8
+    },
+    {
+     "say": "Tiny shrimps and algae carry a colour, like carrots do.",
+     "text": "COLOUR ON THE MENU",
+     "start": 11
+    },
+    {
+     "say": "And they eat it with their heads upside down.",
+     "text": "DINNER UPSIDE DOWN",
+     "start": 14
+    },
+    {
+     "say": "Without that food, the pink slowly fades.",
+     "text": "NO SHRIMPS, NO PINK",
+     "start": 5
+    }
+   ],
+   "card": null,
+   "caption": "Why are flamingos pink? It's the food. Chicks hatch grey, and the colour builds up from the shrimps and algae they eat. They feed with the head upside down and filter the water through the beak.\n\nWhat colour would you be if food did that to you?",
+   "field_note": "The long necks all bend the same way as they move.",
+   "hashtags": [
+    "Flamingo",
+    "AfricanBirds"
+   ],
+   "comment": "Flamingo chicks are grey, and the pink colour comes from pigments in their food."
+  },
+  "pixabay:80027": {
+   "title": "Why Vultures Do Not Get Sick",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "Would you eat what a vulture eats?",
+     "text": "STRONG STOMACH WANTED",
+     "start": 0
+    },
+    {
+     "say": "Its stomach acid is strong enough to handle nasty germs.",
+     "text": "ACID LIKE FEW OTHERS",
+     "start": 2
+    },
+    {
+     "say": "So it clears away old meat that could make others sick.",
+     "text": "THE CLEAN-UP CREW",
+     "start": 4
+    },
+    {
+     "say": "That nearly bare neck may help it stay cool, too.",
+     "text": "NO SCARF NEEDED",
+     "start": 0
+    },
+    {
+     "say": "It won't win a beauty prize, but it does a big job.",
+     "text": "UGLY? USEFUL!",
+     "start": 2
+    }
+   ],
+   "card": null,
+   "caption": "Why don't vultures get sick from old meat? Their stomach acid is very strong, so they can handle germs that would harm other animals. By cleaning up, they help keep the bush healthy. The nearly bare head and neck may also help them keep the right temperature.\n\nDo you think vultures deserve a better name?",
+   "field_note": "The neck has only short, thin down on it.",
+   "hashtags": [
+    "Vulture",
+    "AfricanBirds"
+   ],
+   "comment": "Vultures have very strong stomach acid, so they can safely eat old meat."
+  },
+  "pixabay:258874": {
+   "title": "How Kudu Horns Get Through Thick Bush",
+   "series": "BuiltToSurvive",
+   "music": "journey",
+   "parts": [
+    {
+     "say": "How do these horns not get stuck in trees?",
+     "text": "THE KUDU PUZZLE",
+     "start": 1
+    },
+    {
+     "say": "A kudu bull tips his chin up, and the horns lie back.",
+     "text": "CHIN UP, HORNS BACK",
+     "start": 3
+    },
+    {
+     "say": "Then he can slip through thick bush without getting hooked.",
+     "text": "SLIPPING THROUGH",
+     "start": 10
+    },
+    {
+     "say": "A grown bull's horns can make two and a half twists.",
+     "text": "TWO AND A HALF TWISTS",
+     "start": 14
+    },
+    {
+     "say": "And up there, he's after the leaves others can't reach.",
+     "text": "THE TOP SHELF",
+     "start": 1
+    }
+   ],
+   "card": null,
+   "caption": "How does a kudu get those horns through the bush? He lifts his chin, and the horns lie back along his body. A grown bull's horns can make two and a half twists. Only the bulls have them.\n\nWould you swap your hair for a pair of these?",
+   "field_note": "The bull stretches his neck almost straight up to reach the leaves.",
+   "hashtags": [
+    "Kudu",
+    "AfricanWildlife"
+   ],
+   "comment": "Only male greater kudu carry the long spiral horns, which can make two and a half twists."
+  },
+  "pixabay:81697": {
+   "title": "How A Gemsbok Saves Water",
+   "series": "BuiltToSurvive",
+   "music": "journey",
+   "parts": [
+    {
+     "say": "How does a gemsbok live with so little water?",
+     "text": "A DESERT SPECIALIST",
+     "start": 0
+    },
+    {
+     "say": "It can let its body warm up before it starts to sweat.",
+     "text": "SAVING EVERY DROP",
+     "start": 2
+    },
+    {
+     "say": "And its nose helps to keep the brain cooler.",
+     "text": "A COOLER IN THE NOSE",
+     "start": 4
+    },
+    {
+     "say": "It even gets water from food, like wild melons.",
+     "text": "IT EATS ITS WATER",
+     "start": 5
+    },
+    {
+     "say": "No wonder it looks so calm about everything.",
+     "text": "COOL IN EVERY WAY",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "How does a gemsbok live in such dry places? It wastes very little. Its body can warm up before it starts to sweat, so it keeps its water. A clever cooling system in the nose protects the brain. And it gets water from plants, such as wild melons.\n\nCould you last a day in the Kalahari?",
+   "field_note": "The black and white face pattern runs right over the eye.",
+   "hashtags": [
+    "Gemsbok",
+    "Kalahari"
+   ],
+   "comment": "Gemsbok can get much of the water they need from wild melons, roots and tubers."
+  },
+  "pixabay:50526": {
+   "title": "Why A Hornbill Mother Locks Herself In",
+   "series": "AnimalFamilies",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "Why do hornbill mothers lock themselves in?",
+     "text": "THE SEALED DOOR",
+     "start": 0
+    },
+    {
+     "say": "She sits in a tree hole, and the opening is closed up.",
+     "text": "ONLY A SLIT LEFT",
+     "start": 4
+    },
+    {
+     "say": "Dad passes food to her through the small gap.",
+     "text": "HOME DELIVERY",
+     "start": 8
+    },
+    {
+     "say": "It helps keep thieves away from the eggs and chicks.",
+     "text": "NO ENTRY",
+     "start": 10
+    },
+    {
+     "say": "When the chicks are bigger, she breaks out again.",
+     "text": "AND OUT SHE COMES",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "Why does a hornbill mother close herself in? For safety. She sits in a hole in a tree, and the opening is closed with mud and droppings until only a narrow slit is left. The father feeds her and the chicks through it.\n\nCould you stay in one room that long?",
+   "field_note": "The red beak opens wide each time it calls.",
+   "hashtags": [
+    "Hornbill",
+    "AfricanBirds"
+   ],
+   "comment": "Most hornbill mothers seal themselves into a tree hole while they sit on the eggs."
+  },
+  "pixabay:8927": {
+   "title": "The Beetle That Steers By The Stars",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "Can a beetle find its way by starlight?",
+     "text": "LOOK UP, NOT DOWN",
+     "start": 0
+    },
+    {
+     "say": "Yes. Some dung beetles steer by the Milky Way.",
+     "text": "THE MILKY WAY MAP",
+     "start": 3
+    },
+    {
+     "say": "Scientists even tested them inside a planetarium.",
+     "text": "TINY STAR TEST",
+     "start": 6
+    },
+    {
+     "say": "They need a straight line to get away from thieves.",
+     "text": "STRAIGHT AND FAST",
+     "start": 14
+    },
+    {
+     "say": "Because that ball is precious. It's food.",
+     "text": "PRECIOUS CARGO",
+     "start": 18
+    }
+   ],
+   "card": null,
+   "caption": "Can a dung beetle use the stars? One African kind can. It uses the band of light from the Milky Way to keep a straight line at night. Going straight is the quickest way to get the ball away from other beetles. These two are working in daylight.\n\nWould you have guessed that?",
+   "field_note": "One beetle pushes while the other keeps close to the ball.",
+   "hashtags": [
+    "DungBeetle",
+    "TinyWildlife"
+   ],
+   "comment": "Some dung beetles use the Milky Way to roll their ball in a straight line at night."
+  },
+  "pixabay:137574": {
+   "title": "Why There Are Penguins On An African Beach",
+   "series": "WildMyths",
+   "music": "journey",
+   "parts": [
+    {
+     "say": "What are penguins doing on an African beach?",
+     "text": "NO SNOW HERE",
+     "start": 0
+    },
+    {
+     "say": "They live here. African penguins are true locals.",
+     "text": "BORN ON THIS COAST",
+     "start": 4
+    },
+    {
+     "say": "Cold sea water brings the fish they need.",
+     "text": "COLD WATER, FULL BELLY",
+     "start": 0
+    },
+    {
+     "say": "They bray like donkeys, so people called them jackass penguins.",
+     "text": "THE DONKEY PENGUIN",
+     "start": 4
+    },
+    {
+     "say": "There are far fewer than before, so every one counts.",
+     "text": "EVERY BIRD COUNTS",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "Do penguins live in Africa? Yes. The African penguin lives only on the coast of southern Africa, where cold water brings plenty of fish. Its loud call sounds like a donkey. Sadly, the number of birds has dropped a lot.\n\nHave you ever heard one bray?",
+   "field_note": "From far away they look like people standing on the beach.",
+   "hashtags": [
+    "AfricanPenguin",
+    "SouthAfrica"
+   ],
+   "comment": "The African penguin is also called the jackass penguin, because it brays like a donkey."
+  },
+  "pixabay:180676": {
+   "title": "Why Penguins Are Black And White",
+   "series": "BuiltToSurvive",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "Why do penguins wear black and white?",
+     "text": "DRESSED FOR HIDING",
+     "start": 2
+    },
+    {
+     "say": "From above, the black back melts into the dark sea.",
+     "text": "HIDDEN FROM ABOVE",
+     "start": 4
+    },
+    {
+     "say": "From below, the white belly looks like the bright sky.",
+     "text": "HIDDEN FROM BELOW",
+     "start": 7
+    },
+    {
+     "say": "See the spots on the chest? Every bird has its own pattern.",
+     "text": "LIKE A FINGERPRINT",
+     "start": 8
+    },
+    {
+     "say": "So they all match, and no two are the same.",
+     "text": "ALL ALIKE, ALL DIFFERENT",
+     "start": 2
+    }
+   ],
+   "card": null,
+   "caption": "Why are penguins black and white? It hides them in the sea. From above, the dark back blends with deep water. From below, the pale belly blends with the light. And the black spots on the chest are different on every African penguin, like our fingerprints.\n\nCan you spot the difference between these?",
+   "field_note": "Small dark spots are scattered over the white chests.",
+   "hashtags": [
+    "AfricanPenguin",
+    "SouthAfrica"
+   ],
+   "comment": "Every African penguin has its own pattern of black spots on the chest."
+  },
+  "pixabay:81463": {
+   "title": "Why African Penguins Blush",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "Why do these penguins blush in the sun?",
+     "text": "THE PINK PATCH",
+     "start": 0
+    },
+    {
+     "say": "There's a bare patch of skin above each eye.",
+     "text": "LOOK ABOVE THE EYE",
+     "start": 2
+    },
+    {
+     "say": "When the bird gets hot, more warmth is sent there.",
+     "text": "WARMTH GOES OUT",
+     "start": 3
+    },
+    {
+     "say": "The air cools it, and the penguin cools down too.",
+     "text": "COOLED BY THE BREEZE",
+     "start": 0
+    },
+    {
+     "say": "So a pinker penguin is simply a warmer penguin.",
+     "text": "PINK MEANS WARM",
+     "start": 2
+    }
+   ],
+   "card": null,
+   "caption": "Why does an African penguin have pink above its eyes? It helps the bird keep cool. When it gets warm, more warmth goes to that bare patch, where the air can cool it. The hotter the penguin, the pinker the patch.\n\nDo you go pink in the sun as well?",
+   "field_note": "It keeps turning its head, as if it heard something.",
+   "hashtags": [
+    "AfricanPenguin",
+    "SouthAfrica"
+   ],
+   "comment": "The pink patch above an African penguin's eyes helps it cool down."
+  },
+  "pixabay:87155": {
+   "title": "How The Secretary Bird Got Its Name",
+   "series": "WildMyths",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "Why is this bird called a secretary?",
+     "text": "PENS BEHIND THE EAR",
+     "start": 6
+    },
+    {
+     "say": "Long black feathers stick out behind its head.",
+     "text": "LIKE QUILL PENS",
+     "start": 8
+    },
+    {
+     "say": "Long ago, clerks kept pens behind their ears.",
+     "text": "THE OLD OFFICE LOOK",
+     "start": 14
+    },
+    {
+     "say": "That's one popular story. Nobody is quite sure.",
+     "text": "MAYBE, MAYBE NOT",
+     "start": 18
+    },
+    {
+     "say": "It's even on South Africa's coat of arms.",
+     "text": "A VERY IMPORTANT BIRD",
+     "start": 6
+    }
+   ],
+   "card": null,
+   "caption": "Why is it called a secretary bird? One popular story is about the long black feathers behind its head. They look like the quill pens that clerks used to keep behind their ears. Nobody is completely sure. What is sure: you can find this bird on South Africa's coat of arms.\n\nDoes it look like office work to you?",
+   "field_note": "The loose head feathers lift and fall as it moves.",
+   "hashtags": [
+    "SecretaryBird",
+    "AfricanBirds"
+   ],
+   "comment": "The secretary bird is on the coat of arms of South Africa."
+  },
+  "pixabay:81165": {
+   "title": "Can A Tortoise Leave Its Shell",
+   "series": "WildMyths",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "Can a tortoise climb out of its shell?",
+     "text": "MOVING OUT?",
+     "start": 0
+    },
+    {
+     "say": "Never. The shell is part of its skeleton.",
+     "text": "IT'S REAL BONE",
+     "start": 3
+    },
+    {
+     "say": "Its ribs and backbone are joined to it.",
+     "text": "RIBS IN THE ROOF",
+     "start": 5
+    },
+    {
+     "say": "So the shell grows along with the tortoise.",
+     "text": "IT GROWS TOO",
+     "start": 0
+    },
+    {
+     "say": "It doesn't carry a house. It is the house.",
+     "text": "ALWAYS AT HOME",
+     "start": 3
+    }
+   ],
+   "card": null,
+   "caption": "Can a tortoise come out of its shell? No, never. The shell is part of the skeleton, and the ribs and backbone are joined to it. It's as much a part of the tortoise as your own ribs are of you.\n\nDid you believe the cartoons when you were small?",
+   "field_note": "Only the eye moves. The rest stays perfectly still.",
+   "hashtags": [
+    "Tortoise",
+    "Reptiles"
+   ],
+   "comment": "A tortoise's ribs and backbone are joined to its shell."
+  },
+  "pixabay:164820": {
+   "title": "How Old Can A Tortoise Get",
+   "series": "BuiltToSurvive",
+   "music": "warm",
+   "parts": [
+    {
+     "say": "How old can a tortoise get?",
+     "text": "OLDER THAN GRANDPA",
+     "start": 0
+    },
+    {
+     "say": "Some kinds can live much longer than we do.",
+     "text": "A LONG, SLOW LIFE",
+     "start": 3
+    },
+    {
+     "say": "One named Jonathan hatched around 1832, people think.",
+     "text": "BORN AROUND 1832",
+     "start": 5
+    },
+    {
+     "say": "That makes him older than the telephone.",
+     "text": "OLDER THAN THE PHONE",
+     "start": 0
+    },
+    {
+     "say": "So there's no rush. This face has all day.",
+     "text": "NO RUSH AT ALL",
+     "start": 3
+    }
+   ],
+   "card": null,
+   "caption": "How long do tortoises live? Some giant ones live for well over a hundred years. The most famous is Jonathan, on the island of Saint Helena. He is thought to have hatched around 1832, long before the first telephone.\n\nWhat would you do with that much time?",
+   "field_note": "The sun picks out every little scale around the eye.",
+   "hashtags": [
+    "Tortoise",
+    "Reptiles"
+   ],
+   "comment": "Jonathan the giant tortoise is thought to have hatched around 1832."
+  },
+  "pixabay:292151": {
+   "title": "How Much An Elephant Eats In A Day",
+   "series": "BuiltToSurvive",
+   "music": "warm",
+   "parts": [
+    {
+     "say": "How much can an elephant eat in a day?",
+     "text": "DINNER NEVER ENDS",
+     "start": 0
+    },
+    {
+     "say": "Up to about 150 kilograms of plants.",
+     "text": "150 KG A DAY",
+     "start": 4
+    },
+    {
+     "say": "See how the trunk curls and pulls up the grass?",
+     "text": "ONE TRUNKFUL AT A TIME",
+     "start": 8
+    },
+    {
+     "say": "A lot of it comes out again only half digested.",
+     "text": "STRAIGHT THROUGH",
+     "start": 15
+    },
+    {
+     "say": "That's good news for the bush. It spreads the seeds.",
+     "text": "A GARDENER WITH TUSKS",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "How much does an elephant eat? Up to about 150 kilograms of plants in a day. Much of it passes through without being fully digested, and that helps the bush: seeds travel a long way inside an elephant before they land.\n\nHow long would that much salad last you?",
+   "field_note": "One trunk hangs down and curls at the tip before each bite.",
+   "hashtags": [
+    "Elephant",
+    "AfricanWildlife"
+   ],
+   "comment": "Elephants help plants to spread by carrying seeds in their dung."
+  },
+  "pixabay:244242": {
+   "title": "Why Elephants Have Such Big Ears",
+   "series": "BuiltToSurvive",
+   "music": "warm",
+   "parts": [
+    {
+     "say": "Why does an elephant have such big ears?",
+     "text": "NOT JUST FOR LISTENING",
+     "start": 0
+    },
+    {
+     "say": "They work like fans. Flapping helps it cool down.",
+     "text": "BUILT-IN FANS",
+     "start": 2
+    },
+    {
+     "say": "The ears are big and thin, so heat slips out.",
+     "text": "THIN AND COOL",
+     "start": 5
+    },
+    {
+     "say": "The wrinkles help too. They hold on to water and mud.",
+     "text": "WRINKLES HOLD WATER",
+     "start": 9
+    },
+    {
+     "say": "And that calf has found the best shade around.",
+     "text": "THE COOLEST SPOT",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "Why are an African elephant's ears so big? Mostly to keep cool. They are large and thin, so heat can escape, and flapping them helps. The wrinkles in the skin also hold water and mud for longer, which cools the elephant down as they dry.\n\nCan you see the calf hiding here?",
+   "field_note": "A calf stands half hidden behind the big one's legs.",
+   "hashtags": [
+    "Elephant",
+    "AfricanWildlife"
+   ],
+   "comment": "An elephant's large, thin ears help it get rid of extra heat."
+  },
+  "pixabay:81812": {
+   "title": "Who Leads An Elephant Family",
+   "series": "AnimalFamilies",
+   "music": "warm",
+   "parts": [
+    {
+     "say": "Who leads an elephant family?",
+     "text": "GRANDMOTHER KNOWS BEST",
+     "start": 0
+    },
+    {
+     "say": "Usually the oldest female, called the matriarch.",
+     "text": "THE MATRIARCH",
+     "start": 1
+    },
+    {
+     "say": "She may remember where to find water in dry times.",
+     "text": "A LIVING MAP",
+     "start": 3
+    },
+    {
+     "say": "Grown males leave, and often live on their own.",
+     "text": "THE BOYS MOVE OUT",
+     "start": 0
+    },
+    {
+     "say": "So the family's wisdom stays with the mothers.",
+     "text": "WISDOM STAYS HOME",
+     "start": 1
+    }
+   ],
+   "card": null,
+   "caption": "Who is in charge of an elephant family? Usually the oldest female. The family is made up of females and their young, and an older leader may remember water and food from many dry years. Males leave when they grow up.\n\nWho holds the family knowledge in your house?",
+   "field_note": "They stand so close that their sides touch.",
+   "hashtags": [
+    "Elephant",
+    "AfricanWildlife"
+   ],
+   "comment": "An elephant family is usually led by an older female called the matriarch."
+  },
+  "pixabay:81470": {
+   "title": "How Elephants Walk So Quietly",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "How does such a heavy animal walk so quietly?",
+     "text": "QUIET GIANTS",
+     "start": 0
+    },
+    {
+     "say": "Each foot has a thick, soft cushion inside.",
+     "text": "CUSHIONS IN THE FEET",
+     "start": 2
+    },
+    {
+     "say": "It spreads the weight with every step.",
+     "text": "SOFT AS SLIPPERS",
+     "start": 0
+    },
+    {
+     "say": "The toes point down, as if it wears high heels.",
+     "text": "WALKING ON TIPTOE",
+     "start": 2
+    },
+    {
+     "say": "So you could miss one behind the next bush.",
+     "text": "LISTEN CAREFULLY",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "Why are elephants so quiet when they walk? It's in the feet. Inside each one is a thick, soft cushion that spreads the weight. The toe bones point down, so an elephant stands a little like someone in high heels.\n\nHave you ever been surprised by an elephant?",
+   "field_note": "Their big ears lie flat while they walk away.",
+   "hashtags": [
+    "Elephant",
+    "AfricanWildlife"
+   ],
+   "comment": "An elephant's foot has a soft cushion inside that spreads its weight."
+  },
+  "pixabay:87717": {
+   "title": "How Elephants Talk In Secret",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "Can elephants talk without us hearing?",
+     "text": "TOO LOW FOR US",
+     "start": 0
+    },
+    {
+     "say": "Yes. Some of their rumbles are too deep for our ears.",
+     "text": "BELOW OUR HEARING",
+     "start": 5
+    },
+    {
+     "say": "Those low sounds can travel for kilometres.",
+     "text": "KILOMETRES AWAY",
+     "start": 10
+    },
+    {
+     "say": "Look at the two on the slope behind.",
+     "text": "STILL IN TOUCH",
+     "start": 5
+    },
+    {
+     "say": "They could be chatting right now, and we'd never know.",
+     "text": "A SECRET CHAT",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "Do elephants talk to each other? All the time. Some of their rumbles are so low that people can't hear them, and those sounds can travel for kilometres. So elephants that look far apart may still be in touch.\n\nWhat do you think they talk about?",
+   "field_note": "Two more elephants are feeding on the slope in the background.",
+   "hashtags": [
+    "Elephant",
+    "AfricanWildlife"
+   ],
+   "comment": "Some elephant rumbles are too low for people to hear and can travel for kilometres."
+  },
+  "pixabay:256964": {
+   "title": "The Giraffe That Lives Beside A City",
+   "series": "WildMyths",
+   "music": "journey",
+   "parts": [
+    {
+     "say": "What is a giraffe doing next to a city?",
+     "text": "CITY NEIGHBOUR",
+     "start": 14
+    },
+    {
+     "say": "This is Nairobi National Park, right beside Kenya's capital.",
+     "text": "WILD, WITH A SKYLINE",
+     "start": 18
+    },
+    {
+     "say": "Lions and rhinos live here too, near the office towers.",
+     "text": "LIONS NEAR OFFICES",
+     "start": 20
+    },
+    {
+     "say": "That long neck has seven bones, the same as yours.",
+     "text": "SEVEN, LIKE YOU",
+     "start": 14
+    },
+    {
+     "say": "Seven very long ones, with the best view in town.",
+     "text": "BEST VIEW IN TOWN",
+     "start": 18
+    }
+   ],
+   "card": null,
+   "caption": "Can giraffes live next to a city? In Nairobi they do. Nairobi National Park lies just outside the centre of Kenya's capital, so you can see giraffes with tall buildings behind them. And that neck has only seven bones, the same number as yours.\n\nWould you like this view from your office?",
+   "field_note": "The city towers look pale and small behind the bushes.",
+   "hashtags": [
+    "Giraffe",
+    "Nairobi"
+   ],
+   "comment": "A giraffe's neck has seven bones, the same number as a human neck."
+  },
+  "pixabay:81702": {
+   "title": "What Colour Is A Giraffe's Tongue",
+   "series": "BuiltToSurvive",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "What colour is a giraffe's tongue?",
+     "text": "NOT PINK",
+     "start": 0
+    },
+    {
+     "say": "Dark. It's purple to black, mostly near the tip.",
+     "text": "PURPLE TO BLACK",
+     "start": 4
+    },
+    {
+     "say": "The dark colour may protect it from sunburn.",
+     "text": "SUNSCREEN FOR A TONGUE?",
+     "start": 8
+    },
+    {
+     "say": "It makes sense. It's out all day, pulling at leaves.",
+     "text": "OUT ALL DAY",
+     "start": 10
+    },
+    {
+     "say": "And it's long: about 45 centimetres.",
+     "text": "AS LONG AS YOUR ARM?",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "What colour is a giraffe's tongue? Purple to black. The dark colour may protect it from sunburn, because a giraffe uses its tongue for hours to pull leaves from trees. It's about 45 centimetres long.\n\nHave you ever seen one stick its tongue out?",
+   "field_note": "A row of springbok is standing far behind them.",
+   "hashtags": [
+    "Giraffe",
+    "AfricanWildlife"
+   ],
+   "comment": "A giraffe's tongue is about 45 centimetres long and dark in colour."
+  },
+  "pixabay:258883": {
+   "title": "Why Zebras And Wildebeest Eat Together",
+   "series": "AnimalFamilies",
+   "music": "journey",
+   "parts": [
+    {
+     "say": "Why do zebras and wildebeest eat together?",
+     "text": "GOOD NEIGHBOURS",
+     "start": 0
+    },
+    {
+     "say": "They don't want quite the same dinner.",
+     "text": "DIFFERENT MENUS",
+     "start": 4
+    },
+    {
+     "say": "Zebras can manage the long, tough grass.",
+     "text": "ZEBRAS EAT FIRST",
+     "start": 8
+    },
+    {
+     "say": "Wildebeest like the short grass that's left.",
+     "text": "SHORT AND SWEET",
+     "start": 14
+    },
+    {
+     "say": "And more eyes together can spot danger sooner.",
+     "text": "MORE EYES, MORE SAFETY",
+     "start": 18
+    }
+   ],
+   "card": null,
+   "caption": "Why do zebras and wildebeest graze together? It suits them both. Zebras can eat the long, tough grass, and wildebeest prefer it short. In a mixed group there are also more eyes and ears to notice danger.\n\nWho is your best neighbour?",
+   "field_note": "The wildebeest feed right beside the zebra's legs.",
+   "hashtags": [
+    "Zebra",
+    "Wildebeest"
+   ],
+   "comment": "Zebras can eat tougher grass than many other grazers."
+  },
+  "pixabay:249454": {
+   "title": "Why Lions Sleep So Much",
+   "series": "WildMyths",
+   "music": "warm",
+   "parts": [
+    {
+     "say": "Why are lions so sleepy?",
+     "text": "LAZY, OR CLEVER?",
+     "start": 3
+    },
+    {
+     "say": "They rest for up to about 20 hours a day.",
+     "text": "20 HOURS OFF",
+     "start": 4
+    },
+    {
+     "say": "It isn't laziness. They're saving energy.",
+     "text": "SAVING IT UP",
+     "start": 3
+    },
+    {
+     "say": "They're most active after dusk, when it's cooler.",
+     "text": "THE NIGHT SHIFT",
+     "start": 4
+    },
+    {
+     "say": "So this sleepy face is simply waiting for the evening.",
+     "text": "WAIT FOR THE EVENING",
+     "start": 3
+    }
+   ],
+   "card": null,
+   "caption": "How long do lions rest? About 20 hours a day. It looks lazy, but it makes sense: a lion saves its energy and gets busy after the sun goes down.\n\nWould you take the job?",
+   "field_note": "Yellow flowers almost touch her chin.",
+   "hashtags": [
+    "Lion",
+    "BigCats"
+   ],
+   "comment": "Lions rest for about 20 hours a day and are most active after dusk."
+  },
+  "pixabay:233037": {
+   "title": "Why Chameleons Really Change Colour",
+   "series": "WildMyths",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "Why does a chameleon change colour?",
+     "text": "NOT ONLY TO HIDE",
+     "start": 1
+    },
+    {
+     "say": "Often it's a message for other chameleons.",
+     "text": "A MOOD YOU CAN SEE",
+     "start": 4
+    },
+    {
+     "say": "It can also turn darker to soak up warmth.",
+     "text": "DARK MEANS WARMING UP",
+     "start": 7
+    },
+    {
+     "say": "Now watch the eye. Each one turns on its own.",
+     "text": "TWO SEPARATE EYES",
+     "start": 1
+    },
+    {
+     "say": "So it can look forward and back at once.",
+     "text": "NOTHING GETS PAST IT",
+     "start": 4
+    }
+   ],
+   "card": null,
+   "caption": "Why do chameleons change colour? Not only to hide. The colours are often a message to other chameleons, and a darker skin can help them warm up. Each eye also moves on its own, so a chameleon can look in two directions at the same time.\n\nWhat colour would you be right now?",
+   "field_note": "The eye is covered with scales, except for one tiny hole.",
+   "hashtags": [
+    "Chameleon",
+    "Reptiles"
+   ],
+   "comment": "A chameleon can move each eye on its own and look in two directions at once."
+  },
+  "pixabay:91706": {
+   "title": "Why A Praying Mantis Follows You With Its Eyes",
+   "series": "BuiltToSurvive",
+   "music": "tension",
+   "parts": [
+    {
+     "say": "Why does a mantis seem to watch you?",
+     "text": "IT REALLY DOES",
+     "start": 1
+    },
+    {
+     "say": "It can turn its head, and few insects can do that.",
+     "text": "A RARE TRICK",
+     "start": 3
+    },
+    {
+     "say": "Its two big eyes work together to judge distance.",
+     "text": "HOW FAR IS LUNCH?",
+     "start": 1
+    },
+    {
+     "say": "Scientists proved it with tiny 3D glasses.",
+     "text": "YES, TINY GLASSES",
+     "start": 3
+    },
+    {
+     "say": "So that look is real. It's measuring you.",
+     "text": "MEASURING YOU",
+     "start": 1
+    }
+   ],
+   "card": null,
+   "caption": "Can a praying mantis turn its head? Yes, and very far. Its big eyes also work together to judge how far away something is, which is rare for an insect. Scientists tested this by giving mantises tiny 3D glasses.\n\nWould you like to see that fitting room?",
+   "field_note": "The dark dot in the eye seems to follow the camera.",
+   "hashtags": [
+    "PrayingMantis",
+    "TinyWildlife"
+   ],
+   "comment": "Mantises can judge distance with both eyes together, which is rare among insects."
+  },
+  "pixabay:80296": {
+   "title": "Do Ostriches Really Hide Their Heads",
+   "series": "WildMyths",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "Do ostriches really hide their heads in sand?",
+     "text": "THE OLD STORY",
+     "start": 0
+    },
+    {
+     "say": "No. They'd have trouble breathing, for a start.",
+     "text": "NOT TRUE",
+     "start": 1
+    },
+    {
+     "say": "They put their heads down to eat, just like this.",
+     "text": "JUST HAVING LUNCH",
+     "start": 2
+    },
+    {
+     "say": "From far away, that small head seems to disappear.",
+     "text": "NOW YOU SEE IT",
+     "start": 3
+    },
+    {
+     "say": "So it's a hungry bird, not a scared one.",
+     "text": "HUNGRY, NOT SCARED",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "Do ostriches bury their heads in the sand? No, that's a myth. They keep their heads low when they eat, and from far away the small head is hard to see. They may also press the neck flat on the ground to hide.\n\nWho told you this story first?",
+   "field_note": "The head stays low while the big body keeps walking.",
+   "hashtags": [
+    "Ostrich",
+    "AfricanBirds"
+   ],
+   "comment": "Ostriches do not bury their heads in the sand."
+  },
+  "pixabay:388016": {
+   "title": "What A Hippo Yawn Really Means",
+   "series": "WildMyths",
+   "music": "tension",
+   "parts": [
+    {
+     "say": "Is this hippo yawning?",
+     "text": "NOT SLEEPY",
+     "start": 3
+    },
+    {
+     "say": "Often it's a warning. It's showing you its teeth.",
+     "text": "SEE THESE?",
+     "start": 4
+    },
+    {
+     "say": "The long lower ones can grow to about half a metre.",
+     "text": "HALF A METRE",
+     "start": 3
+    },
+    {
+     "say": "And on land, a hippo can run faster than most people.",
+     "text": "FASTER THAN IT LOOKS",
+     "start": 1
+    },
+    {
+     "say": "So the best place for you is far away.",
+     "text": "FAR AWAY, PLEASE",
+     "start": 4
+    }
+   ],
+   "card": null,
+   "caption": "Why do hippos open their mouths so wide? Often it's a warning to others. The long lower teeth can grow to about half a metre. On land a hippo can run faster than most people, so always give it plenty of room.\n\nHow close would you dare to be?",
+   "field_note": "At first only the head shows above the water.",
+   "hashtags": [
+    "Hippo",
+    "AfricanWildlife"
+   ],
+   "comment": "A hippo's wide open mouth is often a warning to others, not a yawn."
+  }
+ }
+}

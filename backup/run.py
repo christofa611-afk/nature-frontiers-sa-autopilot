@@ -38,10 +38,17 @@ def one(at, ctx):
     """Try up to 3 different clips for one time. -> finished row or None"""
     s = ctx["s"]
     links = [p["post"]["first_comment"].split("Affiliate link: ")[1] for p in ctx["log"] if p["at"][:10] == at.date().isoformat()]
-    for key in W.choices(at, P.library(), P.clip_dates(ctx["booked"]), ctx["booked"], s):
+    clips, dates = P.library(), P.clip_dates(ctx["booked"])
+    titles = {h.get("title") for h in ctx["history"]}
+    ready = {k: clips[k] for k, d in P.load("backup/reserve.json")["scripts"].items() if k in clips and d["title"] not in titles}
+    keys = W.choices(at, ready, dates, ctx["booked"], s) + W.choices(at, clips, dates, ctx["booked"], s)
+    for key in dict.fromkeys(keys):                  # scripts by Claude first, then the AI writer
         clip = ctx["clips"][key]
         print(f"\n## {at:%a %d %b %H:%M}: {clip['animal']} ({key})\n")
-        post, log = W.attempt(at, key, clip, ctx["history"], s["affiliate_links"], links)
+        post, log = W.from_reserve(at, key, clip, ctx["history"], s["affiliate_links"], links)
+        if not post:
+            post, more = W.attempt(at, key, clip, ctx["history"], s["affiliate_links"], links)
+            log += more
         print("\n".join("- " + x for x in log) + "\n", flush=True)
         if not post:
             continue

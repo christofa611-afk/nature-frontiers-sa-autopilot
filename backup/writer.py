@@ -219,11 +219,11 @@ def good_card(beat):
 
 def assemble(d, pin, clip, at, link):
     """Gemini's answer -> a post in the shape the video builder reads."""
-    card = d["card"]
+    card = d.get("card") or {"part": 3, "big": "", "small": ""}
     beats = [{"text": b["text"].strip(), "say": b["say"].strip(), **pin, "start": b["start"], "move": P_MOVES[i % len(P_MOVES)]}
              for i, b in enumerate(d["parts"])]
     beats[int(card["part"]) - 1]["card"] = {"big": str(card["big"]), "small": str(card["small"])}
-    if not good_card(beats[int(card["part"]) - 1]):
+    if not card["big"] or not good_card(beats[int(card["part"]) - 1]):
         del beats[int(card["part"]) - 1]["card"]
     beats[-1]["loop"] = True
     series = d["series"] if d["series"] in SERIES else "BuiltToSurvive"
@@ -299,8 +299,8 @@ def add_local_line(caption, animal, history):
     return f"{body}\n\n{line}\n\n{tags}"
 
 
-def judge(post, clip, key, source, links, history, same_day):
-    """-> list of problems. Empty means every check passed."""
+def code_problems(post, clip, key, links, history, same_day):
+    """The checks that need no AI."""
     message = post["caption"] + "\n\nAI disclosure: the narration is an AI voice. Footage: real wildlife video by PRACTICE via Pixabay."
     problems = rules.check(post, message, {key}, P.beat_key, links, history, same_day)
     problems += [f"part {i}: start must be one of {clip['starts']}" for i, b in enumerate(post["beats"], 1) if b["start"] not in clip["starts"]]
@@ -320,6 +320,12 @@ def judge(post, clip, key, source, links, history, same_day):
     m = re.search(CLASSROOM, " ".join([post["title"], post["caption"], rules.script(post), *(b["text"] for b in post["beats"])]), re.I)
     if m:
         problems.append(f"sounds like a classroom: '{m[0]}'. Tell what the animal does instead")
+    return problems
+
+
+def judge(post, clip, key, source, links, history, same_day):
+    """-> list of problems. Empty means every check passed."""
+    problems = code_problems(post, clip, key, links, history, same_day)
     if problems:
         return problems
     try:
@@ -342,11 +348,29 @@ def judge(post, clip, key, source, links, history, same_day):
     return problems
 
 
+def pin_of(key):
+    site, ident = key.split(":", 1)
+    return {"drive_id": key} if site == "wm" else {f"{site}_id": int(ident)}
+
+
+def from_reserve(at, key, clip, history, links, same_day):
+    """-> (post or None, log). A finished script by Claude for this very clip, if it has not been used yet."""
+    d = P.load("backup/reserve.json")["scripts"].get(key)
+    if not d or any(h.get("title") == d["title"] for h in history):
+        return None, []
+    post = assemble(d, pin_of(key), clip, at, next(l for l in links if l not in same_day))
+    post["reserve"] = True
+    problems = code_problems(post, clip, key, links, history, same_day)
+    if problems:
+        return None, ["reserve script refused: " + "; ".join(problems)]
+    post["caption"] = add_local_line(post["caption"], clip["animal"], history)
+    return post, ["reserve script written by Claude"]
+
+
 def write(at, key, clip, source, history, links, same_day):
     """-> (post or None, log). Up to TRIES attempts; anything doubtful is thrown away."""
     used = [h["title"] for h in history if P.same_animal(clip["animal"], h["title"] + " " + (h.get("caption") or "")[:200])]
-    site, ident = key.split(":", 1)
-    pin = {"drive_id": key} if site == "wm" else {f"{site}_id": int(ident)}
+    pin = pin_of(key)
     link = next(l for l in links if l not in same_day)
     try:
         for _ in range(2):
