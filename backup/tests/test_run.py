@@ -104,7 +104,11 @@ class Words(unittest.TestCase):
         full = Image.effect_noise((200, 360), 60).convert("RGB")
         full.save(f)
         self.assertFalse(build.side_bars(f))
+        full.paste((255, 255, 255), (0, 0, 200, 40))
+        full.save(f)
+        self.assertFalse(build.side_bars(f))                  # a bright sky
         full.paste((0, 0, 0), (0, 0, 200, 40))
+        full.paste((0, 0, 0), (0, 320, 200, 360))
         full.save(f)
         self.assertTrue(build.side_bars(f))
 

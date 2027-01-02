@@ -34,7 +34,7 @@
    ],
    "card": null,
    "caption": "Why do cheetahs have black tear marks? Nobody knows for sure. The lines may cut the glare of the sun, and that would help a cat that mostly hunts in daylight. They may also make it easier for cheetahs to read each other's faces.\n\nDid you ever notice that lions don't have them?",
-   "field_note": "The younger one in front looks around while the big one gets up.",
+   "field_note": "The big one's tongue shows for a moment before it gets up.",
    "hashtags": [
     "Cheetah",
     "BigCats"
@@ -114,7 +114,7 @@
    ],
    "card": null,
    "caption": "Does a warthog really have warts? No. The bumps are thick pads on its face, and they help protect it when males push heads. Most of the day is far more peaceful: grass, roots and bulbs, eaten with the snout close to the ground.\n\nWould you still call it ugly?",
-   "field_note": "The small tusks curve up on both sides of the snout.",
+   "field_note": "A small tusk shows at the side of the snout.",
    "hashtags": [
     "Warthog",
     "AfricanWildlife"
@@ -194,7 +194,7 @@
    ],
    "card": null,
    "caption": "Why is the white rhino called white? Nobody is sure. A popular story says English speakers misheard a word for \"wide\", but there is little proof. What is true is the mouth: wide and flat, just right for cropping short grass. A black rhino has a pointed lip for pulling leaves.\n\nWhich of the two have you seen?",
-   "field_note": "The front horn is much longer than the one behind it.",
+   "field_note": "The front horn is long and ends in a sharp point.",
    "hashtags": [
     "WhiteRhino",
     "AfricanWildlife"
@@ -314,7 +314,7 @@
    ],
    "card": null,
    "caption": "Why are flamingos pink? It's the food. Chicks hatch grey, and the colour builds up from the shrimps and algae they eat. They feed with the head upside down and filter the water through the beak.\n\nWhat colour would you be if food did that to you?",
-   "field_note": "The long necks all bend the same way as they move.",
+   "field_note": "One bird at the back opens its wings for a moment.",
    "hashtags": [
     "Flamingo",
     "AfricanBirds"
@@ -554,7 +554,7 @@
    ],
    "card": null,
    "caption": "Do penguins live in Africa? Yes. The African penguin lives only on the coast of southern Africa, where cold water brings plenty of fish. Its loud call sounds like a donkey. Sadly, the number of birds has dropped a lot.\n\nHave you ever heard one bray?",
-   "field_note": "The birds look tiny next to the big, round rocks.",
+   "field_note": "Some birds stand upright while others lie down on the sand.",
    "hashtags": [
     "AfricanPenguin",
     "SouthAfrica"
@@ -594,7 +594,7 @@
    ],
    "card": null,
    "caption": "Why are penguins black and white? It hides them in the sea. From above, the dark back blends with deep water. From below, the pale belly blends with the light. And the black spots on the chest are different on every African penguin, like our fingerprints.\n\nCan you spot the difference between these?",
-   "field_note": "Small dark spots are scattered over the white chests.",
+   "field_note": "A few small dark spots show on the white chests.",
    "hashtags": [
     "AfricanPenguin",
     "SouthAfrica"
@@ -714,7 +714,7 @@
    ],
    "card": null,
    "caption": "Can a tortoise come out of its shell? No, never. The shell is part of the skeleton, and the ribs and backbone are joined to it. It's as much a part of the tortoise as your own ribs are of you.\n\nDid you believe the cartoons when you were small?",
-   "field_note": "Only the eye moves. The rest stays perfectly still.",
+   "field_note": "The eye looks half asleep under its heavy lid.",
    "hashtags": [
     "Tortoise",
     "Reptiles"
@@ -794,7 +794,7 @@
    ],
    "card": null,
    "caption": "How much does an elephant eat? Up to about 150 kilograms of plants in a day. Much of it passes through without being fully digested, and that helps the bush: seeds travel a long way inside an elephant before they land.\n\nHow long would that much salad last you?",
-   "field_note": "One trunk hangs down and curls at the tip before each bite.",
+   "field_note": "One trunk curls up in front while another elephant feeds behind it.",
    "hashtags": [
     "Elephant",
     "AfricanWildlife"
@@ -914,7 +914,7 @@
    ],
    "card": null,
    "caption": "Why are elephants so quiet when they walk? It's in the feet. Inside each one is a thick, soft cushion that spreads the weight. The toe bones point down, so an elephant stands a little like someone in high heels.\n\nHave you ever been surprised by an elephant?",
-   "field_note": "Their big ears lie flat while they walk away.",
+   "field_note": "The long grass hides most of their feet.",
    "hashtags": [
     "Elephant",
     "AfricanWildlife"
@@ -1041,46 +1041,6 @@
    ],
    "comment": "A giraffe's tongue is about 45 centimetres long and dark in colour."
   },
-  "pixabay:258883": {
-   "title": "Why Zebras And Wildebeest Eat Together",
-   "series": "AnimalFamilies",
-   "music": "journey",
-   "parts": [
-    {
-     "say": "Why do zebras and wildebeest eat together?",
-     "text": "GOOD NEIGHBOURS",
-     "start": 0
-    },
-    {
-     "say": "They don't want quite the same dinner.",
-     "text": "DIFFERENT MENUS",
-     "start": 4
-    },
-    {
-     "say": "Zebras can manage the long, tough grass.",
-     "text": "ZEBRAS EAT FIRST",
-     "start": 8
-    },
-    {
-     "say": "Wildebeest like the short grass that's left.",
-     "text": "SHORT AND SWEET",
-     "start": 14
-    },
-    {
-     "say": "And more eyes together can spot danger sooner.",
-     "text": "MORE EYES, MORE SAFETY",
-     "start": 18
-    }
-   ],
-   "card": null,
-   "caption": "Why do zebras and wildebeest graze together? It suits them both. Zebras can eat the long, tough grass, and wildebeest prefer it short. In a mixed group there are also more eyes and ears to notice danger.\n\nWho is your best neighbour?",
-   "field_note": "The wildebeest feed right beside the zebra's legs.",
-   "hashtags": [
-    "Zebra",
-    "Wildebeest"
-   ],
-   "comment": "Zebras can eat tougher grass than many other grazers."
-  },
   "pixabay:249454": {
    "title": "Why Lions Sleep So Much",
    "series": "WildMyths",
@@ -1114,7 +1074,7 @@
    ],
    "card": null,
    "caption": "How long do lions rest? About 20 hours a day. It looks lazy, but it makes sense: a lion saves its energy and gets busy after the sun goes down.\n\nWould you take the job?",
-   "field_note": "Yellow flowers almost touch her chin.",
+   "field_note": "Yellow flowers stand in front of her and behind her.",
    "hashtags": [
     "Lion",
     "BigCats"

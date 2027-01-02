@@ -990,19 +990,6 @@
    "shows": "three giraffes standing together on open ground, springbok behind them",
    "words": "low"
   },
-  "pixabay:258883": {
-   "animal": "plains zebra",
-   "africa": true,
-   "wiki": "Plains zebra",
-   "starts": [
-    0,
-    4,
-    8,
-    14,
-    18
-   ],
-   "shows": "a zebra grazing next to wildebeest beside a dark row of trees"
-  },
   "pixabay:249454": {
    "animal": "lion",
    "africa": true,

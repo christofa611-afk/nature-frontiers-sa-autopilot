@@ -106,12 +106,13 @@ def side_bars(frame):
     from PIL import Image, ImageStat
     img = Image.open(frame).convert("L")
     w, h = img.size
-    for a, b in (((0, 0, w, 8), (0, 8, w, 16)), ((0, h - 8, w, h), (0, h - 16, w, h - 8)),
-                 ((0, 0, 8, h), (8, 0, 16, h)), ((w - 8, 0, w, h), (w - 16, 0, w - 8, h))):
+
+    def plain(a, b):
         edge = [ImageStat.Stat(img.crop(x)) for x in (a, b)]
-        if all(s.stddev[0] < 1.5 and (s.mean[0] < 12 or s.mean[0] > 250) for s in edge):
-            return True
-    return False
+        return all(s.stddev[0] < 1.5 and (s.mean[0] < 12 or s.mean[0] > 250) for s in edge)
+    # bars come in pairs; a bright sky only touches the top
+    return (plain((0, 0, w, 8), (0, 8, w, 16)) and plain((0, h - 8, w, h), (0, h - 16, w, h - 8))
+            or plain((0, 0, 8, h), (8, 0, 16, h)) and plain((w - 8, 0, w, h), (w - 16, 0, w - 8, h)))
 
 
 def make(post, dest, low=False):
@@ -174,11 +175,12 @@ def look(post, clip, shots):
 The pictures are frames at these seconds, in this order: {[t for t, _ in shots]}.
 The animal must be: {clip['animal']}. The clip should show: {clip['shows']}.
 On-screen words and voice, in order: {json.dumps(lines, ensure_ascii=False)}
-The text under the video says this can be seen: {json.dumps(post.get("field_note", ""), ensure_ascii=False)} (a problem if the pictures clearly do not show it)
+The text under the video says this can be seen: {json.dumps(post.get("field_note", ""), ensure_ascii=False)} (judge this only in "note_ok")
 White or gold words with a dark outline are normal. The tall shape of the picture is right; do not judge its shape or size.
 
 Return JSON: {{"frames": [{{"second": number, "animal_visible": true or false, "right_animal": true or false,
 "face_under_bar": true if the words cover the animal's eyes or most of its face, even partly}}],
+"note_ok": true if the pictures agree with the text under the video,
 "opening_clear": true if the animal is clearly visible in the frames at 0, 1 and 2 seconds,
 "problems": [only real problems: another species; the animal gone or cut off so that it cannot be recognised; the very body part
 that the words on screen name is hidden; words cut off or unreadable; a logo or watermark; a person's face; a cage or fence;
@@ -186,6 +188,8 @@ anything graphic; pictures that look AI-made; a line that describes an action sc
 do not show. Name the line or the second. A fact about the body, senses, food or habits is not a problem]}}""",
                    images=[f.read_bytes() for _, f in shots], temperature=0)
     bad = [str(x) for x in d["problems"]]
+    if not d.get("note_ok", True):                   # the small note is left off; the video itself is judged above
+        post["drop_note"] = True
     if len(d["frames"]) < len(shots) - 1:
         bad.append("picture check skipped some frames")
     if not d["opening_clear"]:

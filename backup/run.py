@@ -61,6 +61,10 @@ def one(at, ctx):
             print(f"- video could not be built: {str(e)[:300]}")
             continue
         bad, secs, _ = build.check(post, clip, video, shots)
+        if post.pop("drop_note", False):
+            line = f"Field note: {post['field_note']}\n\n"
+            post["caption"], text = post["caption"].replace(line, ""), text.replace(line, "")
+            print("- the field note did not match the pictures and was left off")
         bad += rules.check(post, text, {key}, P.beat_key, s["affiliate_links"], ctx["history"], links)
         print(W.show(post) + f"\n- video: {secs:.0f} seconds\n- picture check: " + ("passed" if not bad else "; ".join(bad)), flush=True)
         if not bad:
