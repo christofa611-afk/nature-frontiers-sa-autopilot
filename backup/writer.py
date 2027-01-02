@@ -68,6 +68,7 @@ A wildlife page has this footage: {clip['shows']}.
 Choose ONE surprising idea from the SOURCE that suits this footage, would make a friend say "really?", and is not about hunting by people,
 disease, mating, blood, wounds or captivity. Also nothing about scientific names, classification, relatives, fossils or DNA: choose something
 the animal DOES, or what a visible part of its body can do. Plain size or colour is not surprising unless it solves a puzzle. Then list 6 to 8 facts that together explain that one idea.
+If the footage description says the animals are far away or small in the picture, choose what the group does or where it lives, never a small body part.
 The idea must be about what people can SEE in this footage: this animal's visible body, or what it is doing there. Leave out every
 fact about a body part that the footage description does not name, or that may be missing or hidden (a seasonal growth, the underside of
 a foot, the inside of the body), and about a scene that is not shown (if it only eats or stands, nothing about fights, chases, charges, hunts, births or journeys).
@@ -208,12 +209,21 @@ If a claim joins two facts, join the two copied pieces with ' ... '"}}],
 - tone_problems: only cruel, graphic, clearly misleading, or unsafe advice about wild animals. An empty list if there is none."""
 
 
+def good_card(beat):
+    """A card that says another thing than the voice, or the same word twice, is left off. Not every Reel needs one."""
+    big, small = plain(str(beat["card"]["big"])).split(), plain(str(beat["card"]["small"])).split()
+    return bool(big and small) and len(str(beat["card"]["big"])) <= 10 and not card_strays(beat) \
+        and not rules.card_numbers_missing(beat) and not (set(big) & set(small)) - SMALL
+
+
 def assemble(d, pin, clip, at, link):
     """Gemini's answer -> a post in the shape the video builder reads."""
     card = d["card"]
     beats = [{"text": b["text"].strip(), "say": b["say"].strip(), **pin, "start": b["start"], "move": P_MOVES[i % len(P_MOVES)]}
              for i, b in enumerate(d["parts"])]
     beats[int(card["part"]) - 1]["card"] = {"big": str(card["big"]), "small": str(card["small"])}
+    if not good_card(beats[int(card["part"]) - 1]):
+        del beats[int(card["part"]) - 1]["card"]
     beats[-1]["loop"] = True
     series = d["series"] if d["series"] in SERIES else "BuiltToSurvive"
     tags = ["#" + re.sub(r"\W", "", h) for h in d["hashtags"][:3]]

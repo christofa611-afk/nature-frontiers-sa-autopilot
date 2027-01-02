@@ -108,8 +108,8 @@ def check(post, message, clips, clip_key, links, history=(), same_day_links=()):
         if not isinstance(b.get("start"), (int, float)):
             say(f"part {i}: no start second")
     cards = [b["card"] for b in beats if b.get("card")]
-    if len(cards) != 1 or len(str(cards[0].get("big", ""))) > 10:
-        say("needs exactly one fact card, 10 characters or fewer")
+    if len(cards) > 1 or (cards and len(str(cards[0].get("big", ""))) > 10):
+        say("one fact card at most, 10 characters or fewer")
 
     for i, b in enumerate(beats, 1):
         if b.get("card") and card_numbers_missing(b):

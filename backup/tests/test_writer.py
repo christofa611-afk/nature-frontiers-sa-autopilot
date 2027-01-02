@@ -51,8 +51,11 @@ class Writer(unittest.TestCase):
         late["parts"][0]["start"] = 99
         self.assertIsNone(self.run_it(answer=late))
 
-    def test_card_with_other_words_means_no_post(self):
-        self.assertIsNone(self.run_it(answer=dict(ANSWER, card={"part": 3, "big": "GROUND", "small": "holds each patch of ground"})))
+    def test_bad_card_is_left_off(self):
+        cards = lambda post: [b["card"] for b in post["beats"] if "card" in b]
+        self.assertEqual(len(cards(self.run_it())), 1)
+        for big, small in (("GROUND", "holds each patch of ground"), ("14 KG", "a ram with good"), ("RAM", "a ram with good ground")):
+            self.assertEqual(cards(self.run_it(answer=dict(ANSWER, card={"part": 3, "big": big, "small": small}))), [], big)
 
     def test_human_touch(self):
         post = self.run_it()
