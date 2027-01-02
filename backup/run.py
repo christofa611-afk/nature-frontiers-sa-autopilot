@@ -40,7 +40,7 @@ def one(at, ctx):
     links = [p["post"]["first_comment"].split("Affiliate link: ")[1] for p in ctx["log"] if p["at"][:10] == at.date().isoformat()]
     clips, dates = P.library(), P.clip_dates(ctx["booked"])
     titles = {h.get("title") for h in ctx["history"]}
-    ready = {k: clips[k] for k, d in P.load("backup/reserve.json")["scripts"].items() if k in clips and d["title"] not in titles}
+    ready = {k: clips[k] for k, ds in W.reserve().items() if k in clips and any(d["title"] not in titles for d in ds)}
     keys = W.choices(at, ready, dates, ctx["booked"], s) + W.choices(at, clips, dates, ctx["booked"], s)
     for key in dict.fromkeys(keys):                  # scripts by Claude first, then the AI writer
         clip = ctx["clips"][key]

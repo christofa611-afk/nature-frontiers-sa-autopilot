@@ -13,13 +13,15 @@ class Reserve(unittest.TestCase):
         clips, links = P.load("backup/clips.json")["clips"], P.load("backup/settings.json")["affiliate_links"]
         scripts = P.load("backup/reserve.json")["scripts"]
         at, done, bad = D.datetime(2027, 1, 20, 12, 10, tzinfo=P.SAST), [], []
-        for key in scripts:
-            post, log = W.from_reserve(at, key, clips[key], done, links, [])
-            if post:
+        for name, script in scripts.items():
+            key = name.split("#")[0]
+            post, log = W.from_reserve(at, key, clips[key], [h for h in done if h["title"] != script["title"]], links, [])
+            if post and post["title"] == script["title"]:
                 done.append(post)
             else:
-                bad.append((key, scripts[key]["title"], log))
+                bad.append((name, script["title"], log, post and post["title"]))
         self.assertEqual(bad, [])
+        self.assertEqual(len({s["title"] for s in scripts.values()}), len(scripts))
         self.assertEqual(W.from_reserve(at, key, clips[key], done, links, []), (None, []))      # each only once
 
 

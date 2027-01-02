@@ -12,8 +12,8 @@ def main():
     clips, s = P.load("backup/clips.json")["clips"], P.load("backup/settings.json")
     scripts = P.load("backup/reserve.json")["scripts"]
     for key in [k for k in scripts if not sys.argv[1:] or k.split(":")[1] in sys.argv[1:]]:
-        clip = clips[key]
-        post = W.assemble(scripts[key], W.pin_of(key), clip, D.datetime.now(P.SAST), s["affiliate_links"][0])
+        clip = clips[key.split("#")[0]]
+        post = W.assemble(scripts[key], W.pin_of(key.split("#")[0]), clip, D.datetime.now(P.SAST), s["affiliate_links"][0])
         try:
             c = gemini.ask(W.fact_brief(post, clip, W.wiki(clip["wiki"])), temperature=0)
             bad = [f"{x['verdict']}: {x['claim']}" for x in c["claims"] if x["verdict"] != "true"]

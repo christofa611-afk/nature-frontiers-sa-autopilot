@@ -354,10 +354,19 @@ def pin_of(key):
     return {"drive_id": key} if site == "wm" else {f"{site}_id": int(ident)}
 
 
+def reserve():
+    """clip -> its finished scripts. "clip#2" in reserve.json is a second script for the same clip."""
+    out = {}
+    for k, d in P.load("backup/reserve.json")["scripts"].items():
+        out.setdefault(k.split("#")[0], []).append(d)
+    return out
+
+
 def from_reserve(at, key, clip, history, links, same_day):
     """-> (post or None, log). A finished script by Claude for this very clip, if it has not been used yet."""
-    d = P.load("backup/reserve.json")["scripts"].get(key)
-    if not d or any(h.get("title") == d["title"] for h in history):
+    titles = {h.get("title") for h in history}
+    d = next((d for d in reserve().get(key, []) if d["title"] not in titles), None)
+    if not d:
         return None, []
     post = assemble(d, pin_of(key), clip, at, next(l for l in links if l not in same_day))
     post["reserve"] = True
