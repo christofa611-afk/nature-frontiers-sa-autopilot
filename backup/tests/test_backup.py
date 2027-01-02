@@ -22,17 +22,39 @@ class Waking(unittest.TestCase):
     def test_awake_when_the_copy_is_fresh(self):
         self.assertEqual(self.state("2027-01-19T08:00", "2027-01-10T08:00", "2027-01-11T08:00"), "AWAKE")
 
+    def test_asleep_until_claude_was_silent_for_24_hours(self):
+        self.assertEqual(self.state("2027-01-19T08:01", "2027-01-10T08:00", "2027-01-11T08:00"), "ASLEEP")
+        self.assertEqual(self.state("2027-01-20T07:00", "2027-01-12T08:00", "2027-01-11T08:00"), "ASLEEP")
+
     def test_asleep_when_full(self):
         self.assertEqual(self.state("2027-01-10T07:00", "2027-01-10T08:00", "2027-01-11T08:00", ()), "ASLEEP")
 
-    def test_old_copy_blocks_until_claude_is_away(self):
-        self.assertEqual(self.state("2027-01-19T07:00", "2027-01-12T08:00", "2027-01-11T08:00"), "BLOCKED")
+    def test_old_copy_means_careful(self):
         self.assertEqual(self.state("2027-01-10T07:00", "2027-01-12T08:00", "2027-01-11T08:00"), "CAREFUL")
 
     def test_careful_never_fills_17_00(self):
         gaps = [T("2027-01-20T12:10"), T("2027-01-20T17:00"), T("2027-01-20T21:50")]
         self.assertEqual(len(P.may_fill(gaps, "CAREFUL")), 2)
-        self.assertEqual(P.may_fill(gaps, "BLOCKED"), [])
+        self.assertEqual(P.may_fill(gaps, "ASLEEP"), [])
+
+
+class Go(unittest.TestCase):
+    def go(self, hours, mode="live"):
+        import contextlib
+        import io
+        from unittest import mock
+        now, out, real = D.datetime.now(P.SAST), io.StringIO(), P.load
+        save = now - D.timedelta(hours=hours)
+        load = lambda p: dict(S, mode=mode) if p.endswith("settings.json") else {"copied_at": save.isoformat(), "posts": []} if p.endswith("make_queue.json") else real(p)
+        with mock.patch.multiple(P, load=load, backup_posts=lambda: [], claude_saves=lambda: (save, save)), \
+                mock.patch.object(sys, "argv", ["planner.py", "--go"]), contextlib.redirect_stdout(out), contextlib.redirect_stderr(io.StringIO()):
+            P.main()
+        return out.getvalue().strip()
+
+    def test_go(self):
+        self.assertEqual(self.go(23), "false")
+        self.assertEqual(self.go(25), "true")
+        self.assertEqual(self.go(25, "practice"), "false")
 
 
 class Slots(unittest.TestCase):

@@ -1,5 +1,5 @@
 {
- "mode": "practice",
+ "mode": "live",
  "slots": [
   "12:10",
   "17:00",
@@ -9,7 +9,7 @@
  "min_gap_minutes": 240,
  "clip_repeat_days": 21,
  "animal_repeat_days": 3,
- "quiet_hours": 48,
+ "quiet_hours": 24,
  "fill_days": 3,
  "posts_per_run": 3,
  "lead_minutes": 90,

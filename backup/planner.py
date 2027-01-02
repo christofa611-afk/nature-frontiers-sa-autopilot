@@ -9,6 +9,7 @@ import datetime as D
 import json
 import re
 import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -135,17 +136,21 @@ def fill(gaps, clips, dates, booked, s):
     return plan
 
 
+def quiet(now, last_save, s):
+    """True when Claude has saved nothing for 24 hours (owner, 2 January 2027: switch on 24 hours after Claude fails)."""
+    return not last_save or now - last_save >= D.timedelta(hours=s["quiet_hours"])
+
+
 def decide(now, last_save, last_plan, copied_at, gaps, s):
     """-> (state, reason). Only AWAKE and CAREFUL may fill a time."""
     stale = bool(last_plan and last_plan > copied_at)
-    quiet = not last_save or (now - last_save) >= D.timedelta(hours=s["quiet_hours"])
+    if not quiet(now, last_save, s):
+        return "ASLEEP", f"Claude saved something less than {s['quiet_hours']} hours ago ({last_save:%d %b %H:%M}), so Claude is working."
     if not gaps:
         return "ASLEEP", "Every coming day already has its posts."
-    if stale and not quiet:
-        return "BLOCKED", "Claude saved a newer plan than the copy of the Make list. Filling now could book a time twice."
     if stale:
         return "CAREFUL", "Claude is away and the Make copy may miss a few posts at 17:00, so only 12:10 and 21:50 may be filled."
-    return "AWAKE", "There are empty times and the copy of the Make list is up to date."
+    return "AWAKE", "Claude is silent, there are empty times, and the copy of the Make list is up to date."
 
 
 def may_fill(gaps, state):
@@ -158,7 +163,15 @@ def may_fill(gaps, state):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--pretend-away", action="store_true")
+    ap.add_argument("--go", action="store_true", help="only says true or false: may the backup post now?")
     a = ap.parse_args()
+    if a.go:
+        s, queue, now = load("backup/settings.json"), load("backup/make_queue.json"), D.datetime.now(SAST)
+        gaps = empty_slots(booked_posts(queue) + backup_posts(), now, dict(s, days_ahead=s["fill_days"]))
+        state, why = decide(now, *claude_saves(), D.datetime.fromisoformat(queue["copied_at"]), gaps, s)
+        print(f"{state}: {why}", file=sys.stderr)
+        print(str(s["mode"] == "live" and not (ROOT / "backup/PAUSED").exists() and bool(may_fill(gaps, state))).lower())
+        return
     s, queue = load("backup/settings.json"), load("backup/make_queue.json")
     now = D.datetime.now(SAST)
     booked = booked_posts(queue) + backup_posts()

@@ -12,7 +12,7 @@ import buffer_post as B
 import planner as P
 
 
-def problems(now, mode, paused, expected, live, waiting, errors, make_end, runs, last_commit, s):
+def problems(now, mode, paused, expected, live, waiting, errors, make_end, runs, last_commit, s, quiet=True):
     """Plain function, so that it can be tested. expected: times that should have had a post."""
     bad = []
     missed = [t for t in expected if not any(abs((x - t).total_seconds()) < 3000 for x in live)]
@@ -27,7 +27,7 @@ def problems(now, mode, paused, expected, live, waiting, errors, make_end, runs,
         bad.append(f"Make only has posts until {make_end:%d %b %Y}.")
     if paused:
         bad.append("The backup is paused: " + paused)
-    if mode == "live" and not paused:
+    if mode == "live" and not paused and quiet:      # while Claude works, Claude looks after the times
         for n in (1, 2):
             day = now.date() + D.timedelta(days=n)
             have = sum(t.date() == day for t in waiting)
@@ -59,7 +59,7 @@ def main():
                          capture_output=True, text=True).stdout.split()
     last = D.datetime.fromisoformat(subprocess.run(["git", "log", "-1", "--format=%cI"], cwd=P.ROOT, capture_output=True, text=True).stdout.strip())
     bad = note + problems(now, s["mode"], pause.read_text() if pause.exists() else "", due if live is not None else [], live or [],
-                          [t for t in times if t > now], errors, max(b["at"] for b in booked), out, last, s)
+                          [t for t in times if t > now], errors, max(b["at"] for b in booked), out, last, s, P.quiet(now, P.claude_saves()[0], s))
     print("\n".join("- " + b for b in bad))
     sys.exit(0)
 

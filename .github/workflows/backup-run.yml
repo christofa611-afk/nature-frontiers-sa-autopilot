@@ -1,6 +1,6 @@
 name: Backup maker
 
-# The GitHub backup (owner, 1 January 2027). Timed runs do nothing until backup/settings.json says "live".
+# The GitHub backup (owner, 1 January 2027). Timed runs only post when Claude was silent for 24 hours.
 # practice: one video, nothing leaves GitHub. draft: saved in Buffer as a draft, never posted by itself.
 
 on:
@@ -43,11 +43,13 @@ jobs:
       - name: Is there anything to do?
         id: go
         run: |
-          python - <<'PY' >> "$GITHUB_OUTPUT"
-          import json, os
-          live = json.load(open("backup/settings.json"))["mode"] == "live" and not os.path.exists("backup/PAUSED")
-          print("go=" + str(os.environ["MODE"] != "live" or live).lower())
-          PY
+          if [ "$MODE" = live ]; then
+            go=$(python backup/planner.py --go 2> why.txt)      # true only when Claude was silent for 24 hours
+            tee -a "$GITHUB_STEP_SUMMARY" < why.txt
+          else
+            go=true
+          fi
+          echo "go=$go" >> "$GITHUB_OUTPUT"
       - name: Install tools (ffmpeg, Kokoro voice, Piper fallback)
         if: steps.go.outputs.go == 'true'
         run: |

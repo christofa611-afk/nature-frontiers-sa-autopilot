@@ -29,6 +29,9 @@ class Health(unittest.TestCase):
     def test_all_well(self):
         self.assertEqual(self.bad(), [])
 
+    def test_no_warning_about_empty_times_while_claude_works(self):
+        self.assertEqual(self.bad(waiting=[], quiet=False), [])
+
     def test_each_problem_is_seen(self):
         for kw in (dict(live=[]), dict(errors=["token"]), dict(make_end=T("2027-01-25T17:00")), dict(paused="x"), dict(waiting=[]),
                    dict(runs=["failure"] * 3), dict(last_commit=T("2026-12-20T00:00"))):

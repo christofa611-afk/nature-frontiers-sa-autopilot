@@ -158,8 +158,11 @@ class Live(unittest.TestCase):
     def test_full_buffer_stops(self):
         self.assertEqual(self.go(waiting=[{"dueAt": "2027-02-20T10:10:00Z", "text": "x"}] * 10), [])
 
-    def test_old_copy_blocks(self):
-        self.assertEqual(self.go(copied="2027-01-18T08:00:00+02:00"), [])
+    def test_old_copy_leaves_17_00_alone(self):
+        self.assertEqual(self.go(copied="2027-01-18T08:00:00+02:00"), ["20 12:10", "20 21:50", "21 12:10"])
+
+    def test_sleeps_while_claude_works(self):
+        self.assertEqual(self.go(plan="2027-01-19T09:00"), [])
 
     def test_bad_video_is_never_booked(self):
         self.assertEqual(self.go(bad=["logo"]), [])

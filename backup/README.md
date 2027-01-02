@@ -4,7 +4,9 @@ Keeps the Facebook page Nature Frontiers SA at 3 posts a day (12:10, 17:00 and 2
 also when Claude is away. The owner asked for it on 1 January 2027. Nothing else in this project uses this
 folder. Deleting it and the four `.github/workflows/backup*.yml` files removes the backup completely.
 
-**On or off:** in `settings.json`, `"mode": "practice"` means off and `"mode": "live"` means on.
+**On or off:** in `settings.json`, `"mode": "practice"` means off and `"mode": "live"` means on standby:
+it sleeps while Claude works, and takes over when Claude has saved nothing here for 24 hours (owner, 2 January 2027).
+When Claude saves something again, it goes back to sleep.
 If a file called `PAUSED` is here, the backup has stopped itself; the file says why.
 
 ## What happens, in plain words
@@ -19,7 +21,7 @@ If a file called `PAUSED` is here, the backup has stopped itself; the file says 
 It can only become stricter by itself: ban a phrase or pause. It can never loosen a rule.
 
 ## For Claude
-- `make_queue.json` is a copy of the Make list; GitHub cannot look inside Make's Free plan. After adding rows in Make, run `python backup/refresh_queue.py` with the saved pages of the list, and push. With an old copy the backup waits; after 48 quiet hours it fills only 12:10 and 21:50.
+- `make_queue.json` is a copy of the Make list; GitHub cannot look inside Make's Free plan. After adding rows in Make, run `python backup/refresh_queue.py` with the saved pages of the list, and push. With an old copy the backup fills only 12:10 and 21:50.
 - `log.json` holds the posts the backup booked. Treat those times as taken.
 - Test: `python -m unittest discover -s backup/tests`
 
