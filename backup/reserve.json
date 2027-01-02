@@ -2737,29 +2737,29 @@
      "start": 5
     },
     {
-     "say": "And many ants have not one, but two stomachs.",
-     "text": "TWO STOMACHS",
+     "say": "Many ants have an extra stomach, just for sharing.",
+     "text": "THE SHARING STOMACH",
      "start": 10
     },
     {
-     "say": "One is for themselves. One is for sharing.",
-     "text": "THE SHARING STOMACH",
+     "say": "They fill it up here and walk home with it.",
+     "text": "FILL IT UP",
      "start": 15
     },
     {
-     "say": "Back home, they pass the drink on, mouth to mouth.",
+     "say": "There, they pass the drink on, mouth to mouth.",
      "text": "DRINKS TO GO",
      "start": 20
     }
    ],
    "card": null,
-   "caption": "How do ants carry water home? Many ants have a second stomach that's only for sharing. They fill it, walk home, and pass the drink on to their sisters mouth to mouth.\n\nWho always brings you something to drink?",
+   "caption": "How do ants carry water home? Many ants have an extra stomach, called the crop or social stomach, that's mostly for sharing. They fill it, walk home, and pass the drink on to their sisters mouth to mouth.\n\nWho always brings you something to drink?",
    "field_note": "The ants stand side by side around the drop.",
    "hashtags": [
     "Ants",
     "TinyWildlife"
    ],
-   "comment": "Many ants have a second stomach for carrying food and drink home to share."
+   "comment": "Many ants carry food and drink home in an extra stomach and share it with the others."
   },
   "pixabay:172451": {
    "title": "How A Butterfly Tastes With Its Feet",
@@ -4852,7 +4852,7 @@
      "start": 0
     },
     {
-     "say": "Nearly three metres, and sometimes more.",
+     "say": "Nearly three metres from tip to tip.",
      "text": "ALMOST 3 METRES",
      "start": 3
     },
