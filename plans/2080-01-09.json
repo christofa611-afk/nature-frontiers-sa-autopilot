@@ -1,0 +1,325 @@
+{
+ "date": "2080-01-09",
+ "posts": [
+  {
+   "code": "R1",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "Do Not Watch Only the Nearest Lion",
+   "music": "tension",
+   "beats": [
+    {
+     "query": "",
+     "pixabay_id": 199221,
+     "start": 10,
+     "move": "none",
+     "text": "THERE ARE MORE",
+     "say": "Never watch only the nearest lion."
+    },
+    {
+     "query": "",
+     "pixabay_id": 199221,
+     "start": 5,
+     "move": "none",
+     "text": "WHERE IS THE OTHER?",
+     "say": "Because where is the second one going?"
+    },
+    {
+     "query": "",
+     "pixabay_id": 199221,
+     "start": 9,
+     "move": "none",
+     "text": "WINGS AND CENTRES",
+     "say": "Some lionesses circle wide around the prey. Others lie low and wait."
+    },
+    {
+     "query": "",
+     "pixabay_id": 199221,
+     "start": 11,
+     "move": "none",
+     "text": "A REGULAR PLACE",
+     "say": "In Etosha, scientists found that each lioness has her own position.",
+     "card": {
+      "big": "486 hunts",
+      "small": "studied in Etosha, Namibia"
+     }
+    },
+    {
+     "query": "",
+     "pixabay_id": 199221,
+     "start": 6,
+     "move": "none",
+     "text": "LIKE A REAL TEAM",
+     "say": "Hunts went better when most of them played their usual place."
+    },
+    {
+     "query": "",
+     "pixabay_id": 199221,
+     "start": 10.5,
+     "move": "none",
+     "text": "COUNT THEM AGAIN",
+     "say": "So if you see one lioness, ask where the others are.",
+     "loop": true
+    }
+   ],
+   "caption": "How do lionesses hunt together? A little like a sports team, with positions.\n\nIn Etosha National Park in Namibia, a scientist studied 486 group hunts. Some lionesses, called wings, walked in a wide circle around the prey. Others, called centres, waited in front. The same lioness usually took the same place again and again, and hunts were more likely to work when most of them were in their favourite positions. These lionesses are only walking together here, but it is easy to see why one is never the whole story.\n\nWhich position would you play?\n\n#Lioness #LionPride #Teamwork #AfricanWildlife",
+   "first_comment": "On a guided drive in the Sabi Sands you can often watch a whole pride on the move. Affiliate link: safari.com/sabi-sand?a=GM26"
+  },
+  {
+   "code": "R2",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "One Ear Against the Bats",
+   "music": "tension",
+   "beats": [
+    {
+     "query": "",
+     "pixabay_id": 91706,
+     "start": 1,
+     "move": "none",
+     "text": "LISTEN FOR WINGS",
+     "say": "This hunter is hunted in the dark."
+    },
+    {
+     "query": "",
+     "pixabay_id": 303275,
+     "start": 1,
+     "move": "none",
+     "text": "WHAT EATS A MANTIS?",
+     "say": "So what could possibly scare a praying mantis?"
+    },
+    {
+     "query": "",
+     "pixabay_id": 91706,
+     "start": 2,
+     "move": "none",
+     "text": "BATS DO",
+     "say": "Bats find flying insects with sounds too high for us to hear."
+    },
+    {
+     "query": "",
+     "pixabay_id": 303275,
+     "start": 2.5,
+     "move": "none",
+     "text": "THE HIDDEN EAR",
+     "say": "But many mantises can hear them, with one ear on the chest.",
+     "card": {
+      "big": "One ear",
+      "small": "in the middle of the chest"
+     }
+    },
+    {
+     "query": "",
+     "pixabay_id": 91706,
+     "start": 3,
+     "move": "none",
+     "text": "THE POWER DIVE",
+     "say": "When the bat gets close, a flying mantis suddenly dives down."
+    },
+    {
+     "query": "",
+     "pixabay_id": 303275,
+     "start": 1.5,
+     "move": "none",
+     "text": "STILL HERE",
+     "say": "In tests, the dive worked about eight times out of ten.",
+     "loop": true
+    }
+   ],
+   "caption": "Can a praying mantis hear? Many can, with a single ear in a very strange place.\n\nThe ear sits in the middle of the chest, between the legs. It does not pick up voices or birdsong very well. It is tuned to very high sounds, the kind that hunting bats make. When a flying mantis hears a bat coming close, it drops into a fast, twisting dive. In one set of tests the dive saved the insect about 80 percent of the time. In this clip the mantis is safely on a ledge, with nothing to dodge.\n\nWhere would you least expect to find an ear?\n\n#PrayingMantis #InsectFacts #Bats #NatureFacts",
+   "first_comment": "Bats and insects come out around the lodges of Londolozi when the sun goes down. Affiliate link: safari.com/safaris/4-day-londolozi-varty-camp-fly-in-safari?a=GM26"
+  },
+  {
+   "code": "R3",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "She Eats Her House Before Breakfast",
+   "music": "wonder",
+   "beats": [
+    {
+     "query": "",
+     "pixabay_id": 19666,
+     "start": 1,
+     "move": "none",
+     "text": "NOTHING IS WASTED",
+     "say": "This spider may eat its own house."
+    },
+    {
+     "query": "",
+     "pixabay_id": 19666,
+     "start": 3,
+     "move": "none",
+     "text": "BUT WHY?",
+     "say": "Who would eat a home that took so much work?"
+    },
+    {
+     "query": "",
+     "pixabay_id": 19666,
+     "start": 2,
+     "move": "none",
+     "text": "OLD WEB, BAD WEB",
+     "say": "Wind, rain and dust make a web less sticky, so it catches less.",
+     "card": {
+      "big": "20 metres",
+      "small": "of silk can go into one round web"
+     }
+    },
+    {
+     "query": "",
+     "pixabay_id": 19666,
+     "start": 4,
+     "move": "none",
+     "text": "DINNER IS SILK",
+     "say": "So many web builders roll up the old silk and eat it."
+    },
+    {
+     "query": "",
+     "pixabay_id": 19666,
+     "start": 1.5,
+     "move": "none",
+     "text": "FROM OLD TO NEW",
+     "say": "The body breaks it down, and uses it to make fresh silk."
+    },
+    {
+     "query": "",
+     "pixabay_id": 19666,
+     "start": 2.5,
+     "move": "none",
+     "text": "READY TO REBUILD",
+     "say": "Old house in, new house out. Would you move in?",
+     "loop": true
+    }
+   ],
+   "caption": "Why do some spiders eat their own webs? Because silk is too valuable to throw away.\n\nSpiders that build round webs often make a new one every night. Wind, rain, pollen and dust slowly spoil the old one. Making silk costs a lot of protein, so many of these spiders eat the old threads first. Their bodies can use the building blocks again for the next web. This spider is hanging under its web with its long legs spread, feeling for movement.\n\nHave you ever seen a perfect web gone the next morning?\n\n#Spider #SpiderWeb #NatureFacts #SmallWonders",
+   "first_comment": "After a misty morning in Kruger National Park, the bush can be full of shining webs. Affiliate link: safari.com/kruger-national-park?a=GM26"
+  },
+  {
+   "code": "R4",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "The Secret Walk Nobody Knew About",
+   "music": "journey",
+   "beats": [
+    {
+     "query": "",
+     "pixabay_id": 210876,
+     "start": 13,
+     "move": "none",
+     "text": "IT TOOK COLLARS",
+     "say": "Zebras were keeping a very big secret."
+    },
+    {
+     "query": "",
+     "pixabay_id": 213835,
+     "start": 2,
+     "move": "none",
+     "text": "WHERE DO THEY GO?",
+     "say": "Every year whole herds left the river. Where did they go?"
+    },
+    {
+     "query": "",
+     "pixabay_id": 213835,
+     "start": 8,
+     "move": "none",
+     "text": "EIGHT ZEBRAS TOLD US",
+     "say": "Scientists put tracking collars on eight zebras, and followed the signal."
+    },
+    {
+     "query": "",
+     "pixabay_id": 213835,
+     "start": 14,
+     "move": "none",
+     "text": "ACROSS BOTSWANA",
+     "say": "They walked from the Chobe River almost straight to Nxai Pan.",
+     "card": {
+      "big": "500 km",
+      "small": "there and back again"
+     }
+    },
+    {
+     "query": "",
+     "pixabay_id": 210876,
+     "start": 15,
+     "move": "none",
+     "text": "THE LONGEST ONE",
+     "say": "It is one of the longest land journeys of any African animal."
+    },
+    {
+     "query": "",
+     "pixabay_id": 213835,
+     "start": 18,
+     "move": "none",
+     "text": "THEN HOME AGAIN",
+     "say": "And when the pans dry up, they turn and walk all the way back.",
+     "loop": true
+    }
+   ],
+   "caption": "How far do zebras migrate? In one part of southern Africa, about 500 kilometres there and back.\n\nIn a study published in 2014, scientists followed eight zebras with satellite collars. The zebras left the Chobe River on the border of Namibia and Botswana when the rains came. In two to three weeks they reached Nxai Pan, about 250 kilometres away in a straight line. They stayed for some ten weeks and then walked back. The zebras in this video are not the ones from the study, but they show how well a herd moves together.\n\nCould you find your way over 250 kilometres without a map?\n\n#Zebra #AnimalMigration #Botswana #AfricanWildlife",
+   "first_comment": "Zebras also take part in the famous migration across the Serengeti. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+  },
+  {
+   "code": "R5",
+   "type": "reel",
+   "slot": "17:00",
+   "title": "Those Cubs Are Not Lost",
+   "music": "warm",
+   "beats": [
+    {
+     "query": "",
+     "pixabay_id": 218645,
+     "start": 8.5,
+     "move": "none",
+     "text": "WALK AWAY SLOWLY",
+     "say": "These young lions are not lost. Leave them."
+    },
+    {
+     "query": "",
+     "pixabay_id": 218645,
+     "start": 10,
+     "move": "none",
+     "text": "THEN WHERE IS MUM?",
+     "say": "So where is their mother, and why did she go?"
+    },
+    {
+     "query": "",
+     "pixabay_id": 218645,
+     "start": 1,
+     "move": "none",
+     "text": "WAITING FOR FOOD",
+     "say": "She is probably out hunting. Cubs can wait for many hours.",
+     "card": {
+      "big": "Many hours",
+      "small": "cubs may wait alone while mum hunts"
+     }
+    },
+    {
+     "query": "",
+     "pixabay_id": 218645,
+     "start": 3,
+     "move": "none",
+     "text": "SLEEP IS THE PLAN",
+     "say": "Lying low and sleeping is the best thing they can do."
+    },
+    {
+     "query": "",
+     "pixabay_id": 218645,
+     "start": 9,
+     "move": "none",
+     "text": "ONE SOFT CALL",
+     "say": "When she comes back, one soft call brings them running."
+    },
+    {
+     "query": "",
+     "pixabay_id": 218645,
+     "start": 11,
+     "move": "none",
+     "text": "SHE MAY BE CLOSE",
+     "say": "So never go near. She may be much closer than you think.",
+     "loop": true
+    }
+   ],
+   "caption": "Do lion mothers leave their cubs alone? Yes, often for many hours, because somebody has to hunt.\n\nCubs that are too young to hunt stay behind in the shade, lie low and sleep. When the mother returns, she calls softly and they come out to meet her. This video was filmed in Etosha National Park in Namibia. Young animals alone in the wild usually do not need our help, and a lion mother can be very close by. Stay in the car, keep your distance and tell a ranger if you are worried.\n\nHave you ever seen a young animal waiting for its mother?\n\n#LionCubs #Etosha #SafariSafety #AfricanWildlife",
+   "first_comment": "Singita guides know how to watch lion cubs without disturbing the mother. Affiliate link: safari.com/singita-boulders?a=GM26"
+  }
+ ]
+}
