@@ -19,7 +19,7 @@ import planner as P
 import rules
 
 OUT = Path("backup_out")
-TRIES = 4
+TRIES = 6
 SERIES = {"Standoff": "animals warning or facing each other", "BuiltToSurvive": "a body part or skill that keeps an animal alive",
           "AnimalFamilies": "mothers, young and groups", "WildMyths": "a common belief that is wrong"}
 
@@ -68,7 +68,8 @@ A wildlife page has this footage: {clip['shows']}.
 Choose ONE surprising idea from the SOURCE that suits this footage, would make a friend say "really?", and is not about hunting by people,
 disease, mating, blood, wounds or captivity. Plain size or colour is not surprising unless it solves a puzzle. Then list 6 to 8 facts that together explain that one idea.
 The idea must be about what people can SEE in this footage: this animal's visible body, or what it is doing there. Leave out every
-fact about a scene that is not shown (if it only eats or stands, nothing about fights, chases, charges, hunts, births or journeys).
+fact about a body part that the footage description does not name, or that may be missing or hidden (a seasonal growth, the underside of
+a foot, the inside of the body), and about a scene that is not shown (if it only eats or stands, nothing about fights, chases, charges, hunts, births or journeys).
 Ideas already used, do not choose them again: {json.dumps(used)}
 Return JSON: {{"idea": "one sentence", "facts": [{{"fact": "in very simple English, not stronger than the source",
 "quote": "the exact words from the SOURCE that say so, copied character for character, 6 to 40 words"}}]}}"""
@@ -147,7 +148,8 @@ Return JSON:
  "card": {{"part": 3 or 4, "big": "a number or word, at most 10 characters", "small": "at most 8 words"}},
  "caption": "...", "hashtags": ["two hashtags about the animal"], "comment": "..."}}
 
-- The card shows the same fact that the voice tells in that same part, never another one.
+- The card repeats the voice of that same part, never another fact: "big" is the strongest word or number the voice says there,
+  "small" is 3 to 8 words the voice says there. Use no word on the card that the voice does not say in that part.
 - Part 1 "say": 4 to 9 words. Parts 2 to 5: 7 to 13 words each. Count them.
 - Words and picture must match. Never describe an action scene that the video does not show, not even as a general fact.
 - "text": 2 to 4 words about the same thing the voice says in that part, adding a second thought, not repeating it.
@@ -205,11 +207,24 @@ def assemble(d, pin, clip, at, link):
             "comment_sentence": d["comment"].strip(), "first_comment": f"{d['comment'].strip()} Affiliate link: {link}"}
 
 
+SMALL = set("a an the of in on at to by for and or its it is are be this that they them their his her with from as up".split())
+
+
+def card_strays(beat):
+    """Words on the card that the voice does not say in the same part (plain code, so the AI cannot be wrong about it)."""
+    said = plain(beat["say"]).split()
+    card = plain(f"{beat['card']['big']} {beat['card']['small']}").split()
+    return [w for w in card if w not in SMALL and not w.isdigit() and not any(w == v or (len(w) > 3 and w.rstrip("s") == v.rstrip("s")) for v in said)]
+
+
 def judge(post, clip, key, source, links, history, same_day):
     """-> list of problems. Empty means every check passed."""
     message = post["caption"] + "\n\nAI disclosure: the narration is an AI voice. Footage: real wildlife video by PRACTICE via Pixabay."
     problems = rules.check(post, message, {key}, P.beat_key, links, history, same_day)
     problems += [f"part {i}: start must be one of {clip['starts']}" for i, b in enumerate(post["beats"], 1) if b["start"] not in clip["starts"]]
+    for i, b in enumerate(post["beats"], 1):
+        if b.get("card") and card_strays(b):
+            problems.append(f"part {i}: the card says {', '.join(card_strays(b))}, but the voice of part {i} is '{b['say']}'. Use only its words on the card")
     if problems:
         return problems
     try:
@@ -221,7 +236,8 @@ def judge(post, clip, key, source, links, history, same_day):
                 problems.append(f"not in the source: {x['claim']}")
             elif x["about"] != "video" and not proved(x.get("quote"), source):
                 problems.append(f"could not prove from the source: {x['claim']}")
-        problems += [f"not visible: {x}" for x in c.get("picture_problems", [])]
+        problems += [f"not visible: {x}" for x in c.get("picture_problems", [])
+                     if not re.fullmatch(r"card does not match part \d\.?", str(x).strip())]   # proved above by code
         problems += [f"tone: {x}" for x in c.get("tone_problems", [])]
         post["claims"] = c["claims"]
     except gemini.Unavailable as e:
