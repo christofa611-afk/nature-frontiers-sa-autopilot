@@ -15,7 +15,7 @@ CLIP = {"animal": "springbok", "starts": [1, 2, 3, 4], "shows": "two rams pushin
 ANSWER = {"title": GOOD["title"], "series": "Standoff", "music": "tension", "comment": "Springbok live on the dry open plains of southern Africa.",
           "caption": GOOD["caption"].split("\n\n#")[0], "hashtags": ["#Springbok", "African Wildlife"],
           "parts": [{k: b[k] for k in ("say", "text", "start")} for b in GOOD["beats"]],
-          "card": {"part": 3, "big": "GROUND", "small": "holds each patch of ground"}}
+          "card": {"part": 3, "big": "GROUND", "small": "a ram with good ground"}}
 QUOTE = "Rams with good territories attract more females"
 IDEA = {"idea": "x", "facts": [{"fact": "x", "quote": QUOTE}] * 4}
 CLAIM = {"claim": "x", "about": "animal", "verdict": "true", "quote": QUOTE}
@@ -50,6 +50,9 @@ class Writer(unittest.TestCase):
         late = copy.deepcopy(ANSWER)
         late["parts"][0]["start"] = 99
         self.assertIsNone(self.run_it(answer=late))
+
+    def test_card_with_other_words_means_no_post(self):
+        self.assertIsNone(self.run_it(answer=dict(ANSWER, card={"part": 3, "big": "GROUND", "small": "holds each patch of ground"})))
 
     def test_no_gemini_means_no_post(self):
         with mock.patch.object(W.gemini, "ask", side_effect=W.gemini.Unavailable("busy")):
