@@ -26,7 +26,8 @@ EACH = 7
 
 def ask(**q):
     q = {"key": os.environ["PIXABAY_API_KEY"], "safesearch": "true", "per_page": 30, **q}
-    with urllib.request.urlopen("https://pixabay.com/api/videos/?" + urllib.parse.urlencode(q), timeout=60) as r:
+    req = urllib.request.Request("https://pixabay.com/api/videos/?" + urllib.parse.urlencode(q), headers={"User-Agent": "nature-frontiers-backup/1"})
+    with urllib.request.urlopen(req, timeout=60) as r:
         return json.load(r)["hits"]
 
 
@@ -40,7 +41,7 @@ def main():
         try:
             hits = ask(id=q.split(":")[1]) if q.startswith("pixabay:") else ask(q=q)
         except Exception as e:
-            print("SEARCH FAILED", q, type(e).__name__)
+            print("SEARCH FAILED", q, type(e).__name__, getattr(e, "code", ""))
             continue
         n = 0
         for v in hits:
