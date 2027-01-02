@@ -1422,8 +1422,8 @@
      "start": 0
     },
     {
-     "say": "So it's worth nothing to you or me.",
-     "text": "ONLY A RHINO NEEDS IT",
+     "say": "So it's no more magic than a fingernail.",
+     "text": "NO MAGIC INSIDE",
      "start": 8
     },
     {
@@ -1794,52 +1794,12 @@
    ],
    "card": null,
    "caption": "How does a sea otter stay warm? It has no thick fat like a whale or a seal. It has fur instead, the thickest of any animal. Air trapped in the fur keeps the cold water away from the skin, so an otter must keep its coat very clean.\n\nWould you swim there without a wetsuit?",
-   "field_note": "It floats on its back, far from the shore.",
+   "field_note": "It floats on its back and hardly moves.",
    "hashtags": [
     "SeaOtter",
     "OceanLife"
    ],
    "comment": "The sea otter has the thickest fur of any animal."
-  },
-  "pixabay:65302": {
-   "title": "The Snake That Plays Dead",
-   "series": "BuiltToSurvive",
-   "music": "tension",
-   "parts": [
-    {
-     "say": "What does a grass snake do when it's scared?",
-     "text": "THE BEST ACTOR",
-     "start": 0
-    },
-    {
-     "say": "It may roll over and play dead.",
-     "text": "DRAMA TIME",
-     "start": 1
-    },
-    {
-     "say": "The mouth hangs open, and the tongue falls out.",
-     "text": "EVEN THE TONGUE",
-     "start": 2
-    },
-    {
-     "say": "It can also make a terrible smell.",
-     "text": "THE SMELL OF SAFETY",
-     "start": 0
-    },
-    {
-     "say": "Here it has an easier plan. It just swims away.",
-     "text": "PLAN B: SWIM",
-     "start": 1
-    }
-   ],
-   "card": null,
-   "caption": "Do snakes play dead? Some do. A frightened grass snake may roll onto its back with its mouth open and its tongue out, and give off a bad smell. It lives in Europe and is a very good swimmer. Always leave any snake alone, wherever you are.\n\nWould you fall for that trick?",
-   "field_note": "Only the head stays above the dark water.",
-   "hashtags": [
-    "GrassSnake",
-    "Reptiles"
-   ],
-   "comment": "A frightened grass snake may pretend to be dead, with its mouth open and its tongue out."
   },
   "pixabay:289882": {
    "title": "Why Seals Lie Like A Banana",
@@ -1914,7 +1874,7 @@
    ],
    "card": null,
    "caption": "Why don't spiders get stuck in their webs? Some threads have no glue, and the spider knows where to walk. Where there is glue, it steps carefully on the tips of its legs, and tiny hairs help it to let go.\n\nDo you let spiders stay in your house?",
-   "field_note": "The long legs feel the threads one at a time.",
+   "field_note": "The spider hangs upside down under its web.",
    "hashtags": [
     "Spider",
     "TinyWildlife"
@@ -1954,7 +1914,7 @@
    ],
    "card": null,
    "caption": "Why do fox tracks make a straight line? When a red fox trots, it often puts its back feet into the prints of its front feet. It's a quiet way to travel, and it saves energy.\n\nHave you ever followed animal tracks?",
-   "field_note": "Both ears point straight ahead the whole time.",
+   "field_note": "The fox keeps its eyes ahead while it walks.",
    "hashtags": [
     "RedFox",
     "Wildlife"
@@ -2034,7 +1994,7 @@
    ],
    "card": null,
    "caption": "How does a heron get fish slime off its feathers? It makes its own powder. Special feathers on its body crumble into dust, and the heron rubs it in to soak up the slime. Then it combs itself with a claw that has small teeth.\n\nHow long do you need in the bathroom?",
-   "field_note": "The long beak reaches right under the wing.",
+   "field_note": "It bends its long neck to reach its feathers.",
    "hashtags": [
     "GreyHeron",
     "Birds"
@@ -2080,46 +2040,6 @@
     "TinyWildlife"
    ],
    "comment": "Tree frogs have soft, wet toe pads that grip smooth leaves."
-  },
-  "pixabay:249461": {
-   "title": "Why Impala Jump In All Directions",
-   "series": "Standoff",
-   "music": "tension",
-   "parts": [
-    {
-     "say": "What do impala do when danger comes?",
-     "text": "WAIT FOR IT",
-     "start": 1
-    },
-    {
-     "say": "They jump. Up, left, right, all at once.",
-     "text": "EVERYWHERE AT ONCE",
-     "start": 3
-    },
-    {
-     "say": "A big cat can't decide which one to follow.",
-     "text": "WHICH ONE?",
-     "start": 4
-    },
-    {
-     "say": "One jump can cover up to ten metres.",
-     "text": "TEN METRES",
-     "start": 1
-    },
-    {
-     "say": "For now it's quiet, but those ears never rest.",
-     "text": "EARS ON DUTY",
-     "start": 3
-    }
-   ],
-   "card": null,
-   "caption": "Why do impala jump in all directions? It confuses whatever is chasing them. When a whole herd leaps at once, it's hard to follow just one. One jump can cover as much as ten metres.\n\nHave you ever seen a herd explode like that?",
-   "field_note": "Zebras feed close by, so there are more eyes to watch.",
-   "hashtags": [
-    "Impala",
-    "AfricanWildlife"
-   ],
-   "comment": "An impala can cover up to ten metres in one jump."
   },
   "wm:File:American White Pelicans (27114572567).webm": {
    "title": "What A Pelican Really Keeps In Its Beak",
