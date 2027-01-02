@@ -1,5 +1,5 @@
 {
- "_about": "Clips the backup may use. Claude looked at each one in the tall cut with the word bar drawn on it (1 January 2027, backup/screen.py). 'starts' are the only seconds a part may begin at. 'words': \"low\" puts the words below the middle, because the face is near the top. 'wiki' is the page facts must come from.",
+ "_about": "Clips the backup may use. Claude looked at each one in the tall cut with the word bar drawn on it (1 January 2027, backup/screen.py). 'starts' are the only seconds a part may begin at. 'words': \"low\" puts the words below the middle, because the face is near the top. 'wiki' is the page facts must come from. On 2 January 2027 Claude looked at 166 more clips and added 34; Pixabay itself marks none of them as AI-made.",
  "clips": {
   "pixabay:388016": {
    "animal": "hippo",
@@ -624,6 +624,404 @@
    ],
    "shows": "group preening, centred",
    "africa": false
+  },
+  "pixabay:319746": {
+   "animal": "cheetah",
+   "africa": true,
+   "wiki": "Cheetah",
+   "starts": [
+    1,
+    2
+   ],
+   "shows": "a cheetah family sitting in the shade under a thorn tree, then the biggest one stands up",
+   "words": "low"
+  },
+  "pixabay:287504": {
+   "animal": "cheetah",
+   "africa": true,
+   "wiki": "Cheetah",
+   "starts": [
+    0,
+    2,
+    5,
+    8
+   ],
+   "shows": "three cheetahs standing under a tree beside water, looking out over green grass",
+   "words": "low"
+  },
+  "pixabay:264361": {
+   "animal": "leopard",
+   "africa": true,
+   "wiki": "Leopard",
+   "starts": [
+    0
+   ],
+   "shows": "a leopard sitting against a tree trunk, mouth open, licking its nose",
+   "words": "low"
+  },
+  "pixabay:258878": {
+   "animal": "warthog",
+   "africa": true,
+   "wiki": "Common warthog",
+   "starts": [
+    2,
+    4,
+    6,
+    8,
+    11
+   ],
+   "shows": "a warthog feeding with its snout down in long green grass, short tusks visible",
+   "words": "low"
+  },
+  "pixabay:127478": {
+   "animal": "African buffalo",
+   "africa": true,
+   "wiki": "African buffalo",
+   "starts": [
+    0,
+    5,
+    10,
+    15,
+    20
+   ],
+   "shows": "one Cape buffalo standing still, big curved horns, looking towards the camera"
+  },
+  "pixabay:209992": {
+   "animal": "rhino",
+   "africa": true,
+   "wiki": "White rhinoceros",
+   "starts": [
+    0,
+    8
+   ],
+   "shows": "a dark rhino grazing in pale grass, the long front horn clear at the start"
+  },
+  "pixabay:306209": {
+   "animal": "rhino",
+   "africa": true,
+   "wiki": "White rhinoceros",
+   "starts": [
+    7.5,
+    8
+   ],
+   "shows": "a white rhino turning its head to the camera while grazing, two horns and both ears clear"
+  },
+  "pixabay:258584": {
+   "animal": "spotted hyena",
+   "africa": true,
+   "wiki": "Spotted hyena",
+   "starts": [
+    0,
+    1,
+    6,
+    8,
+    11
+   ],
+   "shows": "a spotted hyena walking over stony ground, high shoulders and sloping back clear"
+  },
+  "pixabay:127476": {
+   "animal": "baboon",
+   "africa": true,
+   "wiki": "Yellow baboon",
+   "starts": [
+    8,
+    10,
+    13
+   ],
+   "shows": "a baboon mother sitting on red ground, her baby climbs back into her lap",
+   "words": "low"
+  },
+  "pixabay:304021": {
+   "animal": "flamingo",
+   "africa": true,
+   "wiki": "Greater flamingo",
+   "starts": [
+    5,
+    8,
+    11,
+    14
+   ],
+   "shows": "greater flamingos walking and swimming in dark water in golden light"
+  },
+  "pixabay:80027": {
+   "animal": "vulture",
+   "africa": true,
+   "wiki": "Old World vulture",
+   "starts": [
+    0,
+    2,
+    4
+   ],
+   "shows": "a vulture standing in a thorn tree, bare neck and hooked beak clear, turning its head",
+   "words": "low"
+  },
+  "pixabay:258874": {
+   "animal": "kudu",
+   "africa": true,
+   "wiki": "Greater kudu",
+   "starts": [
+    1,
+    3,
+    10,
+    14
+   ],
+   "shows": "a male kudu with long spiral horns stretching up to eat leaves from a tree",
+   "words": "low"
+  },
+  "pixabay:81697": {
+   "animal": "gemsbok",
+   "africa": true,
+   "wiki": "Gemsbok",
+   "starts": [
+    0,
+    2,
+    4,
+    5
+   ],
+   "shows": "a gemsbok standing side-on, long straight horns and black and white face clear"
+  },
+  "pixabay:218968": {
+   "animal": "gemsbok",
+   "africa": true,
+   "wiki": "Gemsbok",
+   "starts": [
+    1,
+    3
+   ],
+   "shows": "a gemsbok walking behind green bushes, long horns above the leaves",
+   "words": "low"
+  },
+  "pixabay:50526": {
+   "animal": "red-billed hornbill",
+   "africa": true,
+   "wiki": "Hornbill",
+   "starts": [
+    0,
+    4,
+    8,
+    10
+   ],
+   "shows": "a red-billed hornbill on a thorny branch, moving its big red beak",
+   "words": "low"
+  },
+  "pixabay:214669": {
+   "animal": "great hornbill",
+   "africa": false,
+   "wiki": "Great hornbill",
+   "starts": [
+    0,
+    2
+   ],
+   "shows": "a great hornbill on top of a forest tree, turning its huge yellow beak"
+  },
+  "pixabay:47695": {
+   "animal": "weaver bird",
+   "africa": false,
+   "wiki": "Baya weaver",
+   "starts": [
+    0,
+    5
+   ],
+   "shows": "a small weaver bird with a yellow cap sitting on a thin green stem",
+   "words": "low"
+  },
+  "pixabay:8927": {
+   "animal": "dung beetle",
+   "africa": true,
+   "wiki": "Dung beetle",
+   "starts": [
+    0,
+    3,
+    6,
+    14,
+    18
+   ],
+   "shows": "two dung beetles with one dung ball, rolling it over stone and grass"
+  },
+  "pixabay:137574": {
+   "animal": "African penguin",
+   "africa": true,
+   "wiki": "African penguin",
+   "starts": [
+    0,
+    4
+   ],
+   "shows": "a colony of African penguins standing on a white beach beside the sea"
+  },
+  "pixabay:180676": {
+   "animal": "African penguin",
+   "africa": true,
+   "wiki": "African penguin",
+   "starts": [
+    2,
+    4,
+    7,
+    8
+   ],
+   "shows": "African penguins walking on wet sand in golden light, close up",
+   "words": "low"
+  },
+  "pixabay:81463": {
+   "animal": "African penguin",
+   "africa": true,
+   "wiki": "African penguin",
+   "starts": [
+    0,
+    2,
+    3
+   ],
+   "shows": "one African penguin standing on rocks, turning its head"
+  },
+  "pixabay:87155": {
+   "animal": "secretary bird",
+   "africa": true,
+   "wiki": "Secretarybird",
+   "starts": [
+    6,
+    8,
+    14,
+    18
+   ],
+   "shows": "close-up of a secretary bird, long black feathers behind its head, a second bird beside it",
+   "words": "low"
+  },
+  "pixabay:81165": {
+   "animal": "tortoise",
+   "africa": true,
+   "wiki": "Tortoise",
+   "starts": [
+    0,
+    3,
+    5
+   ],
+   "shows": "close-up of a tortoise's wrinkled face and scales, the eye moving"
+  },
+  "pixabay:164820": {
+   "animal": "tortoise",
+   "africa": true,
+   "wiki": "Tortoise",
+   "starts": [
+    0,
+    3,
+    5
+   ],
+   "shows": "close-up of a tortoise's head, dark eye and scaly skin in sunlight"
+  },
+  "pixabay:134765": {
+   "animal": "African elephant",
+   "africa": true,
+   "wiki": "African bush elephant",
+   "starts": [
+    0,
+    3,
+    5
+   ],
+   "shows": "young elephants walking in a line beside a wide river"
+  },
+  "pixabay:292151": {
+   "animal": "African elephant",
+   "africa": true,
+   "wiki": "African bush elephant",
+   "starts": [
+    0,
+    4,
+    8,
+    15
+   ],
+   "shows": "elephants feeding in long grass under a tree at sunset, trunks reaching down"
+  },
+  "pixabay:244242": {
+   "animal": "African elephant",
+   "africa": true,
+   "wiki": "African bush elephant",
+   "starts": [
+    0,
+    2,
+    5,
+    9
+   ],
+   "shows": "a big elephant standing close, large ear and wrinkled skin clear, a calf behind its legs",
+   "words": "low"
+  },
+  "pixabay:81812": {
+   "animal": "African elephant",
+   "africa": true,
+   "wiki": "African bush elephant",
+   "starts": [
+    0,
+    1,
+    3
+   ],
+   "shows": "three elephants close together beside green bushes, feeding"
+  },
+  "pixabay:81470": {
+   "animal": "African elephant",
+   "africa": true,
+   "wiki": "African bush elephant",
+   "starts": [
+    0,
+    2
+   ],
+   "shows": "two elephants walking away through tall green grass"
+  },
+  "pixabay:87717": {
+   "animal": "African elephant",
+   "africa": true,
+   "wiki": "African bush elephant",
+   "starts": [
+    0,
+    5,
+    10,
+    15
+   ],
+   "shows": "an elephant feeding in front, two more walking on the slope behind"
+  },
+  "pixabay:256964": {
+   "animal": "giraffe",
+   "africa": true,
+   "wiki": "Giraffe",
+   "starts": [
+    14,
+    18,
+    20
+   ],
+   "shows": "a giraffe standing on the grassland with a city skyline behind it"
+  },
+  "pixabay:81702": {
+   "animal": "giraffe",
+   "africa": true,
+   "wiki": "Giraffe",
+   "starts": [
+    0,
+    4,
+    8,
+    10
+   ],
+   "shows": "three giraffes standing together on open ground, springbok behind them",
+   "words": "low"
+  },
+  "pixabay:258883": {
+   "animal": "plains zebra",
+   "africa": true,
+   "wiki": "Plains zebra",
+   "starts": [
+    0,
+    4,
+    8,
+    14,
+    18
+   ],
+   "shows": "a zebra grazing next to wildebeest beside a dark row of trees"
+  },
+  "pixabay:249454": {
+   "animal": "lion",
+   "africa": true,
+   "wiki": "Lion",
+   "starts": [
+    3,
+    4
+   ],
+   "shows": "close-up of a lioness resting between yellow flowers, slowly turning her head"
   }
  }
 }
