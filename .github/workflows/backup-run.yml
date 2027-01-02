@@ -8,7 +8,7 @@ on:
     inputs:
       mode:
         type: choice
-        options: [practice, draft, live, screen, find]
+        options: [practice, draft, live, screen, find, flags]
         default: practice
       words:
         description: "find only: what to look for, with commas between"
@@ -73,6 +73,11 @@ jobs:
             python backup/screen.py | tee -a "$GITHUB_STEP_SUMMARY"
             gh release view backup-draft >/dev/null 2>&1 || gh release create backup-draft --prerelease --title "Backup drafts" --notes "Tests of the GitHub backup."
             gh release upload backup-draft backup_out/screen/*.jpg --clobber
+            exit 0
+          fi
+          if [ "$MODE" = flags ]; then        # does Pixabay mark these clips as AI-made?
+            IFS=, read -ra list <<< "$WORDS"
+            ONLY_FLAGS=1 python backup/find.py "${list[@]}"
             exit 0
           fi
           if [ "$MODE" = find ]; then         # new clips, for Claude to look at

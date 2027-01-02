@@ -51,6 +51,12 @@ def main():
             todo[key] = (q, v)
             n += 1
         time.sleep(1)
+    if os.environ.get("ONLY_FLAGS"):                  # only what Pixabay itself says about each clip
+        for q in sys.argv[1:]:
+            for v in ask(id=q.split(":")[1]):
+                print("FLAG", v["id"], {k: x for k, x in v.items() if "ai" in k.lower() or "gen" in k.lower() or k in ("user", "duration")}, v["tags"][:400])
+            time.sleep(1)
+        return
     for key, (q, v) in todo.items():
         with tempfile.TemporaryDirectory() as td:
             try:
