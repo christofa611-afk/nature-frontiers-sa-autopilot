@@ -4520,6 +4520,766 @@
     "BirdsOfPrey"
    ],
    "comment": "An osprey carries a fish with its head pointing forward."
+  },
+  "pixabay:12373#2": {
+   "title": "The Bird That Crossed An Ocean",
+   "series": "BuiltToSurvive",
+   "music": "journey",
+   "parts": [
+    {
+     "say": "How did this bird conquer half the world?",
+     "text": "ONE SMALL TRAVELLER",
+     "start": 0
+    },
+    {
+     "say": "Cattle egrets come from Africa, Asia and southern Europe.",
+     "text": "WHERE IT BEGAN",
+     "start": 10
+    },
+    {
+     "say": "Then some flew all the way to South America.",
+     "text": "OVER THE OCEAN",
+     "start": 14
+    },
+    {
+     "say": "From there they spread north, farm by farm.",
+     "text": "FARM BY FARM",
+     "start": 19
+    },
+    {
+     "say": "Nobody brought them. They did it on their own wings.",
+     "text": "NO TICKET NEEDED",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "How did cattle egrets reach America? They flew. Birds from Africa crossed the Atlantic in the late 1800s and then spread through South and North America, following cattle. Few birds have spread so far, so fast, without our help.\n\nHow far would you travel for a better lunch?",
+   "field_note": "The white feathers stand out against the green grass.",
+   "hashtags": [
+    "CattleEgret",
+    "AfricanBirds"
+   ],
+   "comment": "Cattle egrets reached South America from Africa on their own wings."
+  },
+  "pixabay:140241#2": {
+   "title": "Why Ants Never Get Lost",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "How do ants find their way back home?",
+     "text": "NO MAP NEEDED",
+     "start": 1
+    },
+    {
+     "say": "They leave a trail of smell on the ground.",
+     "text": "FOLLOW YOUR NOSE",
+     "start": 5
+    },
+    {
+     "say": "Ants that find food make the trail stronger.",
+     "text": "GOOD FOOD THIS WAY",
+     "start": 10
+    },
+    {
+     "say": "So more and more sisters come along.",
+     "text": "HERE THEY COME",
+     "start": 15
+    },
+    {
+     "say": "That's how one drop gets so many visitors.",
+     "text": "WORD GETS AROUND",
+     "start": 20
+    }
+   ],
+   "card": null,
+   "caption": "How do ants find food so quickly? One ant finds it and lays down a smell on the way home. Others follow the trail and make it stronger. When the food is gone, the smell fades and nobody comes any more.\n\nHave they ever found your sugar bowl?",
+   "field_note": "New ants keep arriving and look for a gap in the ring.",
+   "hashtags": [
+    "Ants",
+    "TinyWildlife"
+   ],
+   "comment": "Ants leave a trail of smell so that their sisters can find the food."
+  },
+  "pixabay:182914#2": {
+   "title": "Why A Shark Can Never Run Out Of Teeth",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "How many teeth does a shark lose?",
+     "text": "LOTS AND LOTS",
+     "start": 0
+    },
+    {
+     "say": "Many kinds lose thousands in a lifetime.",
+     "text": "THOUSANDS OF THEM",
+     "start": 4
+    },
+    {
+     "say": "New ones wait in rows behind the old ones.",
+     "text": "A ROW OF SPARES",
+     "start": 8
+    },
+    {
+     "say": "When one falls out, the next one moves up.",
+     "text": "NEXT, PLEASE",
+     "start": 14
+    },
+    {
+     "say": "No dentist needed on this reef.",
+     "text": "NO DENTIST HERE",
+     "start": 19
+    }
+   ],
+   "card": null,
+   "caption": "Do sharks run out of teeth? No. They have several rows, and new teeth keep moving forward to replace the ones that fall out. Many sharks go through thousands in their lives. That's why shark teeth are found on beaches.\n\nHave you ever found one?",
+   "field_note": "The shark swims with slow, easy strokes of its tail.",
+   "hashtags": [
+    "ReefShark",
+    "OceanLife"
+   ],
+   "comment": "Many sharks go through thousands of teeth in a lifetime."
+  },
+  "pixabay:209992#2": {
+   "title": "The Rhino's Toilet Is A Message Board",
+   "series": "BuiltToSurvive",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "How do white rhinos leave messages?",
+     "text": "YOU MAY LAUGH",
+     "start": 0
+    },
+    {
+     "say": "With dung. Many use the same place again and again.",
+     "text": "ONE BIG PILE",
+     "start": 8
+    },
+    {
+     "say": "Each rhino's dung has its own smell.",
+     "text": "WITH A NAME ON IT",
+     "start": 0
+    },
+    {
+     "say": "The smell tells the age, and if it's a male or female.",
+     "text": "NEWS FROM THE NEIGHBOURS",
+     "start": 8
+    },
+    {
+     "say": "So a dung heap is a bit like a notice board.",
+     "text": "READ ALL ABOUT IT",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "Why do rhinos use the same dung heap? It works like a notice board. White rhinos can smell who was there, whether it was male or female, and more. The places are called middens, and the boss of the area visits them often.\n\nWhat's the strangest way you ever got a message?",
+   "field_note": "The rhino is almost black against the pale grass.",
+   "hashtags": [
+    "WhiteRhino",
+    "AfricanWildlife"
+   ],
+   "comment": "White rhinos share news through the smell of their dung heaps."
+  },
+  "pixabay:215936#2": {
+   "title": "Why Young Male Lions Leave Home",
+   "series": "AnimalFamilies",
+   "music": "journey",
+   "parts": [
+    {
+     "say": "When does a young male lion leave home?",
+     "text": "TIME TO GO",
+     "start": 0
+    },
+    {
+     "say": "At about two to three years old.",
+     "text": "STILL A TEENAGER",
+     "start": 1
+    },
+    {
+     "say": "The pride won't keep him once he's big.",
+     "text": "ROOM FOR ONE KING",
+     "start": 5
+    },
+    {
+     "say": "He wanders for a few years, often with brothers.",
+     "text": "ROAD TRIP",
+     "start": 9
+    },
+    {
+     "say": "So a friend like this can mean everything.",
+     "text": "NOT ALONE",
+     "start": 1
+    }
+   ],
+   "card": null,
+   "caption": "Why do male lions leave their pride? When they're about two to three years old, the grown males chase them away. They wander, often with brothers, until they're strong enough to take over a pride of their own. Most females stay with their mothers.\n\nHow old were you when you left home?",
+   "field_note": "One lion stays on the ground while the other leans on him.",
+   "hashtags": [
+    "Lion",
+    "SouthAfrica"
+   ],
+   "comment": "Young male lions leave their pride at about two to three years old."
+  },
+  "pixabay:218968#2": {
+   "title": "How A Gemsbok Calf Stays Hidden",
+   "series": "AnimalFamilies",
+   "music": "warm",
+   "parts": [
+    {
+     "say": "Where is the baby gemsbok?",
+     "text": "CAN YOU SEE IT?",
+     "start": 1
+    },
+    {
+     "say": "You can't, and that's the idea.",
+     "text": "THAT'S THE PLAN",
+     "start": 3
+    },
+    {
+     "say": "Its mother hides it in the bushes for weeks.",
+     "text": "STAY DOWN, LITTLE ONE",
+     "start": 1
+    },
+    {
+     "say": "She feeds nearby and comes back to let it drink.",
+     "text": "BACK FOR MILK",
+     "start": 3
+    },
+    {
+     "say": "So a lone gemsbok may not be alone at all.",
+     "text": "LOOK AGAIN",
+     "start": 1
+    }
+   ],
+   "card": null,
+   "caption": "Where do gemsbok hide their calves? In thick grass or bushes. A newborn calf lies still for the first weeks while its mother feeds nearby and returns to let it drink. If you find a young antelope alone, leave it there. Its mother is probably close.\n\nDid you know that?",
+   "field_note": "Leaves cover most of the body, but not the long horns.",
+   "hashtags": [
+    "Gemsbok",
+    "AfricanWildlife"
+   ],
+   "comment": "A gemsbok mother hides her calf in the bushes for the first weeks."
+  },
+  "pixabay:221469#2": {
+   "title": "Who Does The Hunting In A Lion Family",
+   "series": "WildMyths",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "Do male lions ever hunt?",
+     "text": "LAZY? NOT QUITE",
+     "start": 0
+    },
+    {
+     "say": "The females often hunt together in the open.",
+     "text": "THE LADIES' TEAM",
+     "start": 2
+    },
+    {
+     "say": "But males hunt too, more often from thick bush.",
+     "text": "FROM THE SHADOWS",
+     "start": 6
+    },
+    {
+     "say": "They're heavy, so they're good with big animals.",
+     "text": "HEAVY HELP",
+     "start": 9
+    },
+    {
+     "say": "And then, of course, they need a long rest.",
+     "text": "JOB DONE",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "Is it true that only lionesses hunt? No. Females do much of it, often as a team. But studies show that males hunt as well, more often from thick bush, where they can hide. They also guard the pride.\n\nWho does the cooking in your house?",
+   "field_note": "Two big paws hang over the edge of the rock.",
+   "hashtags": [
+    "Lion",
+    "BigCats"
+   ],
+   "comment": "Male lions hunt too, often from thick bush."
+  },
+  "pixabay:227950#2": {
+   "title": "How Long A Giraffe Sleeps",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "How much sleep does a giraffe need?",
+     "text": "LESS THAN YOU",
+     "start": 0
+    },
+    {
+     "say": "Only a few hours a day, and often in short naps.",
+     "text": "A FEW HOURS",
+     "start": 5
+    },
+    {
+     "say": "Some of those naps last just a few minutes.",
+     "text": "TINY NAPS",
+     "start": 10
+    },
+    {
+     "say": "For deep sleep, it bends its neck back onto its body.",
+     "text": "ITS OWN PILLOW",
+     "start": 15
+    },
+    {
+     "say": "Most of the time, somebody has to keep watch.",
+     "text": "THE WATCHTOWER",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "How long do giraffes sleep? Not long. They get only a few hours a day, often in short naps. When they really sleep, they lie down and rest the head on their own back. In the wild, that's a risky moment.\n\nHow many hours did you get?",
+   "field_note": "From up there, it can look over almost everything.",
+   "hashtags": [
+    "Giraffe",
+    "AfricanWildlife"
+   ],
+   "comment": "Giraffes sleep only a few hours a day, often in short naps."
+  },
+  "pixabay:253818#2": {
+   "title": "How Big A Marabou Stork Is",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "How wide can this bird open its wings?",
+     "text": "STEP BACK",
+     "start": 0
+    },
+    {
+     "say": "Nearly three metres, and sometimes more.",
+     "text": "ALMOST 3 METRES",
+     "start": 3
+    },
+    {
+     "say": "Two tall people could lie down along them.",
+     "text": "THAT'S A LOT OF WING",
+     "start": 8
+    },
+    {
+     "say": "And its beak can be longer than 30 centimetres.",
+     "text": "A RULER FOR A BEAK",
+     "start": 11
+    },
+    {
+     "say": "Still, it lands on thin branches like these.",
+     "text": "LIGHT ON ITS FEET",
+     "start": 15
+    }
+   ],
+   "card": null,
+   "caption": "How big is a marabou stork? It can stand about 1.5 metres tall, and its wings can stretch to nearly three metres. That's among the biggest wingspans of all land birds. In cities such as Nairobi, they nest in trees above the traffic.\n\nWould you park under that tree?",
+   "field_note": "It stands on thin, white legs on top of a thorn tree.",
+   "hashtags": [
+    "MarabouStork",
+    "AfricanBirds"
+   ],
+   "comment": "A marabou stork's wings can stretch to nearly three metres."
+  },
+  "pixabay:378772#2": {
+   "title": "Do Dolphins Have Names",
+   "series": "AnimalFamilies",
+   "music": "playful",
+   "parts": [
+    {
+     "say": "Do dolphins have names?",
+     "text": "WELL, SORT OF",
+     "start": 0
+    },
+    {
+     "say": "Each bottlenose dolphin makes its own special whistle.",
+     "text": "A WHISTLE OF ITS OWN",
+     "start": 3
+    },
+    {
+     "say": "Others can copy it to call that dolphin.",
+     "text": "HEY, IT'S YOU",
+     "start": 6
+    },
+    {
+     "say": "They can remember a friend's whistle for 20 years.",
+     "text": "20 YEARS LATER",
+     "start": 10
+    },
+    {
+     "say": "So these three may be calling each other by name.",
+     "text": "JUST A CHAT",
+     "start": 14
+    }
+   ],
+   "card": null,
+   "caption": "Do dolphins call each other by name? In a way. Bottlenose dolphins each have a signature whistle, and others can copy it. In one study, dolphins still knew the whistle of an old companion after about 20 years.\n\nWhose voice would you know after 20 years?",
+   "field_note": "They swim so close that they almost touch.",
+   "hashtags": [
+    "Dolphins",
+    "OceanLife"
+   ],
+   "comment": "Each bottlenose dolphin has its own signature whistle."
+  },
+  "pixabay:64744#2": {
+   "title": "Why Egrets Almost Disappeared",
+   "series": "WildMyths",
+   "music": "warm",
+   "parts": [
+    {
+     "say": "Why was this bird worth more than gold?",
+     "text": "BLAME THE HATS",
+     "start": 0
+    },
+    {
+     "say": "Ladies' hats. The fine white plumes were in fashion.",
+     "text": "FASHION PROBLEM",
+     "start": 1
+    },
+    {
+     "say": "By weight, they cost more than gold.",
+     "text": "MORE THAN GOLD",
+     "start": 2
+    },
+    {
+     "say": "Egrets nearly vanished from some places.",
+     "text": "ALMOST GONE",
+     "start": 0
+    },
+    {
+     "say": "People spoke up, laws changed, and the birds came back.",
+     "text": "A HAPPY ENDING",
+     "start": 1
+    }
+   ],
+   "card": null,
+   "caption": "Why were egrets hunted? For their white feathers, which decorated hats around 1900. For a time the plumes were worth more than gold by weight. People protested, new laws came, and the birds recovered. That fight helped to start bird protection.\n\nWhich animal should we protect better?",
+   "field_note": "The white bird is mirrored in the dark water.",
+   "hashtags": [
+    "GreatEgret",
+    "Birds"
+   ],
+   "comment": "Egret feathers were once worth more than gold by weight."
+  },
+  "pixabay:249454#2": {
+   "title": "Why Lionesses Stay With Their Sisters",
+   "series": "AnimalFamilies",
+   "music": "warm",
+   "parts": [
+    {
+     "say": "Who stays in a lion family forever?",
+     "text": "NOT THE KING",
+     "start": 3
+    },
+    {
+     "say": "The females. Mothers, sisters, aunts and daughters.",
+     "text": "THE SISTERS",
+     "start": 4
+    },
+    {
+     "say": "Males come and go every few years.",
+     "text": "KINGS COME AND GO",
+     "start": 3
+    },
+    {
+     "say": "The females know the land and share the work.",
+     "text": "THEIR LAND",
+     "start": 4
+    },
+    {
+     "say": "She may have been born right here.",
+     "text": "HOME, ALL HER LIFE",
+     "start": 3
+    }
+   ],
+   "card": null,
+   "caption": "Who really owns a lion pride? The females. Most lionesses stay for life in the pride where they were born, with their mothers, sisters and daughters. The males usually stay only a few years before others take over.\n\nWho's the heart of your family?",
+   "field_note": "She turns her head slowly, with half-closed eyes.",
+   "hashtags": [
+    "Lioness",
+    "BigCats"
+   ],
+   "comment": "Most lionesses stay for life in the pride where they were born."
+  },
+  "pixabay:80956#2": {
+   "title": "How The Roller Hunts",
+   "series": "BuiltToSurvive",
+   "music": "journey",
+   "parts": [
+    {
+     "say": "Why does this bird sit still all day?",
+     "text": "IT'S AT WORK",
+     "start": 7
+    },
+    {
+     "say": "It's watching the ground for insects and lizards.",
+     "text": "THE LOOKOUT",
+     "start": 8
+    },
+    {
+     "say": "Then it drops down, grabs one, and flies back.",
+     "text": "DOWN AND UP AGAIN",
+     "start": 7
+    },
+    {
+     "say": "At a bush fire, it waits near the smoke.",
+     "text": "WAITING AT THE FIRE",
+     "start": 8
+    },
+    {
+     "say": "The insects run from the fire, straight to lunch.",
+     "text": "FAST FOOD",
+     "start": 7
+    }
+   ],
+   "card": null,
+   "caption": "What does a lilac-breasted roller eat? Insects, lizards and other small animals. It watches from a high perch and drops down on them. At grass fires, rollers wait for the insects that try to escape.\n\nHave you seen one on a wire next to the road?",
+   "field_note": "The beak is strong and slightly hooked at the tip.",
+   "hashtags": [
+    "LilacBreastedRoller",
+    "AfricanBirds"
+   ],
+   "comment": "Rollers often hunt near grass fires, where insects try to escape."
+  },
+  "pixabay:80156#2": {
+   "title": "Why Vultures Need The Marabou",
+   "series": "AnimalFamilies",
+   "music": "journey",
+   "parts": [
+    {
+     "say": "Why do vultures let a stork join them?",
+     "text": "A STRANGE PARTY",
+     "start": 0
+    },
+    {
+     "say": "Look at that beak. It's long and strong.",
+     "text": "THE BIG TOOL",
+     "start": 4
+    },
+    {
+     "say": "But it's made for picking up, not for tearing.",
+     "text": "NOT GOOD AT TEARING",
+     "start": 5
+    },
+    {
+     "say": "So the stork waits for pieces the vultures drop.",
+     "text": "WAIT FOR THE CRUMBS",
+     "start": 0
+    },
+    {
+     "say": "Everybody gets something, and the bush gets clean.",
+     "text": "CLEAN PLATE",
+     "start": 4
+    }
+   ],
+   "card": null,
+   "caption": "Why do marabou storks follow vultures? The stork's beak can't tear tough meat well, but vultures can. So it stands close and snatches pieces. In this way many birds clean up together, and less is left to rot.\n\nWho gets the last piece at your table?",
+   "field_note": "The stork is much taller than the vultures around it.",
+   "hashtags": [
+    "MarabouStork",
+    "AfricanBirds"
+   ],
+   "comment": "Marabou storks often take pieces of food that vultures have torn off."
+  },
+  "pixabay:87716#2": {
+   "title": "Why Zebras Stand Head To Tail",
+   "series": "AnimalFamilies",
+   "music": "warm",
+   "parts": [
+    {
+     "say": "Why do zebras stand so close together?",
+     "text": "NO PERSONAL SPACE",
+     "start": 0
+    },
+    {
+     "say": "Often one faces left, and its friend faces right.",
+     "text": "LEFT AND RIGHT",
+     "start": 3
+    },
+    {
+     "say": "So together they can see all around.",
+     "text": "EYES EVERYWHERE",
+     "start": 6
+    },
+    {
+     "say": "Their tails keep the flies off each other's face.",
+     "text": "THE FRIENDLY FAN",
+     "start": 10
+    },
+    {
+     "say": "That's what you call a good friend.",
+     "text": "GOOD FRIENDS",
+     "start": 14
+    }
+   ],
+   "card": null,
+   "caption": "Why do zebras stand head to tail? It helps them both. Each one watches a different side, and the swishing tail keeps flies away from the other one's face. They also nibble each other's neck and back to stay friends.\n\nWho watches your back?",
+   "field_note": "Tails keep swinging from side to side.",
+   "hashtags": [
+    "Zebra",
+    "AfricanWildlife"
+   ],
+   "comment": "Zebras often stand head to tail so that they can watch both sides."
+  },
+  "pixabay:1198#2": {
+   "title": "How Smart An Octopus Is",
+   "series": "BuiltToSurvive",
+   "music": "wonder",
+   "parts": [
+    {
+     "say": "Where does an octopus keep its brain?",
+     "text": "NOT ONLY UPSTAIRS",
+     "start": 0
+    },
+    {
+     "say": "Most of its nerve cells are in its arms.",
+     "text": "ARMS THAT THINK",
+     "start": 3
+    },
+    {
+     "say": "Each arm can feel, taste and decide a little.",
+     "text": "EIGHT SMALL HELPERS",
+     "start": 8
+    },
+    {
+     "say": "Octopuses can open jars and learn by watching.",
+     "text": "JARS? EASY",
+     "start": 14
+    },
+    {
+     "say": "So this blob is smarter than it looks.",
+     "text": "DON'T CALL IT A BLOB",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "How clever is an octopus? Very. About two thirds of its nerve cells are in its arms, so each arm can do a lot by itself. Octopuses have learned to open jars, solve puzzles and recognise people.\n\nWhat would you ask an octopus to do?",
+   "field_note": "Each arm feels its own way over the stones.",
+   "hashtags": [
+    "Octopus",
+    "OceanLife"
+   ],
+   "comment": "Most of an octopus's nerve cells are in its arms."
+  },
+  "pixabay:264357#2": {
+   "title": "How Small A Newborn Lion Is",
+   "series": "AnimalFamilies",
+   "music": "warm",
+   "parts": [
+    {
+     "say": "How big is a newborn lion?",
+     "text": "SMALLER THAN YOU THINK",
+     "start": 0
+    },
+    {
+     "say": "It weighs only about one and a half kilos.",
+     "text": "LIKE A BAG OF SUGAR",
+     "start": 2
+    },
+    {
+     "say": "For the first days, its eyes are still closed.",
+     "text": "EYES SHUT",
+     "start": 4
+    },
+    {
+     "say": "It learns to walk at around three weeks.",
+     "text": "FIRST STEPS",
+     "start": 0
+    },
+    {
+     "say": "Give this one three years, and nobody will laugh.",
+     "text": "JUST WAIT",
+     "start": 2
+    }
+   ],
+   "card": null,
+   "caption": "How big is a lion cub at birth? It weighs only one to two kilograms, and its eyes are closed for the first days. After about three weeks it can walk well. A grown male can weigh more than a hundred times as much.\n\nHow much did you weigh at birth?",
+   "field_note": "The big paws look as if they belong to another animal.",
+   "hashtags": [
+    "LionCub",
+    "BabyAnimals"
+   ],
+   "comment": "A newborn lion cub weighs only about one to two kilograms."
+  },
+  "pixabay:264358#2": {
+   "title": "How A Lion Walks Without A Sound",
+   "series": "BuiltToSurvive",
+   "music": "tension",
+   "parts": [
+    {
+     "say": "Why don't you hear a lion coming?",
+     "text": "YOU WON'T",
+     "start": 0
+    },
+    {
+     "say": "Soft pads under the paws swallow the sound.",
+     "text": "SOFT SHOES",
+     "start": 3
+    },
+    {
+     "say": "The claws are pulled in, so they don't click.",
+     "text": "CLAWS AWAY",
+     "start": 6
+    },
+    {
+     "say": "That also keeps them sharp for when he needs them.",
+     "text": "SHARP WHEN IT COUNTS",
+     "start": 7
+    },
+    {
+     "say": "He can weigh 190 kilos, and still you hear nothing.",
+     "text": "190 SILENT KILOS",
+     "start": 0
+    }
+   ],
+   "card": null,
+   "caption": "Why does a lion walk so quietly? Its paws have soft pads, and its claws are pulled in while it walks. That keeps the claws sharp too. A grown male weighs around 190 kilograms and can still come close without a sound.\n\nWould you want to know he was there?",
+   "field_note": "He comes straight through the grass without looking away.",
+   "hashtags": [
+    "Lion",
+    "AfricanWildlife"
+   ],
+   "comment": "A lion pulls in its claws when it walks, and that keeps them sharp."
+  },
+  "pixabay:152482#2": {
+   "title": "What An Octopus Does When It Is Scared",
+   "series": "BuiltToSurvive",
+   "music": "tension",
+   "parts": [
+    {
+     "say": "What does an octopus do when it's scared?",
+     "text": "WATCH CLOSELY",
+     "start": 0
+    },
+    {
+     "say": "First it changes colour and becomes a stone.",
+     "text": "I'M A STONE",
+     "start": 2
+    },
+    {
+     "say": "If that fails, it blows out a cloud of ink.",
+     "text": "LIGHTS OUT",
+     "start": 6
+    },
+    {
+     "say": "Then it shoots away backwards like a small rocket.",
+     "text": "REVERSE GEAR",
+     "start": 10
+    },
+    {
+     "say": "Here it's calm. It's only looking around.",
+     "text": "ALL GOOD HERE",
+     "start": 14
+    }
+   ],
+   "card": null,
+   "caption": "How does an octopus protect itself? First it hides by changing the colour and even the feel of its skin. If something still comes too close, it lets out a dark cloud of ink and jets away by pushing out water.\n\nWhat's your best escape plan?",
+   "field_note": "The pattern on its skin looks almost like a net.",
+   "hashtags": [
+    "Octopus",
+    "OceanLife"
+   ],
+   "comment": "An octopus can hide by changing the colour and texture of its skin."
   }
  }
 }
