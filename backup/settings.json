@@ -10,6 +10,7 @@
  "clip_repeat_days": 21,
  "animal_repeat_days": 3,
  "quiet_hours": 24,
+ "always_on_from": "2027-01-15T23:00:00+02:00",
  "fill_days": 3,
  "posts_per_run": 3,
  "lead_minutes": 90,

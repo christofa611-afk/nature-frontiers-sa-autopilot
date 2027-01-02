@@ -6,7 +6,7 @@ folder. Deleting it and the four `.github/workflows/backup*.yml` files removes t
 
 **On or off:** in `settings.json`, `"mode": "practice"` means off and `"mode": "live"` means on standby:
 it sleeps while Claude works, and takes over when Claude has saved nothing here for 24 hours (owner, 2 January 2027).
-When Claude saves something again, it goes back to sleep.
+When Claude saves something again, it goes back to sleep. From 16 January 2027 it is always on (`always_on_from`; Claude ends on the 15th).
 If a file called `PAUSED` is here, the backup has stopped itself; the file says why.
 
 ## What happens, in plain words

@@ -8,7 +8,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import planner as P
 import rules as R
 
-S = P.load("backup/settings.json")
+S = dict(P.load("backup/settings.json"), always_on_from=None)
 T = lambda s: D.datetime.fromisoformat(s).replace(tzinfo=P.SAST)
 post = lambda at, title="x": {"at": T(at), "title": title, "media": ""}
 
@@ -28,6 +28,13 @@ class Waking(unittest.TestCase):
 
     def test_asleep_when_full(self):
         self.assertEqual(self.state("2027-01-10T07:00", "2027-01-10T08:00", "2027-01-11T08:00", ()), "ASLEEP")
+
+    def test_always_on_from_the_fixed_date(self):
+        real = P.load("backup/settings.json")
+        on = lambda now: P.decide(T(now), T(now), T("2027-01-10T08:00"), T("2027-01-11T08:00"), [1], real)[0]
+        self.assertEqual(on("2027-01-15T11:13"), "ASLEEP")
+        self.assertEqual(on("2027-01-15T23:43"), "AWAKE")
+        self.assertEqual(on("2027-02-20T09:23"), "AWAKE")
 
     def test_old_copy_means_careful(self):
         self.assertEqual(self.state("2027-01-10T07:00", "2027-01-12T08:00", "2027-01-11T08:00"), "CAREFUL")

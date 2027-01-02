@@ -137,7 +137,11 @@ def fill(gaps, clips, dates, booked, s):
 
 
 def quiet(now, last_save, s):
-    """True when Claude has saved nothing for 24 hours (owner, 2 January 2027: switch on 24 hours after Claude fails)."""
+    """True when Claude has saved nothing for 24 hours, and always from the fixed date on. (Owner, 2 January 2027: switch on
+    24 hours after Claude fails; Claude ends on the 15th, run from the 16th.) The date is late on the 15th, so that the
+    run of 23:43 can get the posts of the 16th ready."""
+    if s.get("always_on_from") and now >= D.datetime.fromisoformat(s["always_on_from"]):
+        return True
     return not last_save or now - last_save >= D.timedelta(hours=s["quiet_hours"])
 
 
