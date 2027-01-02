@@ -10,11 +10,11 @@ If a file called `PAUSED` is here, the backup has stopped itself; the file says 
 ## What happens, in plain words
 1. Three times a day, "Backup maker" looks for empty times in the next 3 days. Posts already booked in Make always come first.
 2. It picks a checked clip that was not used for 21 days, and an animal not shown for 3 days.
-3. Google Gemini (free plan) writes a script. Every fact must be on the animal's Wikipedia page, word for word.
-4. The project's own builder makes the video, with voice, words and original music.
+3. It first uses a finished script that Claude wrote for that clip (`reserve.json`). When those are used up, Google Gemini (free plan) writes one: every fact must be on the animal's Wikipedia page, word for word, and a strict AI editor reads it last.
+4. The project's own builder makes the video, with voice, words and original music. The picture fills the whole screen: no strip, box, border or blur.
 5. Plain code checks the rules, and a separate AI reading checks the facts and the real pictures. Any doubt: no post.
 6. Good videos are booked in Buffer, which posts them. Facebook does not allow Buffer to add a first comment to Reels, so these have no affiliate link.
-7. "Backup watch" checks twice a day that posts really went out, and reads Facebook's rule pages every Monday. Problems open a GitHub issue, which GitHub emails.
+7. "Backup watch" checks twice a day, and after every Backup maker run, that posts really went out, and reads Facebook's rule pages every Monday. Problems open a GitHub issue, which GitHub emails.
 
 It can only become stricter by itself: ban a phrase or pause. It can never loosen a rule.
 
@@ -28,6 +28,8 @@ It can only become stricter by itself: ban a phrase or pause. It can never loose
 | `settings.json` | on/off, times, limits, approved affiliate links |
 | `clips.json` | the clips it may use, each one looked at |
 | `planner.py` `writer.py` `build.py` `buffer_post.py` `run.py` | find a time, write, make and check, book, and the run that joins them |
+| `reserve.json` `reserve_check.py` `local_names.json` | finished scripts by Claude, their fact check, and the South African animal names |
+| `find.py` `screen.py` | finding and looking at clips |
 | `rules.py` `extra_banned.json` | the strict checks, and phrases added later |
 | `health.py` `policy.py` `policy_pages/` | warnings and the Facebook rule pages |
 | `gemini.py` `buffer_key.py` | the two keys; "Check backup keys" tests them |

@@ -1,5 +1,5 @@
 {
- "_about": "Finished scripts written by Claude on 2 January 2027, one for each clip it was looked at with. The backup uses these first. Each is used once.",
+ "_about": "Finished scripts written by Claude on 2 January 2027, one for each clip, after looking at that clip. Checked against Wikipedia the same day. The backup uses these first. Each is used once.",
  "scripts": {
   "pixabay:319746": {
    "title": "Why Cheetahs Have Black Tear Marks",
@@ -34,7 +34,7 @@
    ],
    "card": null,
    "caption": "Why do cheetahs have black tear marks? Nobody knows for sure. The lines may cut the glare of the sun, and that would help a cat that mostly hunts in daylight. They may also make it easier for cheetahs to read each other's faces.\n\nDid you ever notice that lions don't have them?",
-   "field_note": "The young one in front keeps watching while the others rest.",
+   "field_note": "The younger one in front looks around while the big one gets up.",
    "hashtags": [
     "Cheetah",
     "BigCats"
@@ -194,7 +194,7 @@
    ],
    "card": null,
    "caption": "Why is the white rhino called white? Nobody is sure. A popular story says English speakers misheard a word for \"wide\", but there is little proof. What is true is the mouth: wide and flat, just right for cropping short grass. A black rhino has a pointed lip for pulling leaves.\n\nWhich of the two have you seen?",
-   "field_note": "Both ears turn on their own while it eats.",
+   "field_note": "The front horn is much longer than the one behind it.",
    "hashtags": [
     "WhiteRhino",
     "AfricanWildlife"
@@ -462,8 +462,8 @@
      "start": 8
     },
     {
-     "say": "It helps keep thieves away from the eggs and chicks.",
-     "text": "NO ENTRY",
+     "say": "It may keep other hornbills from taking over the nest.",
+     "text": "THIS ROOM IS TAKEN",
      "start": 10
     },
     {
@@ -473,8 +473,8 @@
     }
    ],
    "card": null,
-   "caption": "Why does a hornbill mother close herself in? For safety. She sits in a hole in a tree, and the opening is closed with mud and droppings until only a narrow slit is left. The father feeds her and the chicks through it.\n\nCould you stay in one room that long?",
-   "field_note": "The red beak opens wide each time it calls.",
+   "caption": "Why does a hornbill mother close herself in? It may keep other hornbills from taking the nest. She sits in a hole in a tree, and the opening is closed with mud and droppings until only a narrow slit is left. The father feeds her and the chicks through it.\n\nCould you stay in one room that long?",
+   "field_note": "The red beak points up to the sky at first.",
    "hashtags": [
     "Hornbill",
     "AfricanBirds"
@@ -554,7 +554,7 @@
    ],
    "card": null,
    "caption": "Do penguins live in Africa? Yes. The African penguin lives only on the coast of southern Africa, where cold water brings plenty of fish. Its loud call sounds like a donkey. Sadly, the number of birds has dropped a lot.\n\nHave you ever heard one bray?",
-   "field_note": "From far away they look like people standing on the beach.",
+   "field_note": "The birds look tiny next to the big, round rocks.",
    "hashtags": [
     "AfricanPenguin",
     "SouthAfrica"
@@ -954,7 +954,7 @@
    ],
    "card": null,
    "caption": "Do elephants talk to each other? All the time. Some of their rumbles are so low that people can't hear them, and those sounds can travel for kilometres. So elephants that look far apart may still be in touch.\n\nWhat do you think they talk about?",
-   "field_note": "Two more elephants are feeding on the slope in the background.",
+   "field_note": "Two more elephants are walking on the slope in the background.",
    "hashtags": [
     "Elephant",
     "AfricanWildlife"
@@ -1172,7 +1172,7 @@
      "start": 1
     },
     {
-     "say": "It can turn its head, and few insects can do that.",
+     "say": "It can turn its head much further than most insects.",
      "text": "A RARE TRICK",
      "start": 3
     },
@@ -1187,8 +1187,8 @@
      "start": 3
     },
     {
-     "say": "So that look is real. It's measuring you.",
-     "text": "MEASURING YOU",
+     "say": "So it may be working out how far away you are.",
+     "text": "TOO CLOSE?",
      "start": 1
     }
    ],
