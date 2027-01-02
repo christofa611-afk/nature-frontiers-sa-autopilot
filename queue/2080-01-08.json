@@ -197,65 +197,65 @@
       "code": "R4",
       "type": "reel",
       "slot": "17:00",
-      "title": "Fast Cat, Faster Dinner",
-      "music": "tension",
+      "title": "The Bird That Flew With the Jets",
+      "music": "wonder",
       "beats": [
         {
           "query": "",
-          "pixabay_id": 249473,
-          "start": 4,
+          "pixabay_id": 80027,
+          "start": 1,
           "move": "none",
-          "text": "THE CLOCK IS TICKING",
-          "say": "The fastest cat must also eat fast."
+          "text": "HOW DO WE KNOW?",
+          "say": "One vulture flew as high as a jet."
         },
         {
           "query": "",
-          "pixabay_id": 249473,
-          "start": 1.5,
-          "move": "none",
-          "text": "WHO IS COMING?",
-          "say": "But some cheetahs catch a meal and then do not eat. Why?"
-        },
-        {
-          "query": "",
-          "pixabay_id": 249473,
+          "pixabay_id": 80027,
           "start": 3,
           "move": "none",
-          "text": "BIG BULLIES",
-          "say": "Lions and hyenas are stronger, and they may take the food.",
+          "text": "ALMOST NO AIR",
+          "say": "How can any bird even breathe up there?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 80027,
+          "start": 0.5,
+          "move": "none",
+          "text": "THE RECORD",
+          "say": "It was over West Africa, about eleven kilometres above the sea.",
           "card": {
-            "big": "35 years",
-            "small": "of cheetah hunts studied in the Serengeti"
+            "big": "11.3 km",
+            "small": "the highest bird flight on record"
           }
         },
         {
           "query": "",
-          "pixabay_id": 249473,
-          "start": 5,
+          "pixabay_id": 80027,
+          "start": 4,
           "move": "none",
-          "text": "EAT AND GO",
-          "say": "So a cheetah on its own eats as quickly as it can."
+          "text": "SPECIAL BLOOD",
+          "say": "Its kind has blood that grabs oxygen even in very thin air."
         },
         {
           "query": "",
-          "pixabay_id": 249473,
+          "pixabay_id": 80027,
           "start": 2,
           "move": "none",
-          "text": "MOTHERS WAIT",
-          "say": "A mother with cubs looks around first. Lions are a danger to them."
+          "text": "FREE RIDE UP",
+          "say": "And it hardly has to flap. Warm, rising air carries it up."
         },
         {
           "query": "",
-          "pixabay_id": 249473,
-          "start": 4.5,
+          "pixabay_id": 80027,
+          "start": 1.5,
           "move": "none",
-          "text": "CUBS BEFORE FOOD",
-          "say": "For her, a safe family comes before a warm dinner.",
+          "text": "LOOK AGAIN",
+          "say": "So do not judge a vulture by its hairstyle.",
           "loop": true
         }
       ],
-      "caption": "Why do cheetahs eat so fast? Because stronger animals may be on their way.\n\nA cheetah is built for speed, not for fighting, and it cannot carry its meal up a tree like a leopard. Scientists looked at 35 years of cheetah hunts in the Serengeti. Males, and females without cubs, ate as quickly as they could. Mothers with cubs did something else: they often stopped and looked around for danger before eating, because lions and hyenas are a threat to cubs.\n\nWould you be able to wait with dinner right in front of you?\n\n#Cheetah #BigCats #Serengeti #AnimalBehaviour",
-      "first_comment": "The cheetah study in this story was done on the open plains of the Serengeti. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+      "caption": "How high can a vulture fly? The record is about 11.3 kilometres, as high as a passenger jet.\n\nIt was set in 1973 over Ivory Coast in West Africa, when a pilot reported a bird strike at that height. Feathers showed that it was a R\u00fcppell's vulture. Most vultures stay far lower, but this species has blood that is very good at taking in oxygen where the air is thin. The bird in this video is simply resting in a thorn tree, a good deal closer to the ground. Many African vultures are now in danger of dying out, so every one counts.\n\nWhat is the highest you have ever seen a bird fly?\n\n#Vulture #BirdsOfPrey #AfricanBirds #NatureFacts",
+      "first_comment": "Look up on the open plains of the Serengeti and you will often see vultures circling. Affiliate link: safari.com/destinations/serengeti?a=GM26"
     },
     {
       "code": "R5",
@@ -267,7 +267,7 @@
         {
           "query": "",
           "pixabay_id": 249461,
-          "start": 3,
+          "start": 5.5,
           "move": "none",
           "text": "RUDE NEIGHBOURS",
           "say": "When impala shout danger, zebras hardly listen."
