@@ -1,0 +1,325 @@
+{
+  "date": "2080-01-08",
+  "posts": [
+    {
+      "code": "R1",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "The Lion That Wears a Disguise",
+      "music": "warm",
+      "beats": [
+        {
+          "query": "",
+          "pixabay_id": 264385,
+          "start": 10,
+          "move": "none",
+          "text": "LOOK AT ITS HEAD",
+          "say": "This baby lion is wearing a disguise."
+        },
+        {
+          "query": "",
+          "pixabay_id": 264385,
+          "start": 1,
+          "move": "none",
+          "text": "HIDE FROM WHOM?",
+          "say": "Why would a lion ever need to hide?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 264357,
+          "start": 1,
+          "move": "none",
+          "text": "SPOTS THAT FADE",
+          "say": "Cubs are born with dark spots. They fade as the cub grows.",
+          "card": {
+            "big": "Spots",
+            "small": "most of them fade as a lion grows up"
+          }
+        },
+        {
+          "query": "",
+          "pixabay_id": 264357,
+          "start": 5,
+          "move": "none",
+          "text": "TOO SMALL TO FIGHT",
+          "say": "Hyenas, leopards and strange male lions can all be a danger."
+        },
+        {
+          "query": "",
+          "pixabay_id": 264385,
+          "start": 4,
+          "move": "none",
+          "text": "BROKEN PATTERN",
+          "say": "In patchy shade, spots make a small body harder to see."
+        },
+        {
+          "query": "",
+          "pixabay_id": 264357,
+          "start": 10,
+          "move": "none",
+          "text": "NOT A KING YET",
+          "say": "So before the big roar comes a very good hiding trick.",
+          "loop": true
+        }
+      ],
+      "caption": "Why do lion cubs have spots? Because a small lion has enemies, and spots help it to hide.\n\nA newborn cub is covered in dark, soft-edged spots. In dry grass and patchy shade they break up the shape of its body. That matters, because hyenas, leopards and even unknown male lions can harm a small cub. The spots fade as the cub grows, but many adult lions still have faint ones on the legs and belly.\n\nWhere on this cub can you still see them?\n\n#LionCub #Camouflage #AfricanWildlife #BigCats",
+      "first_comment": "Lion families are often seen in the tall grass of the Sabi Sands. Affiliate link: safari.com/sabi-sand?a=GM26"
+    },
+    {
+      "code": "R2",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "Two Beetles, One Ball, No Trust",
+      "music": "playful",
+      "beats": [
+        {
+          "query": "",
+          "pixabay_id": 8927,
+          "start": 5.5,
+          "move": "none",
+          "text": "WATCH THE SECOND ONE",
+          "say": "One of these beetles may be a thief."
+        },
+        {
+          "query": "",
+          "pixabay_id": 8927,
+          "start": 7,
+          "move": "none",
+          "text": "PARTNERS OR ROBBERY?",
+          "say": "So is this a robbery, or are they working together?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 8927,
+          "start": 3,
+          "move": "none",
+          "text": "WORTH STEALING",
+          "say": "A good ball takes real work, so some beetles steal one instead.",
+          "card": {
+            "big": "Free food",
+            "small": "stealing a ball saves the hard work"
+          }
+        },
+        {
+          "query": "",
+          "pixabay_id": 8927,
+          "start": 10,
+          "move": "none",
+          "text": "OR A COUPLE",
+          "say": "But others are couples. One rolls, and the other stays close."
+        },
+        {
+          "query": "",
+          "pixabay_id": 8927,
+          "start": 14,
+          "move": "none",
+          "text": "WHAT COMES NEXT",
+          "say": "A pair can bury the ball, and the female lays an egg in it."
+        },
+        {
+          "query": "",
+          "pixabay_id": 8927,
+          "start": 6.5,
+          "move": "none",
+          "text": "FRIEND OR THIEF?",
+          "say": "Now look at the second beetle again. Helper, or thief?",
+          "loop": true
+        }
+      ],
+      "caption": "Do dung beetles steal from each other? Yes, and quite often.\n\nMaking a neat ball of dung takes time and strength, so a ready-made one is a prize. Some beetles wait for another to do the work and then try to take the ball, and this can end in a wrestling match. In other cases two beetles at one ball are a male and a female. They move it together, bury it, and the young beetle grows up inside with its food all around it.\n\nWhat do you think is going on between these two?\n\n#DungBeetle #InsectLife #AnimalBehaviour #SmallWonders",
+      "first_comment": "Where elephants and buffalo walk in Kruger National Park, dung beetles are never far away. Affiliate link: safari.com/kruger-national-park?a=GM26"
+    },
+    {
+      "code": "R3",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "The Day a Bull Elephant Leaves Home",
+      "music": "journey",
+      "beats": [
+        {
+          "query": "",
+          "pixabay_id": 126210,
+          "start": 4,
+          "move": "none",
+          "text": "EVEN THE GIANTS",
+          "say": "One day, every elephant son leaves home."
+        },
+        {
+          "query": "",
+          "pixabay_id": 126210,
+          "start": 1,
+          "move": "none",
+          "text": "AND THEN WHAT?",
+          "say": "So who teaches a teenage elephant how to behave?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 126210,
+          "start": 2.5,
+          "move": "none",
+          "text": "MOVING OUT",
+          "say": "Daughters stay with their mothers. Sons go, sometime in their teens.",
+          "card": {
+            "big": "10 to 20",
+            "small": "the age when young males move out"
+          }
+        },
+        {
+          "query": "",
+          "pixabay_id": 126210,
+          "start": 6,
+          "move": "none",
+          "text": "FOLLOW THE OLD ONE",
+          "say": "Many then walk with other bulls, and the oldest often leads."
+        },
+        {
+          "query": "",
+          "pixabay_id": 126210,
+          "start": 7,
+          "move": "none",
+          "text": "HE KNOWS THE WAY",
+          "say": "Old bulls know where the water is, and which path is safe."
+        },
+        {
+          "query": "",
+          "pixabay_id": 126210,
+          "start": 3,
+          "move": "none",
+          "text": "NOT REALLY ALONE",
+          "say": "A bull on his own may still be somebody's teacher.",
+          "loop": true
+        }
+      ],
+      "caption": "Why do male elephants leave the herd? Because elephant families are made of mothers, daughters and young calves.\n\nBetween about 10 and 20 years old, a young bull moves out. For a long time people thought bulls were loners after that. Scientists in Botswana watched all-male groups walking to and from a river, and found that the older bulls were the most likely to walk in front. Their long memory may help the younger ones. A bull can also be very dangerous, so always give him a lot of space.\n\nWhat do you think an old bull could teach a young one?\n\n#Elephant #BullElephant #AfricanWildlife #ElephantFacts",
+      "first_comment": "Big bulls with long tusks still walk the plains of the Serengeti. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+    },
+    {
+      "code": "R4",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "Fast Cat, Faster Dinner",
+      "music": "tension",
+      "beats": [
+        {
+          "query": "",
+          "pixabay_id": 249473,
+          "start": 4,
+          "move": "none",
+          "text": "THE CLOCK IS TICKING",
+          "say": "The fastest cat must also eat fast."
+        },
+        {
+          "query": "",
+          "pixabay_id": 249473,
+          "start": 1.5,
+          "move": "none",
+          "text": "WHO IS COMING?",
+          "say": "But some cheetahs catch a meal and then do not eat. Why?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 249473,
+          "start": 3,
+          "move": "none",
+          "text": "BIG BULLIES",
+          "say": "Lions and hyenas are stronger, and they may take the food.",
+          "card": {
+            "big": "35 years",
+            "small": "of cheetah hunts studied in the Serengeti"
+          }
+        },
+        {
+          "query": "",
+          "pixabay_id": 249473,
+          "start": 5,
+          "move": "none",
+          "text": "EAT AND GO",
+          "say": "So a cheetah on its own eats as quickly as it can."
+        },
+        {
+          "query": "",
+          "pixabay_id": 249473,
+          "start": 2,
+          "move": "none",
+          "text": "MOTHERS WAIT",
+          "say": "A mother with cubs looks around first. Lions are a danger to them."
+        },
+        {
+          "query": "",
+          "pixabay_id": 249473,
+          "start": 4.5,
+          "move": "none",
+          "text": "CUBS BEFORE FOOD",
+          "say": "For her, a safe family comes before a warm dinner.",
+          "loop": true
+        }
+      ],
+      "caption": "Why do cheetahs eat so fast? Because stronger animals may be on their way.\n\nA cheetah is built for speed, not for fighting, and it cannot carry its meal up a tree like a leopard. Scientists looked at 35 years of cheetah hunts in the Serengeti. Males, and females without cubs, ate as quickly as they could. Mothers with cubs did something else: they often stopped and looked around for danger before eating, because lions and hyenas are a threat to cubs.\n\nWould you be able to wait with dinner right in front of you?\n\n#Cheetah #BigCats #Serengeti #AnimalBehaviour",
+      "first_comment": "The cheetah study in this story was done on the open plains of the Serengeti. Affiliate link: safari.com/destinations/serengeti?a=GM26"
+    },
+    {
+      "code": "R5",
+      "type": "reel",
+      "slot": "17:00",
+      "title": "The Neighbour Nobody Listens To",
+      "music": "playful",
+      "beats": [
+        {
+          "query": "",
+          "pixabay_id": 249461,
+          "start": 3,
+          "move": "none",
+          "text": "RUDE NEIGHBOURS",
+          "say": "When impala shout danger, zebras hardly listen."
+        },
+        {
+          "query": "",
+          "pixabay_id": 249461,
+          "start": 1,
+          "move": "none",
+          "text": "ARE THEY CRAZY?",
+          "say": "With lions around, is that not a terrible idea?"
+        },
+        {
+          "query": "",
+          "pixabay_id": 249461,
+          "start": 4,
+          "move": "none",
+          "text": "THE SOUND TEST",
+          "say": "Scientists played alarm calls to different animals and watched them."
+        },
+        {
+          "query": "",
+          "pixabay_id": 249461,
+          "start": 1.5,
+          "move": "none",
+          "text": "TOO BIG TO WORRY",
+          "say": "Many hunters that catch impala will not try a zebra.",
+          "card": {
+            "big": "Too big",
+            "small": "a zebra has fewer enemies than an impala"
+          }
+        },
+        {
+          "query": "",
+          "pixabay_id": 249461,
+          "start": 3.5,
+          "move": "none",
+          "text": "NOW TURN IT AROUND",
+          "say": "But when a zebra gives the alarm, everybody takes it seriously."
+        },
+        {
+          "query": "",
+          "pixabay_id": 249461,
+          "start": 2,
+          "move": "none",
+          "text": "KNOW YOUR NEIGHBOUR",
+          "say": "So it is not rude. They know who worries about what.",
+          "loop": true
+        }
+      ],
+      "caption": "Do animals understand each other's alarm calls? Yes, but they do not trust every caller the same.\n\nIn one study, scientists played the alarm calls of impala, zebras and wildebeest to all three. Zebra alarms got a strong reaction from everyone. Zebras, however, mostly ignored the impala. An impala is much smaller, so it has to fear many hunters that would never try to catch a grown zebra. An impala alarm often has nothing to do with zebras at all.\n\nWho in your family is the impala, and who is the zebra?\n\n#Impala #Zebra #AnimalCommunication #AfricanWildlife",
+      "first_comment": "Impala and zebras feeding side by side are an everyday sight in Kruger National Park. Affiliate link: safari.com/kruger-national-park?a=GM26"
+    }
+  ]
+}
