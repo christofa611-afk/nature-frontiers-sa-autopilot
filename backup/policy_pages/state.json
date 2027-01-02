@@ -23,5 +23,14 @@
  "ai-labels": {
   "read": "2027-01-01",
   "url": "https://transparency.meta.com/governance/tracking-impact/labeling-ai-content/"
- }
+ },
+ "unoriginal-content": {
+  "read": "2027-01-02",
+  "url": "https://creators.facebook.com/blog/combating-unoriginal-content"
+ },
+ "creator-news": {
+  "read": "2027-01-02",
+  "url": "https://creators.facebook.com/blog"
+ },
+ "_tried": "2027-01-02"
 }
