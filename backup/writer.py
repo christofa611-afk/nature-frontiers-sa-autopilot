@@ -151,6 +151,8 @@ Return JSON:
 
 - The card repeats the voice of that same part, never another fact: "big" is the strongest word or number the voice says there,
   "small" is 3 to 8 words the voice says there. Use no word on the card that the voice does not say in that part.
+  A number goes in figures with its unit ("14 KG"), and the small words say what it measures, without the number.
+- Part 5 must bring a new fact or answer. It never says part 1 or part 4 again in other words.
 - Part 1 "say": 4 to 9 words. Parts 2 to 5: 7 to 13 words each. Count them.
 - Words and picture must match. Never describe an action scene that the video does not show, not even as a general fact.
 - "text": 2 to 4 words about the same thing the voice says in that part, adding a second thought, not repeating it.
@@ -211,10 +213,14 @@ def assemble(d, pin, clip, at, link):
 SMALL = set("a an the of in on at to by for and or its it is are be this that they them their his her with from as up".split())
 
 
+UNITS = {"kg": "kilogram", "km": "kilometre", "m": "metre", "cm": "centimetre", "kph": "kilometre"}
+
+
 def card_strays(beat):
     """Words on the card that the voice does not say in the same part (plain code, so the AI cannot be wrong about it)."""
     said = plain(beat["say"]).split()
     card = plain(f"{beat['card']['big']} {beat['card']['small']}").split()
+    said += [u for u, full in UNITS.items() if any(v.startswith((full, full.replace("metre", "meter"))) for v in said)]
     return [w for w in card if w not in SMALL and not w.isdigit() and not any(w == v or (len(w) > 3 and w.rstrip("s") == v.rstrip("s")) for v in said)]
 
 
@@ -229,6 +235,8 @@ def judge(post, clip, key, source, links, history, same_day):
     for i, b in enumerate(post["beats"], 1):
         if b.get("card") and card_strays(b):
             problems.append(f"part {i}: the card says {', '.join(card_strays(b))}, but the voice of part {i} is '{b['say']}'. Use only its words on the card")
+        if b.get("card") and set(plain(str(b["card"]["big"])).split()) & set(plain(str(b["card"]["small"])).split()) - SMALL:
+            problems.append(f"part {i}: the small words on the card repeat the big one. If it is a number, write it in figures with its unit, such as 14 KG")
     m = re.search(CLASSROOM, " ".join([post["title"], post["caption"], rules.script(post), *(b["text"] for b in post["beats"])]), re.I)
     if m:
         problems.append(f"sounds like a classroom: '{m[0]}'. Tell what the animal does instead")
