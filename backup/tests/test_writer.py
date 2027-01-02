@@ -22,10 +22,13 @@ CLAIM = {"claim": "x", "about": "animal", "verdict": "true", "quote": QUOTE}
 FACTS = {"claims": [CLAIM] * 3, "picture_problems": [], "tone_problems": []}
 
 
+GOOD_EDIT = {"refuse": [], "human": 8, "stop_scrolling": 7, "clear_story": 8}
+
+
 class Writer(unittest.TestCase):
-    def run_it(self, answer=ANSWER, facts=FACTS, idea=IDEA):
+    def run_it(self, answer=ANSWER, facts=FACTS, idea=IDEA, editor=GOOD_EDIT):
         def ask(p, **k):
-            return copy.deepcopy(facts if "fact checker" in p else idea if p.startswith("SOURCE") else answer)
+            return copy.deepcopy(editor if "editor-in-chief" in p else facts if "fact checker" in p else idea if p.startswith("SOURCE") else answer)
         with mock.patch.object(W.gemini, "ask", ask):
             return W.write(D.datetime(2027, 1, 20, 12, 10, tzinfo=P.SAST), "pixabay:81467", CLIP, SOURCE, [], S["affiliate_links"], [])[0]
 
@@ -51,10 +54,14 @@ class Writer(unittest.TestCase):
         late["parts"][0]["start"] = 99
         self.assertIsNone(self.run_it(answer=late))
 
+    def test_editor_can_refuse(self):
+        for change in ({"refuse": ["part 1 is about a male, the video shows a mother"]}, {"human": 5}, {"clear_story": 4}, {"stop_scrolling": None}):
+            self.assertIsNone(self.run_it(editor=dict(GOOD_EDIT, **change)), change)
+
     def test_bad_card_is_left_off(self):
         cards = lambda post: [b["card"] for b in post["beats"] if "card" in b]
         self.assertEqual(len(cards(self.run_it())), 1)
-        for big, small in (("GROUND", "holds each patch of ground"), ("14 KG", "a ram with good"), ("RAM", "a ram with good ground")):
+        for big, small in (("GROUND", "holds each patch of ground"), ("14 KG", "a ram with good"), ("RAM", "a ram with good ground"), ("FEMALES", "a ram with good ground is visited by")):
             self.assertEqual(cards(self.run_it(answer=dict(ANSWER, card={"part": 3, "big": big, "small": small}))), [], big)
 
     def test_human_touch(self):
