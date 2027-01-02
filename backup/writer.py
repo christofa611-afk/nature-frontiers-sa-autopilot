@@ -56,7 +56,8 @@ def old_posts():
         for f in sorted((P.ROOT / folder).glob("*.json")):
             if not f.stem.startswith("2099"):
                 posts += [p for p in json.loads(f.read_text())["posts"] if p.get("type") == "reel"]
-    return posts
+    made = P.ROOT / "backup/made.json"               # reserve scripts that Claude booked in Make
+    return posts + ([r["post"] for r in json.loads(made.read_text())] if made.exists() else [])
 
 
 def facts_brief(clip, source, used):

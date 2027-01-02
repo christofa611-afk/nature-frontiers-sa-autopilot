@@ -52,6 +52,9 @@ def beat_key(b):
 
 def clips_in(media):
     """'posts-2080-01-05/R2.mp4' -> the clips used in that video, read from its plan."""
+    made = ROOT / "backup/made.json"
+    if (media or "").startswith("backup-for-make/") and made.exists():
+        return {r["clip"] for r in json.loads(made.read_text()) if media.endswith("/" + r["file"])}
     m = re.fullmatch(r"posts-(\d{4}-\d\d-\d\d)/(\w+)\.\w+", media or "")
     if not m:
         return set()

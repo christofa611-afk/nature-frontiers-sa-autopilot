@@ -8,7 +8,7 @@ on:
     inputs:
       mode:
         type: choice
-        options: [practice, draft, live, screen, find, flags, reserve]
+        options: [practice, draft, live, screen, find, flags, reserve, batch]
         default: practice
       words:
         description: "find only: what to look for, with commas between"
@@ -80,6 +80,11 @@ jobs:
           if [ "$MODE" = reserve ]; then      # are the reserve scripts true?
             IFS=, read -ra list <<< "$WORDS"
             python backup/reserve_check.py "${list[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          if [ "$MODE" = batch ]; then        # videos for Claude to book in Make
+            IFS=, read -ra list <<< "$WORDS"
+            python backup/batch.py "${list[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
           if [ "$MODE" = flags ]; then        # does Pixabay mark these clips as AI-made?
