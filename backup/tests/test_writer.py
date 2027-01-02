@@ -12,7 +12,7 @@ from test_backup import GOOD, S
 
 SOURCE = "Rams with good territories attract more females. Springbok live on open plains."
 CLIP = {"animal": "springbok", "starts": [1, 2, 3, 4], "shows": "two rams pushing"}
-ANSWER = {"title": GOOD["title"], "series": "Standoff", "music": "tension", "comment": "Springbok live on the dry open plains of southern Africa.",
+ANSWER = {"title": GOOD["title"], "series": "Standoff", "music": "tension", "field_note": "The horns stay locked while both rams push.", "comment": "Springbok live on the dry open plains of southern Africa.",
           "caption": GOOD["caption"].split("\n\n#")[0], "hashtags": ["#Springbok", "African Wildlife"],
           "parts": [{k: b[k] for k in ("say", "text", "start")} for b in GOOD["beats"]],
           "card": {"part": 3, "big": "GROUND", "small": "visited by more females"}}
@@ -53,6 +53,20 @@ class Writer(unittest.TestCase):
 
     def test_card_with_other_words_means_no_post(self):
         self.assertIsNone(self.run_it(answer=dict(ANSWER, card={"part": 3, "big": "GROUND", "small": "holds each patch of ground"})))
+
+    def test_human_touch(self):
+        post = self.run_it()
+        self.assertIn("Field note: The horns stay locked", post["caption"])
+        self.assertIsNone(self.run_it(answer=dict(ANSWER, title="A Majestic Ram At Work")))
+        self.assertIsNone(self.run_it(answer=dict(ANSWER, field_note="I saw this ram near my car last year.", title="What I Saw Near The Road")))
+        self.assertIsNone(self.run_it(answer=dict(ANSWER, field_note="Horns.")))
+
+    def test_local_line_only_once(self):
+        new = W.add_local_line("Text.\n\n#Hippo", "hippo", [])
+        self.assertIn("seekoei", new)
+        self.assertTrue(new.endswith("#Hippo"))
+        self.assertEqual(W.add_local_line("Text.\n\n#Hippo", "hippo", [{"caption": new}]), "Text.\n\n#Hippo")
+        self.assertEqual(W.add_local_line("Text.\n\n#X", "bighorn sheep", []), "Text.\n\n#X")
 
     def test_classroom_words_mean_no_post(self):
         self.assertIsNone(self.run_it(answer=dict(ANSWER, title="The Only Member Of Its Genus")))

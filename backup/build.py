@@ -174,6 +174,7 @@ def look(post, clip, shots):
 The pictures are frames at these seconds, in this order: {[t for t, _ in shots]}.
 The animal must be: {clip['animal']}. The clip should show: {clip['shows']}.
 On-screen words and voice, in order: {json.dumps(lines, ensure_ascii=False)}
+The text under the video says this can be seen: {json.dumps(post.get("field_note", ""), ensure_ascii=False)} (a problem if the pictures clearly do not show it)
 White or gold words with a dark outline are normal. The picture must fill the whole screen: a border, frame, strip, box or black side bar is a problem.
 
 Return JSON: {{"frames": [{{"second": number, "animal_visible": true or false, "right_animal": true or false,
