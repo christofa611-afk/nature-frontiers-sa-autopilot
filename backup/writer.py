@@ -66,7 +66,8 @@ def facts_brief(clip, source, used):
 >>>
 A wildlife page has this footage: {clip['shows']}.
 Choose ONE surprising idea from the SOURCE that suits this footage, would make a friend say "really?", and is not about hunting by people,
-disease, mating, blood, wounds or captivity. Plain size or colour is not surprising unless it solves a puzzle. Then list 6 to 8 facts that together explain that one idea.
+disease, mating, blood, wounds or captivity. Also nothing about scientific names, classification, relatives, fossils or DNA: choose something
+the animal DOES, or what a visible part of its body can do. Plain size or colour is not surprising unless it solves a puzzle. Then list 6 to 8 facts that together explain that one idea.
 The idea must be about what people can SEE in this footage: this animal's visible body, or what it is doing there. Leave out every
 fact about a body part that the footage description does not name, or that may be missing or hidden (a seasonal growth, the underside of
 a foot, the inside of the body), and about a scene that is not shown (if it only eats or stands, nothing about fights, chases, charges, hunts, births or journeys).
@@ -217,6 +218,9 @@ def card_strays(beat):
     return [w for w in card if w not in SMALL and not w.isdigit() and not any(w == v or (len(w) > 3 and w.rstrip("s") == v.rstrip("s")) for v in said)]
 
 
+CLASSROOM = r"\b(genus|genera|taxonom\w*|molecular|sister group|dna|phylogen\w*|subspecies|clade|biological family|monotypic)\b"
+
+
 def judge(post, clip, key, source, links, history, same_day):
     """-> list of problems. Empty means every check passed."""
     message = post["caption"] + "\n\nAI disclosure: the narration is an AI voice. Footage: real wildlife video by PRACTICE via Pixabay."
@@ -225,6 +229,9 @@ def judge(post, clip, key, source, links, history, same_day):
     for i, b in enumerate(post["beats"], 1):
         if b.get("card") and card_strays(b):
             problems.append(f"part {i}: the card says {', '.join(card_strays(b))}, but the voice of part {i} is '{b['say']}'. Use only its words on the card")
+    m = re.search(CLASSROOM, " ".join([post["title"], post["caption"], rules.script(post), *(b["text"] for b in post["beats"])]), re.I)
+    if m:
+        problems.append(f"sounds like a classroom: '{m[0]}'. Tell what the animal does instead")
     if problems:
         return problems
     try:

@@ -54,6 +54,9 @@ class Writer(unittest.TestCase):
     def test_card_with_other_words_means_no_post(self):
         self.assertIsNone(self.run_it(answer=dict(ANSWER, card={"part": 3, "big": "GROUND", "small": "holds each patch of ground"})))
 
+    def test_classroom_words_mean_no_post(self):
+        self.assertIsNone(self.run_it(answer=dict(ANSWER, title="The Only Member Of Its Genus")))
+
     def test_no_gemini_means_no_post(self):
         with mock.patch.object(W.gemini, "ask", side_effect=W.gemini.Unavailable("busy")):
             self.assertIsNone(W.write(D.datetime(2027, 1, 20, 12, 10, tzinfo=P.SAST), "pixabay:81467", CLIP, SOURCE, [], S["affiliate_links"], [])[0])

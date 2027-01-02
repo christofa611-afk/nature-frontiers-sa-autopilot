@@ -91,7 +91,9 @@ def main():
         print(f"- {state}: {why}")
         gaps = P.may_fill(gaps, state)[:min(s["posts_per_run"], room)]
     else:
-        gaps = gaps[:1]
+        clips, known = P.load("backup/clips.json")["clips"], P.clip_dates(booked)
+        local = [g for g in gaps if any(clips[k]["africa"] for k in W.choices(g, P.library(), known, booked, s, 1))]
+        gaps = (local or gaps)[:1]                   # a trial shows an African animal if one is free
     print(f"- times to fill in this run: {', '.join(f'{g:%a %d %b %H:%M}' for g in gaps) or 'none'}")
     ctx = {"s": s, "mode": mode, "booked": booked, "log": log, "clips": P.load("backup/clips.json")["clips"],
            "history": W.old_posts() + [r["post"] for r in log]}
